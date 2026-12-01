@@ -17,12 +17,8 @@ https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8
 https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ANT1.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/ItxKvVS.png" tvg-native-name="Αντέννα" tvg-status="down" group-title="Entertainment",ANT1
 https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8
-#EXTINF:-1 tvg-id="ANT1Satellite.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/ayJ2ABV.png" tvg-status="down" group-title="Entertainment",ANT1 Satellite
-http://194.156.236.36/stream/13/index.m3u8
 #EXTINF:-1 tvg-id="ART.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/mNeLu04.png" tvg-native-name="Τηλεάστυ" tvg-status="down" group-title="Culture",ART
-https://rumble.com/live-hls-dvr/78ixwi/playlist.m3u8
-#EXTINF:-1 tvg-id="ARTTV.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/8uS0sib.png" tvg-status="down" group-title="General",ART TV
-https://rtmp.win:3696/live/arttvgrlive.m3u8
+https://rumble.com/live-hls-dvr/blZcqyKxIWU/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-2c7snlK3LlpjiQ" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/oYRPfZm.png" tvg-status="live" group-title="General",Astra TV
 https://server.gointernet.gr/live/livestream.m3u8
 #EXTINF:-1 tvg-id="famelack-alnxPYvmVkicEU" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/TZ1unwF.png" tvg-status="live" group-title="General",Baraza TV
@@ -43,8 +39,6 @@ https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8
 https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8
 #EXTINF:-1 tvg-id="DELTATV.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.ibb.co/Nt79gnx/319386123-3050873715211949-6691293256713061450-n-1024x752.png" tvg-native-name="Δέλτα TV" tvg-status="down" group-title="General",DELTA TV
 http://81.171.10.42:554/liveD/DStream.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="DionTV.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/13MverN.png" tvg-native-name="Δίον Τηλεόραση" tvg-status="down" group-title="General",Dion TV
-https://rtmp.win:3650/live/diontvlive.m3u8
 #EXTINF:-1 tvg-id="famelack-czhjHEIYdtj7dY" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/QQSSMZx.png" tvg-native-name="Εκκλησία" tvg-status="live" group-title="General",Ecclesia TV
 https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-c5sRTm8qGDYdgm" tvg-country="GR" tvg-language="Greek" tvg-logo="" tvg-status="live" group-title="General",ecclesiaTV.gr
@@ -57,16 +51,18 @@ https://rtmp.win:3603/live/ellinikosfmlive.m3u8
 https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-cwC9NJaJZp5UMP" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/3S4P7ob.png" tvg-native-name="Ειδήσεις" tvg-status="live" group-title="General",Epiloges TV
 https://gra1.crystalweb.net:1936/epilogestv/epilogestv/playlist.m3u8
-#EXTINF:-1 tvg-id="EpirusTV1.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/nYVqhu8.png" tvg-native-name="Ήπειρος TV1" tvg-status="down" group-title="General",Epirus TV1
+#EXTINF:-1 tvg-id="EpirusTV1.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/nYVqhu8.png" tvg-native-name="Ήπειρος TV1" tvg-status="live" group-title="General",Epirus TV1
 https://rtmp.win:3929/live/epiruslive.m3u8
+#EXTINF:-1 tvg-id="EpsilonTV.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/ZiiPNf6.png" tvg-native-name="Έψιλον Τηλεόραση" tvg-status="live" group-title="General",Epsilon TV
+https://neon.streams.gr:8081/epsilontv/index.m3u8
 #EXTINF:-1 tvg-id="famelack-GI28zdliqFumzw" tvg-country="GR" tvg-language="Greek" tvg-logo="https://www.ert.gr/wp-content/uploads/2026/05/ertcosmos-logo.svg" tvg-status="live" group-title="General",ERT Cosmos
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
+#EXTINF:-1 tvg-id="ERTKids.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/XkSR66q.png" tvg-native-name="ΕΡΤ Kids" tvg-status="live" group-title="Animation",ERT Kids
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd
 #EXTINF:-1 tvg-id="famelack-lQUaMVorKskNow" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/HXbsPfB.png" tvg-native-name="ΕΡΤ News" tvg-status="live" group-title="General",ERT News
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
-#EXTINF:-1 tvg-id="ERT3.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/f2l9bDR.png" tvg-native-name="ΕΡΤ3" tvg-status="down" group-title="Entertainment",ERT3
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/index.m3u8
-#EXTINF:-1 tvg-id="EuroTV.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://www.eurotv.gr/wp-content/uploads/2018/03/ima-euro-channel-190-x-400.png" tvg-native-name="TV Κιλκίς" tvg-status="down" group-title="News",Euro TV
-https://lbgo.bozztv.com/ssh101/ssh101/eurotvlive/playlist.m3u8
+#EXTINF:-1 tvg-id="EuroTV.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://www.eurotv.gr/wp-content/uploads/2018/03/ima-euro-channel-190-x-400.png" tvg-native-name="TV Κιλκίς" tvg-status="live" group-title="News",Euro TV
+https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8
 #EXTINF:-1 tvg-id="ExtraProNews.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/VKW9xw6.png" tvg-status="live" group-title="News",Extra ProNews
 http://62.1.176.18:8888/extra/index.m3u8
 #EXTINF:-1 tvg-id="FarosTV2.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/7xtz1Jo.png" tvg-status="live" group-title="General",Faros TV2
@@ -79,6 +75,8 @@ http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8
 #EXTINF:-1 tvg-id="HighTV.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/8gHuwt7.png" tvg-status="live" group-title="Shop",High TV
 http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8
+#EXTINF:-1 tvg-id="HlektraTV.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/sbgWQEo.jpg" tvg-native-name="Ηλέκτρα TV" tvg-status="live" group-title="General",Hlektra TV
+https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-zSgRIxf4rZgvt7" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/JILN3kS.png" tvg-status="live" group-title="General",Ionian TV
 https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-slRsHngNcym3tq" tvg-country="GR" tvg-language="Greek" tvg-logo="https://kontrachannel.gr/images/kontrachannel24.png" tvg-status="live" group-title="General",Kontra Channel
@@ -89,7 +87,9 @@ https://eu1.streams.gr:8081/kostv/index.m3u8
 https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-aD4cUpbRFASr0S" tvg-country="GR" tvg-language="Greek" tvg-logo="https://static-media.streema.com/media/cache/52/5e/525e3ae49d881cb702f2d4156b3c14a3.jpg" tvg-status="live" group-title="General",Lepanto TV
 https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
-#EXTINF:-1 tvg-id="MesogeiosTV.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/KX5olay.png" tvg-status="down" group-title="General",Mesogeios TV
+#EXTINF:-1 tvg-id="MegaNews.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/Z3k7iA0.png" tvg-status="live" group-title="News",Mega News
+https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
+#EXTINF:-1 tvg-id="MesogeiosTV.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/KX5olay.png" tvg-status="live" group-title="General",Mesogeios TV
 https://rtmp.win:3793/live/mesogeiostvlive.m3u8
 #EXTINF:-1 tvg-id="famelack-5gU0KM4Sn73Y6s" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/WEYrIrC.png" tvg-status="live" group-title="General",Messatida TV
 https://rtmp.streams.ovh:8081/mtv/index.m3u8
@@ -105,6 +105,8 @@ https://srv.streamserver.gr:3451/stream/play.m3u8
 http://tv.nrg91.gr:1935/onweb/live/master.m3u8
 #EXTINF:-1 tvg-id="OneChannel.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/37/One_Channel_Logo_2019.png" tvg-status="live" group-title="General",One Channel
 https://onechannel.siliconweb.com/one/stream/chunks.m3u8
+#EXTINF:-1 tvg-id="OpenTV.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://upload.wikimedia.org/wikipedia/el/thumb/e/e5/Open_TV_logo.png/960px-Open_TV_logo.png" tvg-status="live" group-title="General",Open TV
+https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-L3j1vKGF6lnpfD" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/13C3CPr.png" tvg-status="live" group-title="General",Panik TV
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-PbQQ9Uu2aVWAvl" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/JnDXKZo.png" tvg-status="live" group-title="General",Pella TV
@@ -123,8 +125,6 @@ https://livestar.siliconweb.com/starvod/star4/star4.m3u8
 https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
 #EXTINF:-1 tvg-id="famelack-J0odgAtajSNXf0" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/ZBt6beo.png" tvg-native-name="Star Κεντρικής Ελλάδας" tvg-status="live" group-title="General",Star Kentrikis Elladas
 https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
-#EXTINF:-1 tvg-id="StartTV.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.ibb.co/4PrPG5j/Start-TV-Corfu-Radio-100-1-www-startmedia-gr-1.jpg" tvg-status="down" group-title="News",Start TV
-https://live.cast-control.eu/StartMedia/StartMedia/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-lH4dJFZ2RLNxKP" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/arQe5qS.png" tvg-native-name="Σύρος TV1" tvg-status="live" group-title="General",Syros TV1
 https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8
 #EXTINF:-1 tvg-id="Telekriti.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://telekriti.com/wp-content/uploads/2023/08/NEW-LOGO-7c-300x50.png" tvg-native-name="Τηλεκρήτη" tvg-status="down" group-title="General",Telekriti
