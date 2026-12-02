@@ -19,16 +19,22 @@ http://170.83.16.50/ARTE_1/index.m3u8
 http://stream.mcquack.net/244/index.m3u8
 #EXTINF:-1 tvg-id="Aunar.ar" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/BfaCaZF.png" tvg-status="down" group-title="Culture",Aunar
 http://190.128.214.97:64333/play/a057/index.m3u8
-#EXTINF:-1 tvg-id="BalchiTV.aw" tvg-country="AW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/XlCaZvF.png" tvg-status="down" group-title="Culture",Balchi TV
-https://rtmpcontrol.com:1936/balchitv/balchitv/playlist.m3u8
-#EXTINF:-1 tvg-id="BAMTV.be" tvg-country="BE" tvg-language="French" tvg-logo="https://i.imgur.com/9UmR6cs.png" tvg-status="down" group-title="Culture",BAM-TV
-https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8
+#EXTINF:-1 tvg-id="BalchiTV.aw" tvg-country="AW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/XlCaZvF.png" tvg-status="live" group-title="Culture",Balchi TV
+https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8
+#EXTINF:-1 tvg-id="BAMTV.be" tvg-country="BE" tvg-language="French" tvg-logo="https://i.imgur.com/9UmR6cs.png" tvg-status="live" group-title="Culture",BAM-TV
+https://bamlive.tv/hls/bamtv.m3u8
 #EXTINF:-1 tvg-id="BBCFour.uk" tvg-country="UK" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png" tvg-status="live" group-title="Documentary",BBC Four
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV8.cn" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://i.imgur.com/GyHaZ8X.png" tvg-native-name="CCTV-8 电视剧" tvg-status="live" group-title="Culture",CCTV-8
 http://74.91.26.218:82/live/cctv8hd.m3u8
 #EXTINF:-1 tvg-id="ChannelOne.us" tvg-country="US" tvg-language="Persian" tvg-logo="https://i.imgur.com/igskUo0.png" tvg-status="down" group-title="News",Channel One
 https://pemirateshls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ChinaenVivo.cn" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://i.imgur.com/xN3thUv.png" tvg-status="live" group-title="Culture",China en Vivo
+https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
+#EXTINF:-1 tvg-id="ChineMerveille.cn" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://i.imgur.com/FlbLRC4.png" tvg-status="live" group-title="Culture",Chine Merveille
+https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
+#EXTINF:-1 tvg-id="CloseUpChina.cn" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://i.imgur.com/Erol9gj.png" tvg-native-name="العربية على" tvg-status="live" group-title="Culture",Close-Up China
+https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
 #EXTINF:-1 tvg-id="Condavision.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/dlrazec.png" tvg-status="live" group-title="Culture",Condavision
 https://5f71743aa95e4.streamlock.net:1936/Condavision/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="DiasporaTV.pe" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/lppmyxD.png" tvg-status="down" group-title="Culture",Diaspora TV

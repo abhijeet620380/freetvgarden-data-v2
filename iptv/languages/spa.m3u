@@ -186,7 +186,7 @@ https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8
 #EXTINF:-1 tvg-id="AMCenEspanol.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/L1h6W5Q.png" tvg-status="live" group-title="Entertainment",AMC en Espanol
 https://amc-amcespanol-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AMCLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" tvg-status="live" group-title="Movies",AMC Latin America
-http://170.83.49.66:8083/AMCHD/index.m3u8
+http://138.121.15.230:9002/AMC/index.m3u8
 #EXTINF:-1 tvg-id="AMCSeriesLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://amc-series.s3.amazonaws.com/menu/hbfen1Gom0_k1cyqi7rw4-amc-series-train-w.png" tvg-status="live" group-title="Series",AMC Series Latin America
 http://45.171.64.30:6060/play/a005/index.m3u8
 #EXTINF:-1 tvg-id="famelack-xcUkg7UZiNSkId" tvg-country="US" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",AMC Series Latin America Panregional
@@ -283,7 +283,7 @@ https://stream.oursnetworktv.com/latin/encoder13/playlist.m3u8
 https://video2.lhdserver.es/asiritv/live.m3u8
 #EXTINF:-1 tvg-id="famelack-foqtQhn0xjFGsZ" tvg-country="EC" tvg-language="Spanish" tvg-logo="https://i.imgur.com/VqwyCV1.png" tvg-status="live" group-title="General",Asomavision
 https://asomatv.cloud-ip.cc/livestream/stream.m3u8
-#EXTINF:-1 tvg-id="AtabalTV.do" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://imgur.com/QWR9SOH.png" tvg-status="down" group-title="General",Atabal TV
+#EXTINF:-1 tvg-id="AtabalTV.do" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://imgur.com/QWR9SOH.png" tvg-status="live" group-title="General",Atabal TV
 https://vdopanel.jlahozconsulting.com:3648/live/atabaltvlive.m3u8
 #EXTINF:-1 tvg-id="famelack-Kc3HHZPOGrmJWv" tvg-country="CL" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Avx4Ecf.png" tvg-status="live" group-title="General",Atacama Noticias
 https://v2.tustreaming.cl/atacamanoticias/index.m3u8
@@ -323,8 +323,6 @@ https://video.misistemareseller.com/atvhonduras/atvhonduras/playlist.m3u8
 https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8
 #EXTINF:-1 tvg-id="AwapaSportsTV.sv" tvg-country="SV" tvg-language="Spanish" tvg-logo="https://i.imgur.com/MNw5cJH.jpg" tvg-status="down" group-title="Sports",Awapa Sports TV
 https://mgv-awapa.akamaized.net/hls/live/2104282/MGV_CHANNEL15/master.m3u8
-#EXTINF:-1 tvg-id="AXN.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-status="live" group-title="Movies",AXN
-http://90.170.214.40:9700/stream/avatel/axn/master.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-status="live" group-title="Movies",AXN Latin America
 http://181.78.8.199:8000/play/a0cu/index.m3u8
 #EXTINF:-1 tvg-id="famelack-tlbQUPJ9djM9AV" tvg-country="US" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",AXN Latin America Central America
@@ -428,7 +426,9 @@ https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
 #EXTINF:-1 tvg-id="BocaChicaTV.do" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/npiRBPC.png" tvg-status="live" group-title="General",Boca Chica TV
 https://fox.hostlagarto.com:8081/bocachicatv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Boing.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/nUYuCAP.png" tvg-status="down" group-title="Kids",Boing
-http://90.170.214.40:9700/stream/avatel/boing/master.m3u8
+http://digisat.ddns.net:4022/udp/239.0.5.177:8208
+#EXTINF:-1 tvg-id="BoliviaPuntoTV.bo" tvg-country="BO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/8sQw9Aj.png" tvg-status="live" group-title="Entertainment",Bolivia Punto TV
+https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8
 #EXTINF:-1 tvg-id="famelack-PuOdackS09IXBO" tvg-country="BO" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png" tvg-status="live" group-title="General",Bolivia TV
 https://hls.tvabierta.net/hls/boliviatv.m3u8
 #EXTINF:-1 tvg-id="Bolivision.bo" tvg-country="BO" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png" tvg-status="live" group-title="General",Bolivision
@@ -455,8 +455,8 @@ https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
 https://stream.oursnetworktv.com/latin/btvpanama/playlist.m3u8
 #EXTINF:-1 tvg-id="BuenaTV.pr" tvg-country="PR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/tsajuxi.png" tvg-status="live" group-title="Entertainment",Buena TV
 https://59825a54e4454.streamlock.net:8443/papo351/papo351/playlist.m3u8
-#EXTINF:-1 tvg-id="BuendiaTV.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/m5hNyNE.png" tvg-status="down" group-title="News",Buendia TV
-https://servilive.com:3508/stream/play.m3u8
+#EXTINF:-1 tvg-id="BuendiaTV.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/m5hNyNE.png" tvg-status="live" group-title="News",Buendia TV
+https://novacasthd.com/hls/buendiamundo/index.m3u8
 #EXTINF:-1 tvg-id="famelack-96eR5wTMfDjbi2" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/URKDlOZ.png" tvg-status="live" group-title="General",Buenisima Radio TV
 https://canal.mediaserver.com.co/live/buenisimatv.m3u8
 #EXTINF:-1 tvg-id="BuinSomosTodos.cl" tvg-country="CL" tvg-language="Spanish" tvg-logo="https://i.imgur.com/zzeBtux.png" tvg-status="down" group-title="General",Buin Somos Todos
@@ -467,8 +467,6 @@ https://movil.ejeserver.com/live/visiondorada.m3u8
 https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8
 #EXTINF:-1 tvg-id="famelack-zn3NIcdYjMvD3s" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://www.c5n.com/css-custom/326/images/logo-c5n.svg" tvg-status="live" group-title="General",C5N
 https://www.youtube-nocookie.com/embed/rZtTUCxpPuI
-#EXTINF:-1 tvg-id="C9N.py" tvg-country="PY" tvg-language="Spanish" tvg-logo="https://i.imgur.com/iXkwP31.png" tvg-status="down" group-title="News",C9N
-https://d2b5h5wyivfnfl.cloudfront.net/live/48f53430-9014-4459-a048-6169dac14140/ts:abr.m3u8
 #EXTINF:-1 tvg-id="famelack-E4hNnqL8PG669C" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/U9NuJQC.png" tvg-status="live" group-title="General",Cable Imagen Armstrong
 https://stream.arcast.com.ar/casse/casse/playlist.m3u8
 #EXTINF:-1 tvg-id="Cablenoticias.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/FfhOGR9.png" tvg-status="live" group-title="News",Cablenoticias
@@ -623,8 +621,8 @@ https://live-evg11.tv360.bitel.com.pe/bitel/tvwanka/playlist.m3u8
 https://stmv2.voxtvhd.com.br/canal21/canal21/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-urMZ5Xb5qp5veO" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Am7yMXg.png" tvg-status="live" group-title="General",Canal 21 TV
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal22.ar" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/R4wXVxf.png" tvg-status="down" group-title="General",Canal 22
-https://5f700d5b2c46f.streamlock.net/canal22/canal22/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal22.ar" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/R4wXVxf.png" tvg-status="live" group-title="General",Canal 22
+https://media.cdnvid.com/public/7c3g8h159tip.m3u8
 #EXTINF:-1 tvg-id="Canal22Nacional.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/6qiYvhe.png" tvg-status="live" group-title="General",Canal 22 Nacional
 https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-v6b78NmVD9WnBy" tvg-country="MX" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Canal 23 Televisa Ensenada
@@ -723,8 +721,6 @@ http://45.5.118.152:8000/play/a08z/index.m3u8
 http://45.5.118.188:8000/play/a02x/index.m3u8
 #EXTINF:-1 tvg-id="Canal6.ni" tvg-country="NI" tvg-language="Spanish" tvg-logo="https://i.imgur.com/6BWAZdq.png" tvg-status="down" group-title="General",Canal 6
 http://138.117.4.70:8075/Canal06_CooTel/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal6.sv" tvg-country="SV" tvg-language="Spanish" tvg-logo="https://i.imgur.com/M4muPLK.png" tvg-status="down" group-title="General",Canal 6
-http://45.167.2.101:8000/play/a0qs/index.m3u8
 #EXTINF:-1 tvg-id="famelack-IMtD1PHBND4aSz" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/3lMcBfz.png" tvg-status="live" group-title="General",Canal 6 ERTV
 https://www.youtube-nocookie.com/embed/t4E8UDcTmWQ
 #EXTINF:-1 tvg-id="famelack-N4gLQ8UnMpP3sJ" tvg-country="GT" tvg-language="Spanish" tvg-logo="https://i.imgur.com/KJWNPiz.jpg" tvg-status="live" group-title="General",Canal 6 Panadish
@@ -781,8 +777,6 @@ https://tigocloudgen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8
 https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-t77vURUv4tfKdi" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/w5e1d8k.png" tvg-status="live" group-title="General",Canal 9 Cosespu
 https://video2.lhdserver.es/canal9cosespu/live.m3u8
-#EXTINF:-1 tvg-id="Canal9LaUnion.sv" tvg-country="SV" tvg-language="Spanish" tvg-logo="https://i.imgur.com/rdeUErb.png" tvg-status="down" group-title="General",Canal 9 La Union
-http://45.167.2.101:8000/play/a0r5/index.m3u8
 #EXTINF:-1 tvg-id="famelack-Cs5KBo5YCWbQ9V" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://audios.radiosnet.com.ar/imgwikidat/img_cuerpo/canal+9+buenos+aires9.jpg" tvg-status="live" group-title="General",Canal 9 Link
 https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal9Litoral.ar" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ad/Canal_9_Litoral_2021.png" tvg-status="down" group-title="General",Canal 9 Litoral
@@ -995,8 +989,6 @@ https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8
 https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="famelack-6SYW2B8xTfiTLL" tvg-country="VE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/LBI2la0.png" tvg-status="live" group-title="General",Catatumbo TV
 https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8
-#EXTINF:-1 tvg-id="CazadordeHomicidas.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/hy6FJLe.png" tvg-status="down" group-title="Documentary",Cazador de Homicidas
-https://jmp2.uk/plu-60ed5fb9c4716d0007d180c5.m3u8
 #EXTINF:-1 tvg-id="famelack-tOSSeNOyb5BGnT" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/oFeCIeD.png" tvg-status="live" group-title="General",CB TV Michoacan
 https://5ca3e84a76d30.streamlock.net/cbtv/videoc3b3t3v3/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-AyWdJ3MvS9ZT25" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/G7B4wSM.png" tvg-status="live" group-title="General",CBN Espanol
@@ -1153,8 +1145,6 @@ https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8
 https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8
 #EXTINF:-1 tvg-id="ComediaalobestiadePlutoTV.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/68de3db35fc0afe85de0b843/colorLogoSVG_1759402463607.svg" tvg-status="live" group-title="Comedy",Comedia a lo bestia de Pluto TV
 https://jmp2.uk/plu-68de3db35fc0afe85de0b843.m3u8
-#EXTINF:-1 tvg-id="ComedyCentral.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" tvg-status="down" group-title="Comedy",Comedy Central
-http://90.170.214.40:9700/stream/avatel/comedycentral/master.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralenEspanol.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/6xTD3G8.png" tvg-status="live" group-title="Comedy",Comedy Central en Espanol
 https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" tvg-status="live" group-title="Comedy",Comedy Central Latin America
@@ -1282,7 +1272,7 @@ http://45.134.141.161:2200/ARG/Formula_1_HD/index.m3u8
 #EXTINF:-1 tvg-id="famelack-mDRx9Hirq0DEVh" tvg-country="CL" tvg-language="Spanish" tvg-logo="https://i.imgur.com/65Xk6oI.png" tvg-status="live" group-title="General",DCH TV
 https://v2.tustreaming.cl/dchtv/index.m3u8
 #EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/aksM8pa.png" tvg-status="live" group-title="Movies",De Pelicula Latin America
-http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
+http://38.19.41.46:8081/DEPELICULA/index.m3u8
 #EXTINF:-1 tvg-id="DePeliculaPlus.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/MMhSmDK.png" tvg-status="down" group-title="Movies",De Pelicula Plus
 http://200.115.120.1:8000/play/ca030/index.m3u8
 #EXTINF:-1 tvg-id="DePeliculaUS.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/DPel%C3%ADcula_2021.svg/960px-DPel%C3%ADcula_2021.svg.png" tvg-status="live" group-title="Movies",De Pelicula US
@@ -1334,7 +1324,7 @@ http://45.171.64.30:6060/play/a032/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" tvg-status="live" group-title="Lifestyle",Discovery Home & Health Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-status="live" group-title="Kids",Discovery Kids Latin America
-http://38.224.231.176:8000/play/a01j/index.m3u8
+http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScienceLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" tvg-status="live" group-title="Science",Discovery Science Latin America
 http://45.171.64.30:6060/play/a007/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTheaterLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/AqR0Jkn.png" tvg-status="live" group-title="General",Discovery Theater Latin America
@@ -1342,7 +1332,7 @@ http://181.224.200.5:2277/play/a0bj/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/1pQPxu3.png" tvg-status="live" group-title="Auto",Discovery Turbo Latin America
 http://38.134.250.110:8000/play/a01y/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/yNFmUkE.png" tvg-status="live" group-title="Entertainment",Discovery World
-http://168.196.127.137:6001/play/a097/index.m3u8
+http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
 #EXTINF:-1 tvg-id="famelack-RszKNvM58V3E5m" tvg-country="PY" tvg-language="Spanish" tvg-logo="https://i.imgur.com/KOuxdMD.png" tvg-status="live" group-title="General",Dismar Radio TV
 https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-status="live" group-title="Animation",Disney Channel Latin America
@@ -1352,7 +1342,7 @@ http://190.14.10.19:16000/play/a02d/index.m3u8
 #EXTINF:-1 tvg-id="famelack-aDVjvDueowqzIg" tvg-country="AR" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Disney Jr. Latin America South
 https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 #EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" tvg-status="live" group-title="Comedy",Distrito Comedia
-http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
+http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 tvg-id="famelack-3PEdAjcPyYNLge" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/AqGIoIt.png" tvg-status="live" group-title="General",Distrito TV
 https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
 #EXTINF:-1 tvg-id="DMAX.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/En2sLlW.png" tvg-status="live" group-title="Lifestyle",DMAX
@@ -1408,7 +1398,7 @@ https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 #EXTINF:-1 tvg-id="EcuaMundoRadioTV.ec" tvg-country="EC" tvg-language="Spanish" tvg-logo="https://i.imgur.com/EMe5oWn.jpg" tvg-status="down" group-title="Music",EcuaMundo Radio TV
 https://pacific.direcnode.com:3353/live/ecuamundotvlive.m3u8
 #EXTINF:-1 tvg-id="Ecuavisa.ec" tvg-country="EC" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Hl5wowk.png" tvg-status="live" group-title="General",Ecuavisa
-https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8
+https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
 #EXTINF:-1 tvg-id="famelack-PTQFFWtSbaHuZ3" tvg-country="EC" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Ecuavisa Guayaquil
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
 #EXTINF:-1 tvg-id="famelack-In4LvC44XoPkwN" tvg-country="EC" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Ecuavisa Quito
@@ -1446,7 +1436,7 @@ https://jmp2.uk/plu-60e45687313c5f0007bc8e94.m3u8
 #EXTINF:-1 tvg-id="famelack-IgIhtSlDnhWcsL" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/wkxMhxL.png" tvg-status="live" group-title="General",El Futuro En tu Mano
 https://www.youtube-nocookie.com/embed/kLPT0Y1zi4o
 #EXTINF:-1 tvg-id="ElGourmet.ar" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" tvg-status="live" group-title="Cooking",El Gourmet
-http://138.121.15.230:9002/EL-GOURMET/index.m3u8
+http://15.204.246.24:8080/ElGourmetHD/index.m3u8
 #EXTINF:-1 tvg-id="famelack-Y8AFU7NIgn2ZOP" tvg-country="AR" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",El Gourmet South
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 #EXTINF:-1 tvg-id="ElMueble.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d64983e2-55b1-410b-9599-98a28f7b94ba/Logo_ElMueble_1500x1000_AllWhite_-_Belen_Bruno.png" tvg-status="live" group-title="Lifestyle",El Mueble
@@ -1499,6 +1489,8 @@ https://elche7tv.gestec-video.com/hls/canal2.m3u8
 https://cloud2.streaminglivehd.com:1936/8078/8078/playlist.m3u8
 #EXTINF:-1 tvg-id="ElimTV.sv" tvg-country="SV" tvg-language="Spanish" tvg-logo="https://i.imgur.com/payIg0N.png" tvg-status="down" group-title="Religious",Elim TV
 https://stream.soporteccrtv.xyz/live/elimtv/main_stream.m3u8
+#EXTINF:-1 tvg-id="EmanuelTV.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/I9ChVMD.png" tvg-status="live" group-title="Religious",Emanuel TV
+https://live2.teve.pro/live/emanueltv/index.m3u8
 #EXTINF:-1 tvg-id="EmisoraComunitaria1041FM.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/SQ79Wsb.png" tvg-status="down" group-title="General",Emisora Comunitaria 104.1 FM
 https://104florencia.co/wp-admin/admin-ajax.php?action=frp_hls_proxy&url=https://streamyes.alsolnet.com/comunitariafm/live/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-t1Doh0PpHf4a67" tvg-country="CL" tvg-language="Spanish" tvg-logo="https://i.imgur.com/OJ3omla.jpeg" tvg-status="live" group-title="General",Emocion TV
@@ -1613,8 +1605,6 @@ https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
 https://ssh101.bozztv.com/ssh101/expresiongrany/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-gtPfYBEIr9INvX" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3780-294x165-FFFFFF.jpg" tvg-status="live" group-title="General",Extra 86 TV
 https://video-eu1.streamerr.co/hls/sb77f834a54/live.m3u8
-#EXTINF:-1 tvg-id="ExtraTV42.cr" tvg-country="CR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/jjTodXj.png" tvg-status="down" group-title="General",Extra TV 42
-https://d2n1wzrr0aogf5.cloudfront.net/ts:abr.m3u8
 #EXTINF:-1 tvg-id="famelack-ejJZfMgOR7K5m8" tvg-country="CR" tvg-language="Spanish" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg" tvg-status="live" group-title="General",Extrema Kids TV
 https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-g2oDIGkwBMwsy6" tvg-country="CR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/E9AuhOU.png" tvg-status="live" group-title="General",Extrema TV
@@ -1702,7 +1692,7 @@ https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8
 #EXTINF:-1 tvg-id="FUTV.cr" tvg-country="CR" tvg-language="Spanish" tvg-logo="https://premium.futvcr.com/assets/img/logo-premium.png" tvg-status="live" group-title="Sports",FUTV
 http://45.228.234.9:8000/play/a06o/index.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" tvg-status="live" group-title="Entertainment",FX Latin America
-http://168.196.127.137:6001/play/a05u/index.m3u8
+http://15.204.246.24:8080/FXHD/index.m3u8
 #EXTINF:-1 tvg-id="famelack-sbX4iCfeMrSRxM" tvg-country="US" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",FX Latin America Panregional
 https://barinaslive1.boldmss.com/FX/FX.isml/FX.m3u8
 #EXTINF:-1 tvg-id="famelack-IJ7gZA2UwesadP" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/byL1zCV.jpeg" tvg-status="live" group-title="General",Galactica TV
@@ -1749,8 +1739,8 @@ https://vtm1.msinteractiva.com/globaltv/globaltv/playlist.m3u8
 http://190.93.224.42/GLOBAL/index.m3u8
 #EXTINF:-1 tvg-id="GlobalTV.ve" tvg-country="VE" tvg-language="Spanish" tvg-logo="https://imgur.com/hzM9D9L.jpg" tvg-status="down" group-title="General",GlobalTV
 https://streamtv.intervenhosting.net:3179/live/globaltvlive.m3u8
-#EXTINF:-1 tvg-id="GloboTV.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/hxGvZ77.png" tvg-status="down" group-title="General",Globo TV
-https://stream.radiosmundiales.com/hls/globotvhonduras/globotvhonduras.m3u8
+#EXTINF:-1 tvg-id="GloboTV.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/hxGvZ77.png" tvg-status="live" group-title="General",Globo TV
+https://stream.condoristream.com/live/g2pFZAuNDeqeDdDBr7PEqngdC7TzxFWl/index.m3u8
 #EXTINF:-1 tvg-id="Globovision.ve" tvg-country="VE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/v6nRdxQ.png" tvg-status="live" group-title="General",Globovision
 https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
 #EXTINF:-1 tvg-id="GM7Digital.ec" tvg-country="EC" tvg-language="Spanish" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3708-294x165-FFFFFF.jpg" tvg-status="down" group-title="General",GM7 Digital
@@ -1764,7 +1754,7 @@ http://190.181.61.93:8000/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="famelack-pVAUDpY02IzoVj" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/eaLIJzK.png" tvg-status="live" group-title="General",Goiena Eus
 https://zuzenean.goienamedia.eus/goiena-telebista.m3u8
 #EXTINF:-1 tvg-id="Golden.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/NNd1lYl.png" tvg-status="live" group-title="General",Golden
-http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
+http://168.196.127.137:6001/play/a06y/index.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/SlSbcp3.png" tvg-status="live" group-title="General",Golden Edge
 http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8
 #EXTINF:-1 tvg-id="GoldenPlus.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/OOEkyM2.png" tvg-status="live" group-title="General",Golden Plus
@@ -1816,7 +1806,7 @@ http://15.204.246.24:8080/HBOPOPHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" tvg-status="live" group-title="Movies",HBO Xtreme Latin America
 http://181.78.61.202:8000/play/a02a
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" tvg-status="live" group-title="General",HBO+ Latin America
-http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
+http://15.204.246.24:8080/HBOPlusHD/index.m3u8
 #EXTINF:-1 tvg-id="famelack-YFN0Wt8jkUTjZN" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/2CB5ezq.png" tvg-status="live" group-title="General",HCH
 https://live.streamhch.com/live/streams/hch1.m3u8
 #EXTINF:-1 tvg-id="famelack-c0ayJmoC3gtMTu" tvg-country="EC" tvg-language="Spanish" tvg-logo="https://i.imgur.com/koMQZNX.png" tvg-status="live" group-title="General",Hechos Ecuador
@@ -1830,7 +1820,7 @@ https://fox.hostlagarto.com:8081/hmtv/index.m3u8
 #EXTINF:-1 tvg-id="HeyArnold.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/66c79221b1a34600087e264d/colorLogoSVG.svg" tvg-status="live" group-title="Kids",Hey Arnold!
 https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8
 #EXTINF:-1 tvg-id="HGTVLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" tvg-status="live" group-title="Lifestyle",HGTV Latin America
-http://38.87.224.19:2220/play/a01p/index.m3u8
+https://streaming.onnethn.com/HGTV/index.m3u8
 #EXTINF:-1 tvg-id="famelack-liBr1gRFDG2zfv" tvg-country="US" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",HGTV Latin America Panregional
 https://streaming.onnethn.com/HGTV/index.m3u8
 #EXTINF:-1 tvg-id="HilandoFinoTV.do" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/E7ta6g8.png" tvg-status="down" group-title="General",Hilando Fino TV
@@ -1844,11 +1834,9 @@ https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8
 #EXTINF:-1 tvg-id="History2LatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" tvg-status="live" group-title="Documentary",History 2 Latin America
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
 #EXTINF:-1 tvg-id="HistoryLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" tvg-status="live" group-title="Documentary",History Latin America
-http://138.121.15.230:9002/HISTORY-CHANNEL/index.m3u8
+http://15.204.246.24:8080/HistoryHD/index.m3u8
 #EXTINF:-1 tvg-id="Hits360TV.do" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Cx5V233.jpg" tvg-status="down" group-title="Music",Hits 360 TV
 http://cm.hostlagarto.com:8081/hits360tv/hits360HD.myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="HOLAPlay.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://m.media-amazon.com/images/I/5194tl8duqL.png" tvg-status="down" group-title="Entertainment",HOLA! Play
-https://hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6433/master.m3u8
 #EXTINF:-1 tvg-id="HolaTVLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/i0Qexxd.png" tvg-status="live" group-title="Entertainment",Hola! TV Latin America
 http://168.196.127.137:6001/play/a03q/index.m3u8
 #EXTINF:-1 tvg-id="famelack-JIUy4A1E1JuhXc" tvg-country="CL" tvg-language="Spanish" tvg-logo="https://i.imgur.com/9JKRO3R.png" tvg-status="live" group-title="General",Holvoet TV
@@ -2274,7 +2262,7 @@ https://inliveserver.com:1936/8078/8078/playlist.m3u8
 #EXTINF:-1 tvg-id="MayaTV.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maya_TV_logo.png/960px-Maya_TV_logo.png" tvg-status="down" group-title="News",Maya TV
 https://media.streambrothers.com:19360/8036/8036.m3u8
 #EXTINF:-1 tvg-id="MC.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/TAjbaml.png" tvg-status="live" group-title="General",MC
-http://45.5.118.152:8000/play/a03r/index.m3u8
+http://168.196.127.137:6001/play/a070/index.m3u8
 #EXTINF:-1 tvg-id="MCNTelevision.gt" tvg-country="GT" tvg-language="Spanish" tvg-logo="https://i.imgur.com/SNUaCCw.png" tvg-status="down" group-title="Religious",MCN Television
 https://eu1.servers10.com:8081/8338/index.m3u8
 #EXTINF:-1 tvg-id="MediaTV.pe" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/BAaR5T5.png" tvg-status="live" group-title="General",Media TV
@@ -2329,8 +2317,6 @@ https://eu1.servers10.com:8081/8214/index.m3u8
 https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-P3PQh3YlBALxV5" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/iVfzakA.png" tvg-status="live" group-title="General",Mexiquense TV
 https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
-#EXTINF:-1 tvg-id="MiExtranaObsesion.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/VtxO6KI.png" tvg-status="down" group-title="Series",Mi Extrana Obsesion
-https://jmp2.uk/plu-60e4573c9f963e00077ecf25.m3u8
 #EXTINF:-1 tvg-id="MiMusicaHits.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/z9MlLFL.png" tvg-status="down" group-title="Music",Mi Musica Hits
 http://38.188.186.47:4000/play/a04n/index.m3u8
 #EXTINF:-1 tvg-id="MiMusicaPopular.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/auW6Ve1.png" tvg-status="live" group-title="Music",Mi Musica Popular
@@ -2375,8 +2361,6 @@ https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
 https://jmp2.uk/plu-5f610042272f68000867685b.m3u8
 #EXTINF:-1 tvg-id="famelack-ksZqh8hqVd6zjZ" tvg-country="PY" tvg-language="Spanish" tvg-logo="https://i.imgur.com/sgrEt9z.png" tvg-status="live" group-title="General",MiTV
 https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
-#EXTINF:-1 tvg-id="MizpaTV.sv" tvg-country="SV" tvg-language="Spanish" tvg-logo="https://i.imgur.com/4FPaLYo.jpeg" tvg-status="down" group-title="Religious",Mizpa TV
-http://45.167.2.101:8000/play/a0r7/index.m3u8
 #EXTINF:-1 tvg-id="famelack-5l6qHHkav4dIy1" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/kLy6w9e.jpeg" tvg-status="live" group-title="General",Momento24
 https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
 #EXTINF:-1 tvg-id="MonagasVision.ve" tvg-country="VE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/yfgTa2d.png" tvg-status="down" group-title="General",Monagas Vision
@@ -2409,12 +2393,10 @@ https://altair.hostingnica.net/hls/mtv_stream/index.m3u8
 https://jmp2.uk/plu-638693db857364000781b471.m3u8
 #EXTINF:-1 tvg-id="MTVEmbarazadaalos16.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f98537a5a4341000733aefe/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",MTV Embarazada a los 16
 https://jmp2.uk/plu-5f98537a5a4341000733aefe.m3u8
-#EXTINF:-1 tvg-id="MTVGeordies.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/627d3176d7dfa500077042f1/colorLogoSVG.svg" tvg-status="down" group-title="Entertainment",MTV Geordies
-https://jmp2.uk/plu-627d3176d7dfa500077042f1.m3u8
 #EXTINF:-1 tvg-id="MTVJerseys.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/62ac3d7dc23b400008ae5b5a/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",MTV Jerseys
 https://jmp2.uk/plu-62ac3d7dc23b400008ae5b5a.m3u8
 #EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" tvg-status="live" group-title="Entertainment",MTV Latin America
-https://streaming.onnethn.com/MTV/playlist.m3u8
+http://15.204.246.24:8080/MTVHD/index.m3u8
 #EXTINF:-1 tvg-id="famelack-bdMQX2BCZexBtf" tvg-country="US" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",MTV Latin America Panregional
 https://streaming.onnethn.com/MTV/playlist.m3u8
 #EXTINF:-1 tvg-id="MTVOriginals.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f1aadf373bed3000794d1d7/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",MTV Originals
@@ -2423,6 +2405,14 @@ https://jmp2.uk/plu-5f1aadf373bed3000794d1d7.m3u8
 https://jmp2.uk/plu-620fd9f4afb9a80007a9c6d5.m3u8
 #EXTINF:-1 tvg-id="MTVVerguenzaajena.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/63eb9495a8b227000841bf64/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",MTV Verguenza ajena
 https://jmp2.uk/plu-63eb9495a8b227000841bf64.m3u8
+#EXTINF:-1 tvg-id="MulticableTVLasVegas.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/QYo1eVF.png" tvg-status="live" group-title="General",Multicable TV Las Vegas
+https://restreamer.multicable.hn/memfs/2cc95ebc-2da5-4bd0-b74f-5b0ebb1ec287.m3u8
+#EXTINF:-1 tvg-id="MulticableTVMorazan.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/QYo1eVF.png" tvg-status="live" group-title="General",Multicable TV Morazan
+https://restreamer.multicable.hn/memfs/3addf34d-2147-43f4-8cf0-dc021ec4fc09.m3u8
+#EXTINF:-1 tvg-id="MulticableTVRioLindo.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/QYo1eVF.png" tvg-status="live" group-title="General",Multicable TV Rio Lindo
+https://restreamer.multicable.hn/memfs/298ac7d0-10a0-4a8f-8bff-cb82c98eabd5.m3u8
+#EXTINF:-1 tvg-id="MulticableTVSanAntonio.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/QYo1eVF.png" tvg-status="live" group-title="General",Multicable TV San Antonio
+https://restreamer.multicable.hn/memfs/f77566c6-2137-4447-96dd-4a5aa063a7fd.m3u8
 #EXTINF:-1 tvg-id="MulticanalCatamayo.ec" tvg-country="EC" tvg-language="Spanish" tvg-logo="https://i.imgur.com/IHKBGmu.png" tvg-status="down" group-title="General",Multicanal Catamayo
 https://multicanal.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 #EXTINF:-1 tvg-id="famelack-kOILMSbtSvgFyR" tvg-country="MX" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",MULTIMEDIOS
@@ -2486,7 +2476,7 @@ https://jmp2.uk/plu-64c92f965580090008084968.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" tvg-status="live" group-title="Documentary",National Geographic
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" tvg-status="live" group-title="Documentary",National Geographic Latin America
-http://181.78.12.119:16123/play/ch30
+http://15.204.246.24:8080/NatGeoHD/index.m3u8
 #EXTINF:-1 tvg-id="famelack-g2bTTopTiGfPsS" tvg-country="US" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",National Geographic Latin America Panregional
 https://barinaslive1.boldmss.com/NATGEO/NATGEO.isml/NATGEO.m3u8
 #EXTINF:-1 tvg-id="famelack-waRvUxbKqXuJg8" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Y9k9XSO.png" tvg-status="live" group-title="General",Nativa
@@ -2531,8 +2521,6 @@ https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-LhLrzvZ35u0Jdu" tvg-country="US" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Nick Jr. Latin America Panregional
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-status="down" group-title="Kids",Nickelodeon
-http://90.170.214.40:9700/stream/avatel/nickelodeonhd/master.m3u8
 #EXTINF:-1 tvg-id="NickelodeonClasico.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5ddd7c348520b40009c347e2/colorLogoSVG_1750157292651.svg" tvg-status="live" group-title="Kids",Nickelodeon Clasico
 https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
 #EXTINF:-1 tvg-id="NickelodeonLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-status="live" group-title="Kids",Nickelodeon Latin America
@@ -2686,7 +2674,7 @@ http://45.170.130.224:8000/play/a032/index.m3u8?hls
 #EXTINF:-1 tvg-id="famelack-uhLgXXhXSYkGEa" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/BzBX7Qx.jpeg" tvg-status="live" group-title="General",Parranda Vallenata
 https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
 #EXTINF:-1 tvg-id="PasionesLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/VGnbWjO.png" tvg-status="live" group-title="Entertainment",Pasiones Latin America
-http://190.93.224.42/PASIONES/index.m3u8
+http://15.204.246.24:8080/PasionesHD/index.m3u8
 #EXTINF:-1 tvg-id="PAT.bo" tvg-country="BO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/4A7R2Jt.png" tvg-status="down" group-title="General",PAT
 http://158.172.155.130:8000/play/a0e6/index.m3u8
 #EXTINF:-1 tvg-id="famelack-gOHRYjgt1TQNJc" tvg-country="CL" tvg-language="Spanish" tvg-logo="https://i.imgur.com/oFuWBZO.png" tvg-status="live" group-title="General",Patagonia Radio TV
@@ -2713,13 +2701,11 @@ https://ss2.tvrdomi.com:1936/peraviavision/peraviavision/playlist.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-sGYRHPwZt9ffF9" tvg-country="CL" tvg-language="Spanish" tvg-logo="https://i.imgur.com/eaJVCwM.png" tvg-status="live" group-title="General",Pichilemu TV
 https://5ff3d9babae13.streamlock.net/8028/8028/playlist.m3u8
-#EXTINF:-1 tvg-id="PicosaTV.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/AGFeu7r.png" tvg-status="down" group-title="Music",Picosa TV
-http://45.167.2.101:8000/play/a0sd/index.m3u8
 #EXTINF:-1 tvg-id="famelack-EpThPpEKHWt4bo" tvg-country="PA" tvg-language="Spanish" tvg-logo="https://i.imgur.com/UaQC0l8.jpeg" tvg-status="live" group-title="General",Pindin TV
 https://sistemastr.tropicalmoonmedia.com/live/7C452409423F57ADC960F6405635267F/7.m3u8
 #EXTINF:-1 tvg-id="PiuraTV.pe" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/KnJAqbd.png" tvg-status="live" group-title="General",PiuraTV
 https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="PlaneaTV.pe" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/EoLhvBN.png" tvg-status="down" group-title="General",Planea TV
+#EXTINF:-1 tvg-id="PlaneaTV.pe" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/EoLhvBN.png" tvg-status="live" group-title="General",Planea TV
 https://live-evg8.tv360.bitel.com.pe/bitel/planeatvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-NrKrfT28f0zHMn" tvg-country="PA" tvg-language="Spanish" tvg-logo="https://i.imgur.com/8ZIBs8l.png" tvg-status="live" group-title="General",Planet 100.9 FM
 https://streamlov.alsolnet.com/planet1009fm/live/playlist.m3u8
@@ -2815,8 +2801,6 @@ https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
 https://jmp2.uk/plu-5f1acba0d1f6340007db8843.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMelrosePlace.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/hXDj0fV.png" tvg-status="live" group-title="General",Pluto TV Melrose Place
 https://jmp2.uk/plu-64be745340962900080b55e7.m3u8
-#EXTINF:-1 tvg-id="PlutoTVMiObsesionFavorita.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/6109ab25b84d6a0007504886/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV Mi Obsesion Favorita
-https://jmp2.uk/plu-6109ab25b84d6a0007504886.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMinutoParaGanar.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/go5o1gB.png" tvg-status="live" group-title="Series",Pluto TV Minuto Para Ganar
 https://jmp2.uk/plu-5e46e64dc73db400094b5f0b.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMisteriosMedicos.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/1WDFKF0.png" tvg-status="live" group-title="Series",Pluto TV Misterios Medicos
@@ -3127,14 +3111,14 @@ https://df1aa472ff5b4780a8d91fe319778b4d.mediatailor.us-east-1.amazonaws.com/v1/
 https://9fa8baba055e4a52b0a8d1ae7d78bed8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenFamily-1/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-duHgjkhG7rfbm4" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Rakuten TV Family Movies Spain
 https://b0d59c8c98974e708e5ccb9a27cdfdfc.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6205/master.m3u8
-#EXTINF:-1 tvg-id="RakutenTVTopMovies.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Meew6eX.png" tvg-status="down" group-title="Movies",Rakuten TV Top Movies
-https://1d1b0d4cb6ae4c31985d13221795695b.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6057/master.m3u8
 #EXTINF:-1 tvg-id="RakutenViki.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/pbyd1g2.png" tvg-status="live" group-title="Entertainment",Rakuten Viki
 https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_RakutenViki-1/playlist.m3u8
 #EXTINF:-1 tvg-id="RalyTV.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/W8a1dIa.png" tvg-status="down" group-title="General",Raly TV
 https://cloudvideo.servers10.com:8081/8072/index.m3u8
 #EXTINF:-1 tvg-id="RanchenatoTV.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/TCv5NqN.png" tvg-status="live" group-title="Music",Ranchenato TV
 http://181.78.12.119:16123/play/ch15/index.m3u8
+#EXTINF:-1 tvg-id="RAVEspanol.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Kout3kA.png" tvg-status="live" group-title="General",RAV Espanol
+https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8
 #EXTINF:-1 tvg-id="RBTV.py" tvg-country="PY" tvg-language="Spanish" tvg-logo="https://i.imgur.com/EMFAFX0.png" tvg-status="live" group-title="General",RB TV
 https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8
 #EXTINF:-1 tvg-id="famelack-dLi3714dJiy1F0" tvg-country="PY" tvg-language="Spanish" tvg-logo="https://i.imgur.com/sd9iOIh.png" tvg-status="live" group-title="General",RCC TV
@@ -3270,7 +3254,7 @@ http://38.134.250.110:8000/play/a01p/index.m3u8
 #EXTINF:-1 tvg-id="RumbaMixTV.pe" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/rwA3HIp.png" tvg-status="live" group-title="Music",RumbaMix TV
 https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="RumboMineroTV.pe" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://www.rumbominero.com/wp-content/uploads/2021/05/logo_RM_AM_2.png" tvg-status="live" group-title="General",Rumbo Minero TV
-http://38.87.224.19:2220/play/a049/index.m3u8
+http://45.70.201.81:8000/play/a018/index.m3u8
 #EXTINF:-1 tvg-id="famelack-18JmrTzb6X8HlM" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/OMQq19N.png" tvg-status="live" group-title="General",Runtime Espanol
 https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
 #EXTINF:-1 tvg-id="Ruta66TV.do" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/oY4Xfvq.png" tvg-status="down" group-title="General",Ruta 66 TV
@@ -3363,6 +3347,8 @@ https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8
 https://soportedvb.click:3668/live/simavisiontvlive.m3u8
 #EXTINF:-1 tvg-id="Sintetasnohayparaiso.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/fpwU2IQ.png" tvg-status="live" group-title="Series",Sin tetas no hay paraiso
 https://jmp2.uk/plu-604bdf4e6d0abc0007ba77ad.m3u8
+#EXTINF:-1 tvg-id="SionTV.ar" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/qeroYLq.png" tvg-status="live" group-title="Religious",Sion TV
+https://tv.streamcasthd.com:3536/live/siontvlive.m3u8
 #EXTINF:-1 tvg-id="famelack-inKpcU1CFpY4af" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/123P7dV.png" tvg-status="live" group-title="General",SIPSE TV 8.1
 https://webprod.sipse.com.mx:8080/show/merida.m3u8
 #EXTINF:-1 tvg-id="famelack-bqZG2nHHXJFyOO" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/uiTgClU.png" tvg-status="live" group-title="General",SIPSE TVCUN 8.1
@@ -3412,7 +3398,7 @@ https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="SonyChannel.ar" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" tvg-status="live" group-title="General",Sony Channel
 http://138.121.15.230:9002/SONY/index.m3u8
 #EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" tvg-status="live" group-title="General",Sony Channel Andes
-http://190.93.224.42/SONY-CHANNEL/index.m3u8
+http://15.204.246.24:8080/SonyHD/index.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-status="live" group-title="Movies",Sony Movies Latin America
 http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 #EXTINF:-1 tvg-id="famelack-rZfnfgO93XkAdZ" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Pk8zzTL.jpeg" tvg-status="live" group-title="General",Soona TV
@@ -3450,7 +3436,7 @@ http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-status="down" group-title="Movies",Star Channel
 http://190.61.47.54:8000/play/a035/index.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-status="live" group-title="Movies",Star Channel Latin America
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
+http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 #EXTINF:-1 tvg-id="StreamForce360.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://streamforce360.com/wp-content/uploads/2026/06/logo-streamforce-30-20026-e1782248482848.png" tvg-status="live" group-title="General",StreamForce 360
 https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/16.m3u8
 #EXTINF:-1 tvg-id="famelack-JBY0vsG9zLUttk" tvg-country="CO" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",StreamForce 360 Main
@@ -3512,7 +3498,7 @@ https://trun.suyaitv.cl/memfs/1255a743-cd41-40a8-86c4-d264ee16ebf3.m3u8
 #EXTINF:-1 tvg-id="famelack-Ft6GrAcpJ3Ox5Z" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/I7GuToz.png" tvg-status="live" group-title="General",Suyapa TV
 https://streamingcws30.com/suyapa2/videosuyapa2/playlist.m3u8
 #EXTINF:-1 tvg-id="SVPlus.sv" tvg-country="SV" tvg-language="Spanish" tvg-logo="https://i.imgur.com/bCcnLVL.png" tvg-status="down" group-title="General",SV+
-http://45.167.2.101:8000/play/a0qx/index.m3u8
+http://186.33.26.18:8000/play/a0qx/index.m3u8
 #EXTINF:-1 tvg-id="famelack-Ap4jlb2z9FPcau" tvg-country="CL" tvg-language="Spanish" tvg-logo="https://i.imgur.com/KisHIpA.png" tvg-status="live" group-title="General",T-Vinet
 https://unlimited1-us.dps.live/inet2/inet2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-BbpHSqzjc9SjGN" tvg-country="CL" tvg-language="Spanish" tvg-logo="https://i.imgur.com/PktzDCH.png" tvg-status="live" group-title="General",T13 En Vivo
@@ -3853,6 +3839,8 @@ https://www.youtube-nocookie.com/embed/-o5SvYUpPhM
 https://live-evg11.tv360.bitel.com.pe/bitel/tvtarapotoSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-1M4Le4GYVDf5Ni" tvg-country="VE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/wFC6Xxq.png" tvg-status="live" group-title="General",Televisora de Oriente
 https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
+#EXTINF:-1 tvg-id="TelpinTVCanal2HD.ar" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/qcVSZvo.png" tvg-status="live" group-title="General",Telpin TV Canal 2 HD
+https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8
 #EXTINF:-1 tvg-id="TENCanal10.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/HQiKyHy.jpg" tvg-status="down" group-title="General",TEN Canal 10
 https://raw.githubusercontent.com/BellezaEmporium/IPTV_Exception/master/channels/hn/tentv.m3u8
 #EXTINF:-1 tvg-id="famelack-PIluhlMF5nMowT" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/cPIgs0v.png" tvg-status="live" group-title="General",Tenarenses TV
@@ -3883,8 +3871,6 @@ https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
 https://dipdxjic51jcl.cloudfront.net/out/v1/81f769d780694be488d85811331c8a4f/index.m3u8
 #EXTINF:-1 tvg-id="TigoSports.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" tvg-status="down" group-title="Sports",Tigo Sports
 http://168.196.127.137:6001/play/a0ay/index.m3u8
-#EXTINF:-1 tvg-id="TigoSports.sv" tvg-country="SV" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" tvg-status="down" group-title="Sports",Tigo Sports
-http://45.167.2.101:8000/play/a0pp/index.m3u8
 #EXTINF:-1 tvg-id="TigoSportsPlus.py" tvg-country="PY" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" tvg-status="down" group-title="Sports",Tigo Sports+
 https://stmv7.voxtvhd.com.br/xxvideo/xxvideo/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-7ou9OY1nQUGsSq" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg" tvg-status="live" group-title="General",Tiguerito TV
@@ -3909,8 +3895,6 @@ http://167.249.23.102:8000/play/a0g8/index.m3u8
 http://158.172.155.130:8000/play/a0dp/index.m3u8
 #EXTINF:-1 tvg-id="famelack-xRJ5PYrL3SOh4P" tvg-country="AR" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",TN Todo Noticias
 https://www.youtube-nocookie.com/embed/cb12KmMMDJA
-#EXTINF:-1 tvg-id="TN23.gt" tvg-country="GT" tvg-language="Spanish" tvg-logo="https://i.imgur.com/UtZD3PA.png" tvg-status="down" group-title="News",TN23
-https://d3qt8k30mpy8xx.cloudfront.net/ts:abr.m3u8
 #EXTINF:-1 tvg-id="famelack-pljoB1WwBUzjyZ" tvg-country="NI" tvg-language="Spanish" tvg-logo="https://i.imgur.com/m0Zdxiz.png" tvg-status="live" group-title="General",TN8
 https://streamingcws30.com/tn8/videotn8/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-k0nYFEHOKnqOiZ" tvg-country="CL" tvg-language="Spanish" tvg-logo="https://i.imgur.com/8QbvXva.png" tvg-status="live" group-title="General",TNE
@@ -3920,7 +3904,7 @@ https://ss2.tvrdomi.com:1936/nuevaisabelatv/nuevaisabelatv/playlist.m3u8
 #EXTINF:-1 tvg-id="TNORadio.ve" tvg-country="VE" tvg-language="Spanish" tvg-logo="https://i.ibb.co/0rYsbRk/Logo-TNO-2021-white.png" tvg-status="down" group-title="General",TNO Radio
 https://stmv1.srvstm.com/tnovideo1/tnovideo1/playlist.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" tvg-status="live" group-title="General",TNT Latin America
-http://45.171.64.30:6060/play/a03i/index.m3u8
+http://15.204.246.24:8080/TNTHD/index.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png" tvg-status="live" group-title="Series",TNT Novelas
 http://181.78.79.131:8000/play/a0na
 #EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" tvg-status="down" group-title="Series",TNT Series Latin America
@@ -4218,7 +4202,7 @@ https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8
 #EXTINF:-1 tvg-id="TVMax.pa" tvg-country="PA" tvg-language="Spanish" tvg-logo="https://i.imgur.com/XcrkfGh.png" tvg-status="down" group-title="Entertainment",TVMax
 https://bcovlive-a.akamaihd.net/74f665e9ff8447639d4de4b8b458d8ae/us-east-1/6058004209001/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="TVN.cl" tvg-country="CL" tvg-language="Spanish" tvg-logo="https://i.imgur.com/3FKZHL4.png" tvg-status="live" group-title="General",TVN
-http://138.121.15.230:9002/TVN/index.m3u8
+http://15.204.246.24:8080/TVNHD/index.m3u8
 #EXTINF:-1 tvg-id="famelack-SvxVihPWIwGBzR" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4037-294x165-FFFFFF.jpg" tvg-status="live" group-title="General",TVN
 https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8
 #EXTINF:-1 tvg-id="TVN.pa" tvg-country="PA" tvg-language="Spanish" tvg-logo="https://i.imgur.com/tGeHwxd.png" tvg-status="down" group-title="General",TVN
@@ -4307,6 +4291,8 @@ https://edge.enhdtv.com/8190/index.m3u8
 https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8
 #EXTINF:-1 tvg-id="UNAHUTV.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/GhzaYbK.png" tvg-status="down" group-title="General",UNAH UTV
 https://live-utv.unah.edu.hn/web/salida.m3u8
+#EXTINF:-1 tvg-id="UncionTV.hn" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Amf1a0C.jpeg" tvg-status="live" group-title="Religious",Uncion TV
+https://restreamer.multicable.hn/memfs/2846d90c-9817-4032-bf07-c1f8f4e54c4f.m3u8
 #EXTINF:-1 tvg-id="famelack-68v5jZBiXMRfcB" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://unetvhn.com/wp-content/uploads/2022/09/logo-1.png" tvg-status="live" group-title="General",UNE TV
 https://amixtv.com:8081/unetvhn/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="UneVinalopo.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/WpGR7RQ.png" tvg-status="live" group-title="General",Une Vinalopo
@@ -4334,7 +4320,7 @@ https://5ff3d9babae13.streamlock.net/ubyecbxnfd/ubyecbxnfd/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-JvGEcuMecAcih8" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/7ixWRId.png" tvg-status="live" group-title="General",Unison TV
 https://stream.unison.mx/hls/unisontvatem.m3u8
 #EXTINF:-1 tvg-id="Unitel.bo" tvg-country="BO" tvg-language="Spanish" tvg-logo="https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png" tvg-status="live" group-title="General",Unitel
-http://190.181.61.93:8000/play/1913/index.m3u8
+http://190.181.61.93:8000/play/1910/index.m3u8
 #EXTINF:-1 tvg-id="famelack-EfKZO2yd4jlLmt" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/F0PWpyc.png" tvg-status="live" group-title="General",Unitel
 https://play.agenciastreaming.com:8081/uniteltv/index.m3u8
 #EXTINF:-1 tvg-id="famelack-HowIZnmgVTXqy2" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://pbs.twimg.com/profile_images/720276300888453120/a_SDOmBc_400x400.jpg" tvg-status="live" group-title="General",Uniteve

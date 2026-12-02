@@ -99,6 +99,8 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.
 https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-nSzgFY1wA728Rf" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-status="live" group-title="General",Disney Channel
 https://s6.hopslan.com/disneyX/index.m3u8
+#EXTINF:-1 tvg-id="DisneyTV.de" tvg-country="DE" tvg-language="German" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bd/Disney_TV.svg/revision/latest?cb=20260702151217" tvg-status="live" group-title="Kids",Disney TV
+https://s6.hopslan.com/disneyX/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" tvg-status="live" group-title="Lifestyle",DMAX
 https://s6.hopslan.com/dmaxX/index.m3u8
 #EXTINF:-1 tvg-id="famelack-04DHM2NaCjakkb" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg" tvg-status="live" group-title="General",DMF
@@ -131,8 +133,6 @@ https://folxapp.b-cdn.net/1080p/index.m3u8
 https://folxsloapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="famelack-cmt0eNnG0G5SGu" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/3pGGLLD.png" tvg-status="live" group-title="General",Franken Fernsehen
 https://frankentv.iptv-playoutcenter.de/frankentv/frankentv.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="FrasierBeruhmteGaste.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/6790fa9e1cfc4aa96dfadcef/colorLogoSVG.svg" tvg-status="down" group-title="Comedy",Frasier: Beruhmte Gaste
-https://jmp2.uk/plu-6790fa9e1cfc4aa96dfadcef.m3u8
 #EXTINF:-1 tvg-id="famelack-TIO4oK5UynDpK7" tvg-country="AT" tvg-language="German" tvg-logo="https://i.imgur.com/74gMaPK.png" tvg-status="live" group-title="General",FS1 Salzburg
 https://stream.fs1.tv/hls/webstream.m3u8
 #EXTINF:-1 tvg-id="famelack-KfXvvS2DuTflFJ" tvg-country="AT" tvg-language="German" tvg-logo="https://i.imgur.com/UeomsB3.png" tvg-status="live" group-title="General",Gemeinde TV
@@ -353,44 +353,30 @@ https://jmp2.uk/plu-5d767ae7b456c8cf265ce922.m3u8
 https://jmp2.uk/plu-677e5a3d7bffa6000808dbf2.m3u8
 #EXTINF:-1 tvg-id="PlutoTVBudTerence.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/65b917d333ea860008598a05/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Bud & Terence
 https://jmp2.uk/plu-64be7398e4391c0008cdedfe.m3u8
-#EXTINF:-1 tvg-id="PlutoTVComedyTherapie.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/69b968ba255fecb01f602257/colorLogoSVG_1777380677093.svg" tvg-status="down" group-title="Comedy",Pluto TV Comedy Therapie
-https://jmp2.uk/plu-69b968ba255fecb01f602257.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCrime.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5e7b6c60fd20c50007910bf5/colorLogoSVG.svg" tvg-status="live" group-title="Series",Pluto TV Crime
 https://jmp2.uk/plu-5e7b6c60fd20c50007910bf5.m3u8
 #EXTINF:-1 tvg-id="PlutoTVDeutscheComedy.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/6672f49f61a39900089db68e/colorLogoSVG_1748857140231.svg" tvg-status="live" group-title="Comedy",Pluto TV Deutsche Comedy
 https://jmp2.uk/plu-6672f49f61a39900089db68e.m3u8
 #EXTINF:-1 tvg-id="PlutoTVExplore.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5ad9b8551b95267e225e59c1/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Explore
 https://jmp2.uk/plu-5ad9b8551b95267e225e59c1.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFerneGalaxien.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/68ada46d5190a45dc9c45af1/colorLogoSVG_1773754781519.svg" tvg-status="down" group-title="Movies",Pluto TV Ferne Galaxien
-https://jmp2.uk/plu-68ada46d5190a45dc9c45af1.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFood.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5dc280c9aa218c0009724b4b/colorLogoSVG_1769092247484.svg" tvg-status="live" group-title="Cooking",Pluto TV Food
 https://jmp2.uk/plu-5dc280c9aa218c0009724b4b.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFranBesteMamaMomente.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/69b968e011fc7b9e27c0d958/colorLogoSVG_1777469414817.svg" tvg-status="down" group-title="Comedy",Pluto TV Fran: Beste Mama-Momente
-https://jmp2.uk/plu-69b968e011fc7b9e27c0d958.m3u8
 #EXTINF:-1 tvg-id="PlutoTVHaialarm.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/69b015c5d29cc97de7da4af8/colorLogoSVG_1779802132594.svg" tvg-status="live" group-title="Movies",Pluto TV Haialarm
 https://jmp2.uk/plu-69b015c5d29cc97de7da4af8.m3u8
-#EXTINF:-1 tvg-id="PlutoTVHistorischeSerien.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/68ada3395190a45dc9c445cf/colorLogoSVG_1760957063501.svg" tvg-status="down" group-title="Series",Pluto TV Historische Serien
-https://jmp2.uk/plu-68ada3395190a45dc9c445cf.m3u8
 #EXTINF:-1 tvg-id="PlutoTVHorrorSerien.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/67ff7d9c7fc25e0e72451bc9/colorLogoSVG_1749796238266.svg" tvg-status="live" group-title="Series",Pluto TV Horror-Serien
 https://jmp2.uk/plu-67ff7d9c7fc25e0e72451bc9.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKultComedies.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/66337de656fc840008ff7a65/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Kult Comedies
 https://jmp2.uk/plu-66337de656fc840008ff7a65.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKultfilme.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5dde47b63585b500099f74ec/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Kultfilme
 https://jmp2.uk/plu-5dde47b63585b500099f74ec.m3u8
-#EXTINF:-1 tvg-id="PlutoTVLaughsinSpanish.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/69a554179a3f3bb488c7d2be/colorLogoSVG_1774964411015.svg" tvg-status="down" group-title="Comedy",Pluto TV Laughs in Spanish
-https://jmp2.uk/plu-69a554179a3f3bb488c7d2be.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMovies.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Movies
 https://jmp2.uk/plu-5c5c3b948002db3c3e0b262e.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMystery.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/617aad99b68ef100072608cd/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Mystery
 https://jmp2.uk/plu-617aad99b68ef100072608cd.m3u8
 #EXTINF:-1 tvg-id="PlutoTVNature.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5be1c3f9851dd5632e2c91b2/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Nature
 https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8
-#EXTINF:-1 tvg-id="PlutoTVNordicCrime.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/67d984408d8dc3d7754dccf2/colorLogoSVG_1746817551251.svg" tvg-status="down" group-title="Series",Pluto TV Nordic Crime
-https://jmp2.uk/plu-67d984408d8dc3d7754dccf2.m3u8
 #EXTINF:-1 tvg-id="PlutoTVPolizeiserien.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoSVG_1753350668128.svg" tvg-status="live" group-title="Series",Pluto TV Polizeiserien
 https://jmp2.uk/plu-64be64445dc166000899ce75.m3u8
-#EXTINF:-1 tvg-id="PlutoTVReportagen.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/68ada3edf84960586ad31c7d/colorLogoSVG_1760078182832.svg" tvg-status="down" group-title="Documentary",Pluto TV Reportagen
-https://jmp2.uk/plu-68ada3edf84960586ad31c7d.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSerie.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5dc190f7bfed110009d934c3/colorLogoSVG.svg" tvg-status="live" group-title="Series",Pluto TV Serie
 https://jmp2.uk/plu-5dc190f7bfed110009d934c3.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSitcoms.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/62f53dc6ee9a0400071dc22b/colorLogoPNG.png" tvg-status="live" group-title="Series",Pluto TV Sitcoms
@@ -401,14 +387,10 @@ https://jmp2.uk/plu-61409f8d6feb30000766b675.m3u8
 https://jmp2.uk/plu-6152ee71bf99590007893a11.m3u8
 #EXTINF:-1 tvg-id="PlutoTVStarTrekAnimation.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/69492467ae33e24d916e56cf/colorLogoSVG_1770896970638.svg" tvg-status="live" group-title="Animation",Pluto TV Star Trek: Animation
 https://jmp2.uk/plu-69492467ae33e24d916e56cf.m3u8
-#EXTINF:-1 tvg-id="PlutoTVWeihnachtenimSommer.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/642ad072283aa4000806148c/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Weihnachten im Sommer
-https://jmp2.uk/plu-642ad072283aa4000806148c.m3u8
 #EXTINF:-1 tvg-id="PlutoTVWestern.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoSVG_1732030686225.svg" tvg-status="live" group-title="Movies",Pluto TV Western
 https://jmp2.uk/plu-630dd3b2605f140007e002f5.m3u8
 #EXTINF:-1 tvg-id="PlutoTVWesternSerien.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/682453215c646751955e1204/colorLogoSVG_1758265232754.svg" tvg-status="live" group-title="Series",Pluto TV Western Serien
 https://jmp2.uk/plu-682453215c646751955e1204.m3u8
-#EXTINF:-1 tvg-id="PlutoTVWorstofBundy.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/69b968ca1c36025fd0a3d92d/colorLogoSVG_1777369824096.svg" tvg-status="down" group-title="Comedy",Pluto TV Worst of Bundy
-https://jmp2.uk/plu-69b968ca1c36025fd0a3d92d.m3u8
 #EXTINF:-1 tvg-id="famelack-Ubrmy3xb62Fg9U" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/zZOk3nh.png" tvg-status="live" group-title="General",ProSieben
 https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-ZDDOpXN3O4NOok" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/ProSieben_MAXX_Logo.svg/960px-ProSieben_MAXX_Logo.svg.png" tvg-status="live" group-title="General",ProSieben Maxx
