@@ -474,7 +474,7 @@
     "country": "GR",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8",
+    "url": "http://eu2.tv4e.gr:554/live/smil:myStream.sdp.smil/playlist.m3u8",
     "logo": "https://i.imgur.com/Na0UCV7.png",
     "group": "Religious",
     "language": "Greek"
@@ -2550,7 +2550,7 @@
     "country": "US",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8",
+    "url": "https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8",
     "logo": "https://i.imgur.com/SkHxsJG.png",
     "group": "General",
     "language": "English"
@@ -2622,7 +2622,7 @@
     "country": "US",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master.m3u8",
+    "url": "https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
     "group": "News",
     "language": "English"
@@ -3641,7 +3641,7 @@
     "native_name": "",
     "country": "US",
     "source": "iptv-org",
-    "status": "down",
+    "status": "live",
     "url": "https://cache0.wonvt.st/live/0c4r73315dt0we0fitn3j/master.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
     "group": "Entertainment",
@@ -4306,6 +4306,18 @@
     "logo": "https://i.imgur.com/DBvm7YS.png",
     "group": "General",
     "language": "Spanish"
+  },
+  {
+    "id": "AirConnectTV.fr",
+    "name": "Air Connect TV",
+    "native_name": "",
+    "country": "FR",
+    "source": "iptv-org",
+    "status": "live",
+    "url": "https://tv.airconnectradio.com/live.m3u8",
+    "logo": "https://airconnectradio.com/img/ac-grand-rouge.png",
+    "group": "Music",
+    "language": "French"
   },
   {
     "id": "famelack-SxGvKFIOfyeJ8r",
@@ -5693,7 +5705,7 @@
     "native_name": "المصرية",
     "country": "EG",
     "source": "iptv-org",
-    "status": "live",
+    "status": "down",
     "url": "http://185.9.2.18/chid_247/index.m3u8",
     "logo": "https://i.ibb.co/Kx7wmXCQ/almasriya.png",
     "group": "General",
@@ -8736,18 +8748,6 @@
     "language": "Russian"
   },
   {
-    "id": "ART.gr",
-    "name": "ART",
-    "native_name": "Τηλεάστυ",
-    "country": "GR",
-    "source": "iptv-org",
-    "status": "down",
-    "url": "https://rumble.com/live-hls-dvr/blZcqyKxIWU/playlist.m3u8",
-    "logo": "https://i.imgur.com/mNeLu04.png",
-    "group": "Culture",
-    "language": "Greek"
-  },
-  {
     "id": "ART.ru",
     "name": "ART",
     "native_name": "АРТ",
@@ -10320,6 +10320,18 @@
     "language": "Russian"
   },
   {
+    "id": "AvtoradioUkraine.ua",
+    "name": "Avtoradio Ukraine",
+    "native_name": "Авторадіо Украина",
+    "country": "UA",
+    "source": "iptv-org",
+    "status": "live",
+    "url": "http://138.201.201.47//playlist.php?id=avtoradio_fm",
+    "logo": "https://i.imgur.com/4m6ZnU3.png",
+    "group": "Auto",
+    "language": "Ukrainian"
+  },
+  {
     "id": "famelack-bbgnmWvqEH7zFb",
     "name": "Awaaz India TV",
     "native_name": "",
@@ -10566,7 +10578,7 @@
     "country": "HU",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8",
+    "url": "https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8",
     "logo": "https://i.imgur.com/uVFenKm.png",
     "group": "Entertainment",
     "language": "Serbian"
@@ -11802,7 +11814,7 @@
     "country": "UK",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8",
+    "url": "http://88.212.7.14/live/bbc_first/index.m3u8",
     "logo": "https://i.imgur.com/UBoBYUI.png",
     "group": "Entertainment",
     "language": "Polish"
@@ -14406,7 +14418,7 @@
     "country": "BG",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://213.91.179.28:8000/play/a049",
+    "url": "https://shift03.isp.bg/BNT2_HD/index.m3u8",
     "logo": "https://i.imgur.com/FyTUr9Q.png",
     "group": "General",
     "language": "Bulgarian"
@@ -17717,7 +17729,7 @@
     "native_name": "",
     "country": "NI",
     "source": "iptv-org",
-    "status": "live",
+    "status": "down",
     "url": "http://45.228.234.9:8000/play/a06s/index.m3u8",
     "logo": "https://i.imgur.com/UhEW8cj.png",
     "group": "General",
@@ -20370,7 +20382,7 @@
     "country": "SE",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://jmp2.uk/plu-66a7aa44cd0d31000843942b.m3u8",
+    "url": "https://jmp2.uk/plu-66a7aac9d512590008ab2dcb.m3u8",
     "logo": "https://images.pluto.tv/channels/66a7aa44cd0d31000843942b/colorLogoSVG.svg",
     "group": "Comedy",
     "language": "English"
@@ -20490,7 +20502,7 @@
     "country": "UK",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://213.91.179.28:8000/play/a0c7",
+    "url": "http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8",
     "logo": "https://i.imgur.com/9MrzLb1.png",
     "group": "Kids",
     "language": "English"
@@ -20598,7 +20610,7 @@
     "country": "UK",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://213.91.179.28:8000/play/a08g",
+    "url": "http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
     "group": "Animation",
     "language": "Hungarian"
@@ -20782,6 +20794,18 @@
     "logo": "https://i.imgur.com/7jeoulU.png",
     "group": "Religious",
     "language": "English"
+  },
+  {
+    "id": "CaviTV.gn",
+    "name": "Cavi TV",
+    "native_name": "",
+    "country": "GN",
+    "source": "iptv-org",
+    "status": "live",
+    "url": "https://broadlio.com/hls/tv/cavi-tv.m3u8",
+    "logo": "https://i.imgur.com/kwXzUwd.png",
+    "group": "General",
+    "language": "French"
   },
   {
     "id": "famelack-fZsqiYgAagpTuM",
@@ -22458,7 +22482,7 @@
     "country": "RU",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8",
+    "url": "https://12channel.bonus-tv.ru/cdn/12channel_blackout/playlist.m3u8",
     "logo": "https://i.imgur.com/OA9hm6e.png",
     "group": "General",
     "language": "Russian"
@@ -23832,18 +23856,6 @@
     "language": "French"
   },
   {
-    "id": "famelack-XOcStQc2ybV7B5",
-    "name": "Cine+",
-    "native_name": "",
-    "country": "UA",
-    "source": "famelack",
-    "status": "live",
-    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=567&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2gzMy90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1MjM2MiZzdD12bmp2elZKY2JtUndKMkFzY1l0UWpR",
-    "logo": "https://i.imgur.com/SAtdShq.png",
-    "group": "General",
-    "language": "Ukrainian"
-  },
-  {
     "id": "CinePlusClassic.fr",
     "name": "Cine+ Classic",
     "native_name": "",
@@ -23866,42 +23878,6 @@
     "logo": "https://i.imgur.com/MwFtbnR.jpeg",
     "group": "Movies",
     "language": "French"
-  },
-  {
-    "id": "famelack-0MmC6OrcELni3T",
-    "name": "Cine+ Hit",
-    "native_name": "",
-    "country": "UA",
-    "source": "famelack",
-    "status": "live",
-    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=539&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDAvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI3NDUmc3Q9cVZaQ3Vpd2l3UzEwLW1tMzEwMktDZw==",
-    "logo": "https://i.imgur.com/b3FcLU1.png",
-    "group": "General",
-    "language": "Ukrainian"
-  },
-  {
-    "id": "famelack-ZGN8qIsLaa0z0Z",
-    "name": "Cine+ Kids",
-    "native_name": "",
-    "country": "UA",
-    "source": "famelack",
-    "status": "live",
-    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=540&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNzUvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI5MDYmc3Q9TUtpMWlxbmN6NGFDdjRrdmN0TkVtUQ==",
-    "logo": "https://i.imgur.com/lmfc2u4.png",
-    "group": "General",
-    "language": "Ukrainian"
-  },
-  {
-    "id": "famelack-rM6bcXK61HFKzi",
-    "name": "Cine+ Legend",
-    "native_name": "",
-    "country": "UA",
-    "source": "famelack",
-    "status": "live",
-    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=568&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoMzQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI2Mzgmc3Q9RHdRc3AyN2l6V3J1dllqUEZ5aS1yUQ==",
-    "logo": "https://i.imgur.com/QtOfzSH.png",
-    "group": "General",
-    "language": "Ukrainian"
   },
   {
     "id": "CinePremiere.us",
@@ -25325,7 +25301,7 @@
     "native_name": "",
     "country": "DZ",
     "source": "iptv-org",
-    "status": "down",
+    "status": "live",
     "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
     "logo": "https://i.imgur.com/Ki3ySUE.png",
     "group": "Religious",
@@ -25577,8 +25553,8 @@
     "native_name": "中央新影-发现之旅",
     "country": "CN",
     "source": "iptv-org",
-    "status": "down",
-    "url": "http://125.210.152.18:9090/live/FXZL_750.m3u8",
+    "status": "live",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub",
     "logo": "https://i.imgur.com/2FJfPDx.png",
     "group": "Documentary",
     "language": "Chinese"
@@ -25590,7 +25566,7 @@
     "country": "CN",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8",
+    "url": "http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=",
     "logo": "https://i.imgur.com/4uG8HsQ.png",
     "group": "Movies",
     "language": "Chinese"
@@ -28733,7 +28709,7 @@
     "native_name": "",
     "country": "UK",
     "source": "iptv-org",
-    "status": "live",
+    "status": "down",
     "url": "http://23.237.104.106:8080/DAZN_3/index.m3u8",
     "logo": "https://i.imgur.com/2rXsq2m.png",
     "group": "Sports",
@@ -30960,6 +30936,18 @@
     "language": "English"
   },
   {
+    "id": "DisneyChannelEMEA.uk",
+    "name": "Disney Channel EMEA",
+    "native_name": "",
+    "country": "UK",
+    "source": "iptv-org",
+    "status": "live",
+    "url": "http://5.57.74.130/Disney/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+    "group": "Kids",
+    "language": "English"
+  },
+  {
     "id": "DisneyChannelLatinAmerica.ar",
     "name": "Disney Channel Latin America",
     "native_name": "",
@@ -31894,18 +31882,6 @@
     "logo": "https://i.imgur.com/Z9vxti4.png",
     "group": "General",
     "language": "Thai"
-  },
-  {
-    "id": "Doraemon.us",
-    "name": "Doraemon",
-    "native_name": "",
-    "country": "US",
-    "source": "iptv-org",
-    "status": "down",
-    "url": "https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/0/01/Doraemon_Merch_EN_Logo.svg",
-    "group": "Animation",
-    "language": "English"
   },
   {
     "id": "famelack-kJjByxu6KTTJt4",
@@ -36174,7 +36150,7 @@
     "country": "FR",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://213.91.179.28:8000/play/a05y",
+    "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8",
     "logo": "https://i.imgur.com/olQJgm7.png",
     "group": "Sports",
     "language": "French"
@@ -36198,7 +36174,7 @@
     "country": "FR",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://213.91.179.28:8000/play/a04b",
+    "url": "http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8",
     "logo": "https://i.imgur.com/f56dHgR.png",
     "group": "Sports",
     "language": "French"
@@ -37685,7 +37661,7 @@
     "native_name": "",
     "country": "AR",
     "source": "iptv-org",
-    "status": "live",
+    "status": "down",
     "url": "http://15.204.246.24:8080/FilmArtsHD/index.m3u8",
     "logo": "https://i.imgur.com/ukdmEKD.png",
     "group": "Movies",
@@ -37794,7 +37770,7 @@
     "country": "PL",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://213.91.179.28:8000/play/a06i",
+    "url": "http://88.212.15.50/live/test_filmbox/playlist.m3u8",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
     "group": "Movies",
     "language": "Polish"
@@ -38586,7 +38562,7 @@
     "country": "RO",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8",
+    "url": "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8",
     "logo": "https://assets.antenaplay.ro/2024/02/23/XUKfJwir4MxNeP4nHtG7.png",
     "group": "Sports",
     "language": "English"
@@ -38598,7 +38574,7 @@
     "country": "RO",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://stream1.antenaplay.ro/promo/formula-2-qatar-27-2911/chunklist.m3u8",
+    "url": "https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8",
     "logo": "https://assets.antenaplay.ro/2024/02/28/YW9VML2K4hpFUKMHme97.png",
     "group": "Sports",
     "language": "Romanian"
@@ -39509,7 +39485,7 @@
     "native_name": "",
     "country": "CR",
     "source": "iptv-org",
-    "status": "live",
+    "status": "down",
     "url": "http://45.228.234.9:8000/play/a06o/index.m3u8",
     "logo": "https://premium.futvcr.com/assets/img/logo-premium.png",
     "group": "Sports",
@@ -40980,6 +40956,18 @@
     "language": "Spanish"
   },
   {
+    "id": "GMDTV.gn",
+    "name": "GMD TV",
+    "native_name": "",
+    "country": "GN",
+    "source": "iptv-org",
+    "status": "live",
+    "url": "https://srv1964792.hstgr.cloud/tv/index.m3u8",
+    "logo": "https://i.imgur.com/RpBi6GM.png",
+    "group": "General",
+    "language": "French"
+  },
+  {
     "id": "famelack-omZ8ESluZncX8u",
     "name": "GMM 25",
     "native_name": "",
@@ -41178,7 +41166,7 @@
     "country": "MX",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://168.196.127.137:6001/play/a06y/index.m3u8",
+    "url": "http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8",
     "logo": "https://i.imgur.com/NNd1lYl.png",
     "group": "General",
     "language": "Spanish"
@@ -42309,6 +42297,18 @@
     "url": "https://video1.getstreamhosting.com:1936/8056/8056/playlist.m3u8",
     "logo": "https://i.ibb.co/9gS2Y4G/guidelove-logo.png",
     "group": "Lifestyle",
+    "language": "French"
+  },
+  {
+    "id": "GuineeTV1.gn",
+    "name": "Guinee TV1",
+    "native_name": "",
+    "country": "GN",
+    "source": "iptv-org",
+    "status": "live",
+    "url": "https://playtv4k.live/live/gtv1/index.m3u8",
+    "logo": "https://i.imgur.com/X1AUjHr.png",
+    "group": "Entertainment",
     "language": "French"
   },
   {
@@ -44742,7 +44742,7 @@
     "country": "US",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://168.196.127.137:6001/play/a03q/index.m3u8",
+    "url": "http://15.204.246.24:8080/HOLATVHD/index.m3u8",
     "logo": "https://i.imgur.com/i0Qexxd.png",
     "group": "Entertainment",
     "language": "Spanish"
@@ -45414,7 +45414,7 @@
     "country": "VN",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=190",
+    "url": "https://dethich.pw/htv1/index.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HTV1.png/960px-HTV1.png",
     "group": "General",
     "language": "Vietnamese"
@@ -45438,7 +45438,7 @@
     "country": "VN",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=191",
+    "url": "https://dethich.pw/htv2/index.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d2/HTV2_-_Vie_Channel.png",
     "group": "Entertainment",
     "language": "Vietnamese"
@@ -45510,7 +45510,7 @@
     "country": "VN",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=194",
+    "url": "https://dethich.pw/htv9/index.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bf/HTV9_logo.webp",
     "group": "News",
     "language": "Vietnamese"
@@ -45958,6 +45958,18 @@
     "logo": "https://i.imgur.com/uVt9vBa.png",
     "group": "General",
     "language": "Tamil"
+  },
+  {
+    "id": "IBMSoulTV.gn",
+    "name": "IBM Soul TV",
+    "native_name": "",
+    "country": "GN",
+    "source": "iptv-org",
+    "status": "live",
+    "url": "https://playtv4k.live/live/ibmsoultv/index.m3u8",
+    "logo": "https://i.imgur.com/k8QBM5W.png",
+    "group": "Movies",
+    "language": "French"
   },
   {
     "id": "IBNTV.tz",
@@ -53532,18 +53544,6 @@
     "language": "Catalan"
   },
   {
-    "id": "La5.it",
-    "name": "La5",
-    "native_name": "",
-    "country": "IT",
-    "source": "iptv-org",
-    "status": "down",
-    "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ka)/index.m3u8",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/La5_Mediaset.svg/960px-La5_Mediaset.svg.png",
-    "group": "Entertainment",
-    "language": "Italian"
-  },
-  {
     "id": "famelack-Zkiezd87MXfpb3",
     "name": "LA7",
     "native_name": "",
@@ -57264,6 +57264,18 @@
     "language": "German"
   },
   {
+    "id": "MagicaTv.ec",
+    "name": "Magica Tv",
+    "native_name": "",
+    "country": "EC",
+    "source": "iptv-org",
+    "status": "live",
+    "url": "https://magicatv.4pu.com/hls/stream.m3u8",
+    "logo": "https://i.imgur.com/h4FQuIz.jpg",
+    "group": "Entertainment",
+    "language": "Spanish"
+  },
+  {
     "id": "famelack-nnzZPCLnvZFXmg",
     "name": "Magic PowerRadio",
     "native_name": "",
@@ -60498,7 +60510,7 @@
     "country": "FR",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://45.84.187.172:3001/udp/239.10.10.76:5000",
+    "url": "http://stream.mcquack.net/276/index.m3u8",
     "logo": "https://i.imgur.com/H9ytKPN.png",
     "group": "Music",
     "language": "English"
@@ -62141,9 +62153,33 @@
     "native_name": "",
     "country": "RO",
     "source": "iptv-org",
-    "status": "down",
-    "url": "https://meta.vcdn.biz/bb45aeed3156b62f01b6ca222920d46b_megogo/live/hls/b/700_2500/u_sid/0/o/183161921/rsid/20877e0c-fb47-4c47-a29d-19fadadbccb7/u_uid/2260062697/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/81.196.174.41*asn/u_srvc/109126/u_did/web_c02d0d195494991ada83b5ae2a2f87d6041c11b1b8f79fc86ae5b7b557894fa0/type.live/playlist.m3u8",
+    "status": "live",
+    "url": "http://91.235.165.117:8001/play/a07s/index.m3u8",
     "logo": "https://i.imgur.com/aX70RD2.png",
+    "group": "Music",
+    "language": "Romanian"
+  },
+  {
+    "id": "MoozHits.ro",
+    "name": "Mooz Hits",
+    "native_name": "",
+    "country": "RO",
+    "source": "iptv-org",
+    "status": "live",
+    "url": "http://91.235.165.117:8001/play/a06g/index.m3u8",
+    "logo": "https://i.imgur.com/GwATd3Y.png",
+    "group": "Music",
+    "language": "Romanian"
+  },
+  {
+    "id": "MoozRo.ro",
+    "name": "Mooz Ro!",
+    "native_name": "",
+    "country": "RO",
+    "source": "iptv-org",
+    "status": "live",
+    "url": "http://91.235.165.117:8001/play/a06f/index.m3u8",
+    "logo": "https://i.imgur.com/Ft24x5T.png",
     "group": "Music",
     "language": "Romanian"
   },
@@ -65334,7 +65370,7 @@
     "country": "RO",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8",
+    "url": "https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
     "group": "Documentary",
     "language": "Romanian"
@@ -67458,7 +67494,7 @@
     "country": "RO",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8",
+    "url": "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8",
     "logo": "https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png",
     "group": "Sports",
     "language": "English"
@@ -67697,7 +67733,7 @@
     "native_name": "",
     "country": "US",
     "source": "iptv-org",
-    "status": "down",
+    "status": "live",
     "url": "https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8",
     "logo": "https://i.imgur.com/E84jnP8.png",
     "group": "Kids",
@@ -80130,7 +80166,7 @@
     "country": "RO",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm",
+    "url": "http://91.235.165.117:8001/play/a07x/index.m3u8",
     "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905",
     "group": "Sports",
     "language": "Romanian"
@@ -80142,7 +80178,7 @@
     "country": "RO",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk2%2Fusergenrnd0clv03fyt-got.htm",
+    "url": "http://91.235.165.117:8001/play/a07y/index.m3u8",
     "logo": "https://i.imgur.com/hROcepe.png",
     "group": "Sports",
     "language": "Romanian"
@@ -80154,7 +80190,7 @@
     "country": "RO",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk3%2Fusergenrx4t0l8sybkr-got.htm",
+    "url": "http://91.235.165.117:8001/play/a07z/index.m3u8",
     "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/9/9a/Prima_Sport_3_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205122802",
     "group": "Sports",
     "language": "Romanian"
@@ -80166,7 +80202,7 @@
     "country": "RO",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm",
+    "url": "http://91.235.165.117:8001/play/a080/index.m3u8",
     "logo": "https://i.imgur.com/lqaIIhc.png",
     "group": "Sports",
     "language": "Romanian"
@@ -80849,8 +80885,8 @@
     "native_name": "",
     "country": "BO",
     "source": "iptv-org",
-    "status": "down",
-    "url": "https://giatv.bozztv.com/giatv/giatv-PTVonLINE/PTVonLINE/playlist.m3u8",
+    "status": "live",
+    "url": "https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8",
     "logo": "https://i.imgur.com/vPvR7dX.png",
     "group": "General",
     "language": "Spanish"
@@ -84756,18 +84792,6 @@
     "language": "Russian"
   },
   {
-    "id": "famelack-Nm3WREqkCV8Rax",
-    "name": "RAZ 3",
-    "native_name": "",
-    "country": "UA",
-    "source": "famelack",
-    "status": "live",
-    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=180&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g2NS90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDcxMDcwMCZzdD1MXzZYc2M4elNra3RCaWYyVzU1dWF3",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Raz_3_%282026%29.png",
-    "group": "General",
-    "language": "Ukrainian"
-  },
-  {
     "id": "famelack-8U4fmHOblgoXqY",
     "name": "RAZ 3 International",
     "native_name": "",
@@ -84954,7 +84978,7 @@
     "country": "ID",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://202.150.172.59/RCTIHD/index.m3u8",
+    "url": "https://rplus.inisemar.my.id/rcti.m3u8",
     "logo": "https://i.imgur.com/iLFx8ia.png",
     "group": "General",
     "language": "Indonesian"
@@ -93102,7 +93126,7 @@
     "country": "RO",
     "source": "iptv-org",
     "status": "down",
-    "url": "https://vs2131.vcdn.biz/07f4d8c8729f786dd1bb07d0512b71eb_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/f5e3c4b1-6357-466d-bf95-eb6bc5453333/u_uid/2260062697/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/81.196.174.160*asn/u_srvc/109126/u_did/web_c02d0d195494991ada83b5ae2a2f87d6041c11b1b8f79fc86ae5b7b557894fa0/type.live/playlist.m3u8",
+    "url": "https://vs2131.vcdn.biz/83fb49b0104556c361dcb36ea95fd934_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/e9596a33-a050-4b9b-8272-e207bba1bb6d/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.73*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid3820389301482790180-b4000000.m3u8",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/9/9c/Shop_On_TV.svg/revision/latest?cb=20260124210444",
     "group": "Shop",
     "language": "Romanian"
@@ -93534,7 +93558,7 @@
     "country": "NG",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8",
+    "url": "https://tc1-atunwadigital.streamguys1.com/silverbird/silverbirdtv/playlist.m3u8",
     "logo": "https://i.imgur.com/9jcV9oG.png",
     "group": "News",
     "language": "English"
@@ -94289,7 +94313,7 @@
     "native_name": "",
     "country": "MX",
     "source": "iptv-org",
-    "status": "live",
+    "status": "down",
     "url": "http://45.228.234.9:8000/play/a06b/index.m3u8",
     "logo": "https://i.imgur.com/9onSfMi.png",
     "group": "Sports",
@@ -95085,18 +95109,6 @@
     "url": "https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8",
     "logo": "https://i.imgur.com/MrkQLTp.png",
     "group": "Entertainment",
-    "language": "Ukrainian"
-  },
-  {
-    "id": "famelack-fyG9et2B8LrqxV",
-    "name": "Sonce+",
-    "native_name": "Сонце+",
-    "country": "UA",
-    "source": "famelack",
-    "status": "live",
-    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=1103&source=aHR0cDovLzE3Ni4xMjIuMTI1LjIzOjcwMDAvY2g0My90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTU3LjEyOC4yMzYuMjIzJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1NTE0NiZzdD02SC1HSlEtemw4X1NCQjMzRjVLTUpn",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Sonce%2B_%28logo%29_2024.png",
-    "group": "General",
     "language": "Ukrainian"
   },
   {
@@ -105942,7 +105954,7 @@
     "country": "MX",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://138.121.15.230:9002/TELENOVELAS/index.m3u8",
+    "url": "http://181.78.211.244:8005/play/a09n",
     "logo": "https://i.imgur.com/Rvm38Mu.png",
     "group": "Series",
     "language": "Spanish"
@@ -107898,7 +107910,7 @@
     "country": "TR",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://tv-trt3.live.trt.com.tr/master.m3u8",
+    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243",
     "logo": "https://i.imgur.com/JrWFwBd.png",
     "group": "General",
     "language": "Turkish"
@@ -108114,7 +108126,7 @@
     "country": "UK",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8",
+    "url": "https://jmp2.uk/plu-6304fb268bd95300072d2198.m3u8",
     "logo": "https://i.imgur.com/LK2NFst.png",
     "group": "Series",
     "language": "English"
@@ -108186,7 +108198,7 @@
     "country": "US",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TruTV_2014.svg/960px-TruTV_2014.svg.png",
     "group": "General",
     "language": "English"
@@ -108306,7 +108318,7 @@
     "country": "BD",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8",
+    "url": "https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8",
     "logo": "https://i.imgur.com/2JzlorD.png",
     "group": "Sports",
     "language": "Bengali"
@@ -108546,7 +108558,7 @@
     "country": "TM",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://alpha.tv.online.tm/hls/ch007.m3u8",
+    "url": "https://alpha.tv.online.tm/legacyhls/ch007.m3u8",
     "logo": "https://i.imgur.com/iBBpBx4.png",
     "group": "General",
     "language": "Turkmen"
@@ -108558,7 +108570,7 @@
     "country": "TM",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://alpha.tv.online.tm/hls/ch004.m3u8",
+    "url": "https://alpha.tv.online.tm/legacyhls/ch004.m3u8",
     "logo": "https://i.imgur.com/n6vITLu.png",
     "group": "Sports",
     "language": "Turkmen"
@@ -108570,7 +108582,7 @@
     "country": "TM",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://alpha.tv.online.tm/hls/ch005.m3u8",
+    "url": "https://alpha.tv.online.tm/legacyhls/ch005.m3u8",
     "logo": "https://i.imgur.com/Ap7l2jC.png",
     "group": "Music",
     "language": "Turkmen"
@@ -109146,7 +109158,7 @@
     "country": "FR",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8",
+    "url": "https://hls01ns.antenaplay.ro/hls/tv5-monde-europe-sd/index.m3u8",
     "logo": "https://i.imgur.com/rPAbMSu.png",
     "group": "General",
     "language": "French"
@@ -109230,7 +109242,7 @@
     "country": "CA",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://23.133.220.149/TV5/index.m3u8",
+    "url": "http://192.99.186.30/stream/192/index.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TV5_%28logo%29.svg/960px-TV5_%28logo%29.svg.png",
     "group": "General",
     "language": "French"
@@ -116586,7 +116598,7 @@
     "country": "US",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/UnbeatenSports-v2/playlist.m3u8",
+    "url": "https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8",
     "logo": "https://i.imgur.com/LmkNt3v.png",
     "group": "Sports",
     "language": "English"
@@ -116886,7 +116898,7 @@
     "country": "BO",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://190.181.61.93:8000/play/1910/index.m3u8",
+    "url": "http://190.181.61.93:8000/play/1913/index.m3u8",
     "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
     "group": "General",
     "language": "Spanish"
@@ -117396,6 +117408,18 @@
     "language": "Spanish"
   },
   {
+    "id": "UTravel.ua",
+    "name": "U Travel",
+    "native_name": "",
+    "country": "UA",
+    "source": "iptv-org",
+    "status": "live",
+    "url": "http://194.213.121.1:4321/udp/228.0.0.42:1234",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/U_Travel.svg/1920px-U_Travel.svg.png",
+    "group": "Travel",
+    "language": "Ukrainian"
+  },
+  {
     "id": "famelack-thwTTdpER98ZSZ",
     "name": "Utsav Bharat",
     "native_name": "",
@@ -117750,7 +117774,7 @@
     "country": "EE",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://hls.vantagetv.ee/vclassic_stream/index.m3u8",
+    "url": "https://hls.lulzy.eu/vclassic_1080/index.m3u8",
     "logo": "https://vantagetv.ee/vantage_classic.png",
     "group": "Music",
     "language": "English"
@@ -117762,7 +117786,7 @@
     "country": "EE",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8",
+    "url": "https://hls.lulzy.eu/vdance_1080/index.m3u8",
     "logo": "https://vantagetv.ee/vantage_dance.png",
     "group": "Music",
     "language": "English"
@@ -117774,7 +117798,7 @@
     "country": "EE",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8",
+    "url": "https://hls.lulzy.eu/vmusic_1080/index.m3u8",
     "logo": "https://vantagetv.ee/vantage_music.png",
     "group": "Music",
     "language": "English"
@@ -118793,23 +118817,11 @@
     "native_name": "",
     "country": "TR",
     "source": "iptv-org",
-    "status": "down",
+    "status": "live",
     "url": "https://nord.ayakkabiparti.lol/viasathistory/index.m3u8",
     "logo": "https://i.imgur.com/wRP9XA7.png",
     "group": "Documentary",
     "language": "Turkish"
-  },
-  {
-    "id": "famelack-PfbaswQwxPL2la",
-    "name": "Viasat History",
-    "native_name": "",
-    "country": "UA",
-    "source": "famelack",
-    "status": "live",
-    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=78&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODYvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTM0ODYmc3Q9MVprUlhpb2xfODRPc2RMR2R0VDNzQQ==",
-    "logo": "https://i.imgur.com/39qZ68J.png",
-    "group": "General",
-    "language": "Ukrainian"
   },
   {
     "id": "ViasatKino.ro",
@@ -118834,42 +118846,6 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg",
     "group": "General",
     "language": "English"
-  },
-  {
-    "id": "famelack-8S6XWyiADx3IBB",
-    "name": "Viasat Kino Action",
-    "native_name": "",
-    "country": "UA",
-    "source": "famelack",
-    "status": "live",
-    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=105&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g0Ny90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDU5OTA0MiZzdD1tVWRSQVFvbDY4SHVMTEc2MENpeTFn",
-    "logo": "https://i.imgur.com/HwsNIDK.png",
-    "group": "General",
-    "language": "English"
-  },
-  {
-    "id": "famelack-3KIbg37PQUOdm7",
-    "name": "Viasat Kino Comedy",
-    "native_name": "",
-    "country": "UA",
-    "source": "famelack",
-    "status": "live",
-    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=249&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk4Mzcmc3Q9UzRPS1VZemNocmREQWhnSTJkTDJ5QQ==",
-    "logo": "https://i.imgur.com/qVYt8kP.png",
-    "group": "General",
-    "language": "English"
-  },
-  {
-    "id": "famelack-DrX3v9SZK4N49f",
-    "name": "Viasat Kino World",
-    "native_name": "",
-    "country": "UA",
-    "source": "famelack",
-    "status": "live",
-    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=102&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ==",
-    "logo": "https://i.imgur.com/GPiE2Rb.png",
-    "group": "General",
-    "language": "Russian"
   },
   {
     "id": "famelack-grL6LmvbHNpgqD",
@@ -118918,30 +118894,6 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
     "group": "Documentary",
     "language": "Romanian"
-  },
-  {
-    "id": "famelack-xZQtLilWvREvvM",
-    "name": "Viasat Nature",
-    "native_name": "",
-    "country": "UA",
-    "source": "famelack",
-    "status": "live",
-    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=77&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTMxMTAmc3Q9dTZrbUNadl9LWlpqMllkWVJRbDVBdw==",
-    "logo": "https://i.imgur.com/YY0LfBA.png",
-    "group": "General",
-    "language": "Ukrainian"
-  },
-  {
-    "id": "famelack-ZcTlJjeaCc55j6",
-    "name": "Viasat Serial",
-    "native_name": "",
-    "country": "UA",
-    "source": "famelack",
-    "status": "live",
-    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=599&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDUvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA2MDExNzAmc3Q9VS12czVHQmhOdF9WQXJ4bHVYVzR2dw==",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/b/b3/Viasat_Serial_2026.svg/revision/latest?cb=20261128155213",
-    "group": "General",
-    "language": "Russian"
   },
   {
     "id": "ViasatTrueCrime.pl",
@@ -120414,7 +120366,7 @@
     "country": "VN",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8",
+    "url": "https://dethich.pw/vtv1/index.m3u8",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Logo_VTV1_-_%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_Vi%E1%BB%87t_Nam.svg/960px-Logo_VTV1_-_%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_Vi%E1%BB%87t_Nam.svg.png",
     "group": "General",
     "language": "Vietnamese"
@@ -120438,7 +120390,7 @@
     "country": "VN",
     "source": "iptv-org",
     "status": "live",
-    "url": "http://125hvt.ddns.net:21585/vtv3/playlist.m3u8",
+    "url": "https://dethich.pw/vtv3/index.m3u8",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/VTV3_logo_07-09-2026.png/960px-VTV3_logo_07-09-2026.png",
     "group": "General",
     "language": "Vietnamese"
@@ -120450,7 +120402,7 @@
     "country": "VN",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8",
+    "url": "https://dethich.pw/vtv4/index.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/VTV4_logo_2026.png",
     "group": "General",
     "language": "Vietnamese"
@@ -120510,7 +120462,7 @@
     "country": "VN",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8",
+    "url": "https://dethich.pw/vtv7/index.m3u8",
     "logo": "https://i.ibb.co/Q3twkrbY/IMG-2681.webp",
     "group": "General",
     "language": "Vietnamese"
@@ -120522,7 +120474,7 @@
     "country": "VN",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8",
+    "url": "https://dethich.pw/vtv8/index.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f2/VTV8_logo_2026.png",
     "group": "General",
     "language": "Vietnamese"
@@ -120534,7 +120486,7 @@
     "country": "VN",
     "source": "iptv-org",
     "status": "live",
-    "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8",
+    "url": "https://dethich.pw/vtv9/index.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3b/VTV9_logo_2026.png",
     "group": "General",
     "language": "Vietnamese"
@@ -128278,6 +128230,54 @@
     "logo": "",
     "group": "General",
     "language": ""
+  },
+  {
+    "id": "famelack-XOcStQc2ybV7B5",
+    "name": "Cine+",
+    "native_name": "",
+    "country": "UA",
+    "source": "famelack",
+    "status": "live",
+    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=567&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2gzMy90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1MjM2MiZzdD12bmp2elZKY2JtUndKMkFzY1l0UWpR",
+    "logo": "https://i.imgur.com/SAtdShq.png",
+    "group": "General",
+    "language": "Ukrainian"
+  },
+  {
+    "id": "famelack-0MmC6OrcELni3T",
+    "name": "Cine+ Hit",
+    "native_name": "",
+    "country": "UA",
+    "source": "famelack",
+    "status": "live",
+    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=539&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDAvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI3NDUmc3Q9cVZaQ3Vpd2l3UzEwLW1tMzEwMktDZw==",
+    "logo": "https://i.imgur.com/b3FcLU1.png",
+    "group": "General",
+    "language": "Ukrainian"
+  },
+  {
+    "id": "famelack-ZGN8qIsLaa0z0Z",
+    "name": "Cine+ Kids",
+    "native_name": "",
+    "country": "UA",
+    "source": "famelack",
+    "status": "live",
+    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=540&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNzUvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI5MDYmc3Q9TUtpMWlxbmN6NGFDdjRrdmN0TkVtUQ==",
+    "logo": "https://i.imgur.com/lmfc2u4.png",
+    "group": "General",
+    "language": "Ukrainian"
+  },
+  {
+    "id": "famelack-rM6bcXK61HFKzi",
+    "name": "Cine+ Legend",
+    "native_name": "",
+    "country": "UA",
+    "source": "famelack",
+    "status": "live",
+    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=568&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoMzQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI2Mzgmc3Q9RHdRc3AyN2l6V3J1dllqUEZ5aS1yUQ==",
+    "logo": "https://i.imgur.com/QtOfzSH.png",
+    "group": "General",
+    "language": "Ukrainian"
   },
   {
     "id": "famelack-L4R1E8wNZOzIjT",
@@ -137124,6 +137124,18 @@
     "language": "Dholuo"
   },
   {
+    "id": "famelack-Nm3WREqkCV8Rax",
+    "name": "RAZ 3",
+    "native_name": "",
+    "country": "UA",
+    "source": "famelack",
+    "status": "live",
+    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=180&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g2NS90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDcxMDcwMCZzdD1MXzZYc2M4elNra3RCaWYyVzU1dWF3",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Raz_3_%282026%29.png",
+    "group": "General",
+    "language": "Ukrainian"
+  },
+  {
     "id": "famelack-PjUU6ZmfuLbOka",
     "name": "RCC News 24",
     "native_name": "",
@@ -138274,6 +138286,18 @@
     "logo": "https://i.imgur.com/i54AQic.png",
     "group": "General",
     "language": "Bengali"
+  },
+  {
+    "id": "famelack-fyG9et2B8LrqxV",
+    "name": "Sonce+",
+    "native_name": "",
+    "country": "UA",
+    "source": "famelack",
+    "status": "live",
+    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=1103&source=aHR0cDovLzE3Ni4xMjIuMTI1LjIzOjcwMDAvY2g0My90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTU3LjEyOC4yMzYuMjIzJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1NTE0NiZzdD02SC1HSlEtemw4X1NCQjMzRjVLTUpn",
+    "logo": "",
+    "group": "General",
+    "language": "Ukrainian"
   },
   {
     "id": "famelack-2a4TaziG3BVDVo",
@@ -141826,6 +141850,78 @@
     "logo": "",
     "group": "General",
     "language": ""
+  },
+  {
+    "id": "famelack-PfbaswQwxPL2la",
+    "name": "Viasat History",
+    "native_name": "",
+    "country": "UA",
+    "source": "famelack",
+    "status": "live",
+    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=78&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODYvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTM0ODYmc3Q9MVprUlhpb2xfODRPc2RMR2R0VDNzQQ==",
+    "logo": "https://i.imgur.com/39qZ68J.png",
+    "group": "General",
+    "language": "Ukrainian"
+  },
+  {
+    "id": "famelack-8S6XWyiADx3IBB",
+    "name": "Viasat Kino Action",
+    "native_name": "",
+    "country": "UA",
+    "source": "famelack",
+    "status": "live",
+    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=105&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g0Ny90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDU5OTA0MiZzdD1tVWRSQVFvbDY4SHVMTEc2MENpeTFn",
+    "logo": "https://i.imgur.com/HwsNIDK.png",
+    "group": "General",
+    "language": "English"
+  },
+  {
+    "id": "famelack-3KIbg37PQUOdm7",
+    "name": "Viasat Kino Comedy",
+    "native_name": "",
+    "country": "UA",
+    "source": "famelack",
+    "status": "live",
+    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=249&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk4Mzcmc3Q9UzRPS1VZemNocmREQWhnSTJkTDJ5QQ==",
+    "logo": "https://i.imgur.com/qVYt8kP.png",
+    "group": "General",
+    "language": "English"
+  },
+  {
+    "id": "famelack-DrX3v9SZK4N49f",
+    "name": "Viasat Kino World",
+    "native_name": "",
+    "country": "UA",
+    "source": "famelack",
+    "status": "live",
+    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=102&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ==",
+    "logo": "https://i.imgur.com/GPiE2Rb.png",
+    "group": "General",
+    "language": "Russian"
+  },
+  {
+    "id": "famelack-xZQtLilWvREvvM",
+    "name": "Viasat Nature",
+    "native_name": "",
+    "country": "UA",
+    "source": "famelack",
+    "status": "live",
+    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=77&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTMxMTAmc3Q9dTZrbUNadl9LWlpqMllkWVJRbDVBdw==",
+    "logo": "https://i.imgur.com/YY0LfBA.png",
+    "group": "General",
+    "language": "Ukrainian"
+  },
+  {
+    "id": "famelack-ZcTlJjeaCc55j6",
+    "name": "Viasat Serial",
+    "native_name": "",
+    "country": "UA",
+    "source": "famelack",
+    "status": "live",
+    "url": "https://777905.live.tvstitch.com/playlist.m3u8?master=599&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDUvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA2MDExNzAmc3Q9VS12czVHQmhOdF9WQXJ4bHVYVzR2dw==",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/b/b3/Viasat_Serial_2026.svg/revision/latest?cb=20261128155213",
+    "group": "General",
+    "language": "Russian"
   },
   {
     "id": "famelack-pcg1ebiGct2RCG",
