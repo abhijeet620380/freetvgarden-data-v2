@@ -35,8 +35,8 @@ http://trk555.tv:8888/live
 http://91.214.48.158:4022/udp/224.2.2.4:10000
 #EXTINF:-1 tvg-id="famelack-DnX6s8UUlBogeL" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/0dRS4Cb.png" tvg-status="live" group-title="General",86
 https://sitv.ru/hls/s86.m3u8
-#EXTINF:-1 tvg-id="A2.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/NqHla2V.png" tvg-native-name="А2" tvg-status="down" group-title="Series",A2
-http://s7.merlive.am/Amedia2/index.m3u8
+#EXTINF:-1 tvg-id="A2.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/NqHla2V.png" tvg-native-name="А2" tvg-status="live" group-title="Series",A2
+http://58.147.140.106:8000/play/a0jj/index.m3u8
 #EXTINF:-1 tvg-id="AbazaTV.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/7Jo7UAf.png" tvg-native-name="Абаза ТВ" tvg-status="live" group-title="General",Abaza TV
 https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8
 #EXTINF:-1 tvg-id="famelack-mAl50UnEXvw3NE" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/StFfPaI.png" tvg-native-name="Афонтово" tvg-status="live" group-title="General",Afontovo
@@ -57,6 +57,8 @@ http://46.32.176.50/anitv/index.m3u8
 http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-Dp26BhBSy3QLvt" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/blAtdkJ.png" tvg-native-name="Архыз 24" tvg-status="live" group-title="General",Arkhyz 24
 https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
+#EXTINF:-1 tvg-id="Arktika24.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/kmbdyr6.png" tvg-native-name="Арктика 24" tvg-status="live" group-title="General",Arktika 24
+https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
 #EXTINF:-1 tvg-id="famelack-3sxG7fzO8BuxxG" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/DBpVeb0.png" tvg-native-name="Арсенал" tvg-status="live" group-title="General",Arsenal
 https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ART.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://optim.tildacdn.com/tild3134-3836-4338-a138-666666653363/-/format/webp/__.png.webp" tvg-native-name="АРТ" tvg-status="live" group-title="Culture",ART
@@ -74,11 +76,13 @@ https://fs.uplink.kz/atameken/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="famelack-kNhCBQ568qE2sj" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/sVc8cFt.png" tvg-native-name="Авто Плюс" tvg-status="live" group-title="General",Auto Plus
 https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Avto24.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/GXSXmN2.png" tvg-native-name="Авто24" tvg-status="live" group-title="Auto",Avto24
-http://s7.merlive.am/avto24/index.m3u8
+http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 tvg-id="famelack-j0t6b1I6SBTscN" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/lW3WIBD.png" tvg-status="live" group-title="General",Baby Time
 https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Balabol.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/balabol_vse.jpg" tvg-native-name="Балабол" tvg-status="live" group-title="Series",Balabol
 https://cdn-dvr.ntv.ru/Balabol/index.m3u8
+#EXTINF:-1 tvg-id="Bashkortostan24.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/s34Wtz6.png" tvg-native-name="Башкортостан 24" tvg-status="live" group-title="General",Bashkortostan 24
+https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8
 #EXTINF:-1 tvg-id="Belarus24.by" tvg-country="BY" tvg-language="Russian" tvg-logo="https://i.imgur.com/BP7tY6F.png" tvg-native-name="Беларусь 24" tvg-status="live" group-title="News",Belarus-24
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Belarus4.by" tvg-country="BY" tvg-language="Russian" tvg-logo="https://i.imgur.com/XNkQrMr.png" tvg-native-name="Беларусь 4" tvg-status="live" group-title="General",Belarus-4
@@ -101,7 +105,7 @@ http://stream.mcquack.net/364/index.m3u8
 http://88.212.15.50/live/test_bober/playlist.m3u8
 #EXTINF:-1 tvg-id="BoksTV.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/R1UjyfX.png" tvg-native-name="Бокс ТВ" tvg-status="live" group-title="Sports",Boks TV
 http://s7.merlive.am/BoxTV/index.m3u8
-#EXTINF:-1 tvg-id="Bollywood.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/YLQRnXt.png" tvg-status="live" group-title="Movies",Bollywood
+#EXTINF:-1 tvg-id="Bollywood.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/YLQRnXt.png" tvg-status="down" group-title="Movies",Bollywood
 http://176.118.197.101/Bollywood_HD/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGE.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/qYObfrG.png" tvg-status="live" group-title="Music",BRIDGE
 http://178.134.1.158:8081/BRIDGE/index.m3u8
@@ -140,7 +144,7 @@ https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel10.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/k8JjFDw.png" tvg-native-name="10 канал" tvg-status="live" group-title="General",Channel 10
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
 #EXTINF:-1 tvg-id="Channel12.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/OA9hm6e.png" tvg-native-name="12 канал" tvg-status="live" group-title="General",Channel 12
-https://12channel.bonus-tv.ru/cdn/12channel_blackout/playlist.m3u8
+https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel4.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/00/Channel4_logo.jpg" tvg-native-name="Четвёртый канал" tvg-status="live" group-title="General",Channel 4
 http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel5.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png" tvg-native-name="Пятый канал" tvg-status="live" group-title="General",Channel 5
@@ -223,8 +227,6 @@ https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
 https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-WM8ZbaFb6rajI2" tvg-country="UZ" tvg-language="Russian" tvg-logo="https://i.imgur.com/APM2ej5.jpeg" tvg-status="live" group-title="General",Dasturxon TV
 https://stream8.cinerama.uz/1206/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="Detskimir.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://xml-epgservice.cdnvideo.ru/EPGService/hs/xmldata/852f4b92-cae5-463e-aad6-cd8844c5a49/logo/51.png" tvg-native-name="Детский мир" tvg-status="live" group-title="Kids",Detski mir
-http://s7.merlive.am/DetskiMir/index.m3u8
 #EXTINF:-1 tvg-id="famelack-ixmcg0qBwezEhM" tvg-country="RU" tvg-language="Russian" tvg-logo="https://mt.media/upload/iblock/c22/pndw8yi2jwgppdrjikm3eusqp8087kr3.png" tvg-native-name="Детский" tvg-status="live" group-title="General",Detskiy
 https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Detskoekino.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/dJqFRhQ.png" tvg-native-name="Детское кино" tvg-status="down" group-title="Movies",Detskoe kino
@@ -275,7 +277,7 @@ https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv
 https://s7.iptv-24.net/1439/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-zHRzx1BQHIMJEZ" tvg-country="RU" tvg-language="Russian" tvg-logo="" tvg-status="live" group-title="General",Eurosport 2 Russia
 https://s7.iptv-24.net/1452/playlist.m3u8
-#EXTINF:-1 tvg-id="Evrokino.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/8LPtPf6.png" tvg-native-name="Еврокино" tvg-status="live" group-title="Movies",Evrokino
+#EXTINF:-1 tvg-id="Evrokino.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/8LPtPf6.png" tvg-native-name="Еврокино" tvg-status="down" group-title="Movies",Evrokino
 http://stream.mcquack.net/385/index.m3u8
 #EXTINF:-1 tvg-id="ExtremeSportsChannel.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png" tvg-status="down" group-title="Sports",Extreme Sports Channel
 http://46.32.176.50/extremesport/index.m3u8
@@ -331,7 +333,7 @@ https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-QyASYgL5e57Tu7" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/Abg1fct.png" tvg-native-name="Хузур ТВ" tvg-status="live" group-title="General",Huzur TV
 https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
-#EXTINF:-1 tvg-id="IllusionPlus.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/9GvuHQ5.png" tvg-native-name="Иллюзион+" tvg-status="live" group-title="Movies",Illusion+
+#EXTINF:-1 tvg-id="IllusionPlus.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/9GvuHQ5.png" tvg-native-name="Иллюзион+" tvg-status="down" group-title="Movies",Illusion+
 http://176.118.197.101/Illuzion+/index.m3u8
 #EXTINF:-1 tvg-id="India.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/xDVcDOc.png" tvg-native-name="Индия" tvg-status="down" group-title="Entertainment",India
 https://fs.uplink.kz/india/mono.m3u8?token=onlinetv
@@ -349,12 +351,14 @@ https://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
 https://www.youtube-nocookie.com/embed/n3GUT2GbHqg
 #EXTINF:-1 tvg-id="famelack-SO5UU0dDwSV4en" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/K3PSHiT.png" tvg-native-name="Капитан Фантастика" tvg-status="live" group-title="General",Kapitan Fantastika
 https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="KHL.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/RgdHdOV.png" tvg-native-name="КХЛ" tvg-status="live" group-title="Sports",KHL
+#EXTINF:-1 tvg-id="Kavkaz24.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/DyJw1Pi.png" tvg-native-name="Кавказ 24" tvg-status="live" group-title="General",Kavkaz 24
+https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
+#EXTINF:-1 tvg-id="KHL.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/RgdHdOV.png" tvg-native-name="КХЛ" tvg-status="down" group-title="Sports",KHL
 http://176.118.197.101/KHL/index.m3u8
 #EXTINF:-1 tvg-id="KHLPrime.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/pwxT0ON.png" tvg-status="down" group-title="Sports",KHL Prime
 http://stream.mcquack.net/178/index.m3u8
 #EXTINF:-1 tvg-id="Kineko.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/Otfvlmf.png" tvg-native-name="Кинеко" tvg-status="live" group-title="Movies",Kineko
-http://s7.merlive.am/kineko/index.m3u8
+http://185.121.1.163:8083/Kineko/index.m3u8
 #EXTINF:-1 tvg-id="Kino1.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/zsCPLs4.png" tvg-native-name="Кино 1" tvg-status="live" group-title="Movies",Kino 1
 http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 tvg-id="Kino1.ua" tvg-country="UA" tvg-language="Russian" tvg-logo="https://i.imgur.com/FWVxBWI.png" tvg-status="down" group-title="Movies",Kino 1
@@ -369,6 +373,8 @@ https://flussonic.linkintel.ru/kino-tv/index.m3u8
 https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kinokomedija.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/dVjtth0.png" tvg-native-name="Кинокомедия" tvg-status="live" group-title="Comedy",Kinokomedija
 http://s7.merlive.am/Kinokomedia/index.m3u8
+#EXTINF:-1 tvg-id="Kinoman.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/38yMv7L.png" tvg-native-name="Киноман" tvg-status="live" group-title="Movies",Kinoman
+http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 tvg-id="Kinomix.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/D4q2XUT.png" tvg-native-name="Киномикс" tvg-status="live" group-title="Movies",Kinomix
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 tvg-id="famelack-4CPujDIaOFYuUc" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/nNjMyAq.png" tvg-native-name="Кинопоказ" tvg-status="live" group-title="General",Kinopokaz
@@ -378,16 +384,16 @@ https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="KinoSat.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/7KsNvBz.png" tvg-native-name="КиноСат" tvg-status="down" group-title="Movies",KinoSat
 http://31.148.48.15/Kineko/index.m3u8
 #EXTINF:-1 tvg-id="Kinosemja.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/4BF5VeK.png" tvg-native-name="Киносемья" tvg-status="live" group-title="Movies",Kinosemja
-http://s7.merlive.am/Kinosemya/index.m3u8
+http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 tvg-id="famelack-MmRYTko1DhaoGY" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/iao7zLZ.png" tvg-native-name="Киносерия" tvg-status="live" group-title="General",Kinoseriya
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="famelack-zMHUe24T0eMU11" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/ZRaWqxj.png" tvg-native-name="Киносвидание" tvg-status="live" group-title="General",Kinosvidanie
 https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kinouzhas.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/mAcAAQF.png" tvg-native-name="Киноужас" tvg-status="live" group-title="Movies",Kinouzhas
-http://s7.merlive.am/Kinoujas/index.m3u8
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
 #EXTINF:-1 tvg-id="KlukvaTV.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://static.kion.ru/tv/channels/images/formats/BLACK_AND_WHITE_40b55fc4ef89aea4a0dff4477f5c14e7.png" tvg-native-name="Клюква ТВ" tvg-status="live" group-title="Entertainment",Klukva TV
 https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
-#EXTINF:-1 tvg-id="Komedia.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/VRC5juh.png" tvg-native-name="Комедия" tvg-status="live" group-title="Comedy",Komedia
+#EXTINF:-1 tvg-id="Komedia.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/VRC5juh.png" tvg-native-name="Комедия" tvg-status="down" group-title="Comedy",Komedia
 http://176.118.197.101/Komediya/index.m3u8
 #EXTINF:-1 tvg-id="Komediynoe.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/cEKe8XC.png" tvg-native-name="Комедийное" tvg-status="down" group-title="Comedy",Komediynoe
 http://stream.mcquack.net/74/index.m3u8
@@ -463,12 +469,12 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="MirBelogorya.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://mirbelogorya.ru/images/logo/Logo_Mir_Belogorya_purple_gradient.png" tvg-native-name="Мир Белогорья" tvg-status="live" group-title="General",Mir Belogorya
 http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
-#EXTINF:-1 tvg-id="MirSeriala.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/uzj7wVp.png" tvg-native-name="Мир Сериала" tvg-status="live" group-title="Series",Mir Seriala
+#EXTINF:-1 tvg-id="MirSeriala.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/uzj7wVp.png" tvg-native-name="Мир Сериала" tvg-status="down" group-title="Series",Mir Seriala
 http://176.118.197.101/MirSeriala/index.m3u8
 #EXTINF:-1 tvg-id="MMATVcom.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/QhdxNsB.png" tvg-status="live" group-title="Sports",MMA-TV.com
 https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="MosfilmGoldCollection.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/95Y8jb6.png" tvg-native-name="Мосфильм Золотая коллекция" tvg-status="live" group-title="Movies",Mosfilm Gold Collection
-http://31.222.235.15/mosfilm/index.m3u8
+http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 tvg-id="famelack-P3LDP54vU2oJPU" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/gXbUMVy.png" tvg-native-name="Москва 24" tvg-status="live" group-title="General",Moskva 24
 https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
 #EXTINF:-1 tvg-id="famelack-1UyRpSwD3INbAX" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/QDqDQzt.png" tvg-native-name="Москва. Доверие" tvg-status="live" group-title="General",Moskva. Doveriye
@@ -493,8 +499,8 @@ https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 #EXTINF:-1 tvg-id="MuzTV.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/BtqrHmz.png" tvg-native-name="Муз-ТВ" tvg-status="live" group-title="Music",Muz-TV
 https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Muzhskoekino.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/8RN3tQC.png" tvg-native-name="Мужское кино" tvg-status="down" group-title="Movies",Muzhskoe kino
-http://stream.mcquack.net/107/index.m3u8
+#EXTINF:-1 tvg-id="Muzhskoekino.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/8RN3tQC.png" tvg-native-name="Мужское кино" tvg-status="live" group-title="Movies",Muzhskoe kino
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="famelack-y7lSiRfLjJWgvc" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/xyztpBf.png" tvg-native-name="Мужской" tvg-status="live" group-title="General",Muzhskoy
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:-1 tvg-id="Muzyka1.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/DIKe5vA.png" tvg-native-name="Музыка 1" tvg-status="live" group-title="Music",Muzyka 1
@@ -664,7 +670,7 @@ http://s7.merlive.am/rtgtv/index.m3u8
 #EXTINF:-1 tvg-id="RTN.us" tvg-country="US" tvg-language="Russian" tvg-logo="https://i.imgur.com/jjUzuLV.png" tvg-status="down" group-title="General",RTN
 http://4.59.210.197:8815/udp/127.0.0.1:6002
 #EXTINF:-1 tvg-id="RTRPlaneta.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/T42cuYx.png" tvg-native-name="РТР-Планета" tvg-status="live" group-title="General",RTR-Planeta
-https://stream.smotrim.ru/hls/planeta_rtr_asia/playlist.m3u8?entity=channel&id=511&sign=d1fe06cd922b67e412719536998fa43d
+https://streaming.televizor-24-tochka.ru/live/211.m3u8
 #EXTINF:-1 tvg-id="RTVi.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/1AEhXyS.png" tvg-status="live" group-title="General",RTVi
 https://shift03.isp.bg/RTVi/index.m3u8
 #EXTINF:-1 tvg-id="famelack-umGNcTv4RDojAI" tvg-country="US" tvg-language="Russian" tvg-logo="https://www.einpresswire.com/image/large/960869/logo-rtvi-us.png#676x536" tvg-status="live" group-title="General",RTVi US
@@ -705,6 +711,8 @@ http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
 https://sitv.ru/hls/stv.m3u8
 #EXTINF:-1 tvg-id="famelack-0iCtP4Yw0JqFxI" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/FfULLr1.png" tvg-native-name="Салям" tvg-status="live" group-title="General",Salyam
 https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
+#EXTINF:-1 tvg-id="Samara24.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/YUe3Dwd.png" tvg-native-name="Самара 24" tvg-status="live" group-title="General",Samara 24
+https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8
 #EXTINF:-1 tvg-id="famelack-8Hde8aJv6IJm4i" tvg-country="RU" tvg-language="Russian" tvg-logo="https://samaragis.ru/wp-includes/images/logo.png" tvg-native-name="Самара-ГИС" tvg-status="live" group-title="General",Samara-GIS
 https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="famelack-hQgDaeyJfdzNfx" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/9At4oG7.png" tvg-native-name="Санкт-Петербург" tvg-status="live" group-title="General",Sankt-Peterburg
@@ -733,6 +741,8 @@ http://stream.mcquack.net/75/index.m3u8
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ShotTV.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/MLSG7tA.png" tvg-status="live" group-title="Movies",Shot TV
 http://s7.merlive.am/SHOTTV/index.m3u8
+#EXTINF:-1 tvg-id="Sibir24.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/jgwQPl0.png" tvg-native-name="Сибирь 24" tvg-status="live" group-title="General",Sibir 24
+https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8
 #EXTINF:-1 tvg-id="famelack-OU8aCzJR3XgtbJ" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/S2QJ3bc.png" tvg-native-name="Симферополь 24" tvg-status="live" group-title="General",Simferopol 24
 https://simf.1tvcrimea.ru/simferopol24.m3u8
 #EXTINF:-1 tvg-id="Skorayapomoshch.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg" tvg-native-name="Скорая помощь" tvg-status="live" group-title="Series",Skoraya pomoshch
@@ -783,7 +793,7 @@ https://live-3.otcnet.ru/sportivny/index.m3u8
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-HNOf8nkgiaINaY" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/eGuGHnZ.png" tvg-status="live" group-title="General",Star Family
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="STARTAir.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://images.iptv.rt.ru/images/d60qp8omife4gis72tk0.png" tvg-status="live" group-title="Movies",START Air
+#EXTINF:-1 tvg-id="STARTAir.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://images.iptv.rt.ru/images/d60qp8omife4gis72tk0.png" tvg-status="down" group-title="Movies",START Air
 http://176.118.197.101/START_AIR/index.m3u8
 #EXTINF:-1 tvg-id="StartTriumf.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/L9jTieL.png" tvg-native-name="Старт Триумф" tvg-status="down" group-title="Sports",Start Triumf
 https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
@@ -794,7 +804,7 @@ https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="STS.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/ilUzAeb.png" tvg-native-name="СТС" tvg-status="live" group-title="Family",STS
 http://31.148.5.241/kanal_13/index.m3u8
 #EXTINF:-1 tvg-id="STSkids.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/o9kLpAL.png" tvg-native-name="СТС kids" tvg-status="live" group-title="Kids",STS kids
-http://s7.merlive.am/STSkids/index.m3u8
+http://stream.mcquack.net/197/index.m3u8
 #EXTINF:-1 tvg-id="STSLove.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/3/35/%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg/1920px-%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg.png" tvg-native-name="СТС Love" tvg-status="live" group-title="Family",STS Love
 https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8
 #EXTINF:-1 tvg-id="Subbota.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/nsk8PpB.png" tvg-native-name="Суббота!" tvg-status="live" group-title="Entertainment",Subbota!
@@ -917,6 +927,8 @@ http://5.188.159.128:8070/udar/index.m3u8
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-3OOeiozk8ilduN" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/r3u0mxr.png" tvg-status="live" group-title="General",Univer TV
 https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Ural24.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/eoI4KuB.png" tvg-native-name="Урал 24" tvg-status="live" group-title="General",Ural 24
+https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
 #EXTINF:-1 tvg-id="famelack-9ria4ZfYku6lmO" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/mf13haG.png" tvg-native-name="Усадьба" tvg-status="live" group-title="General",Usadba
 https://stream8.cinerama.uz/1427/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="famelack-QCJumJIeWNNAUV" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/jNJkLHl.png" tvg-native-name="В гостях у сказки" tvg-status="live" group-title="General",V gostyakh u skazki
@@ -989,12 +1001,14 @@ http://178.134.1.158:8081/vkus/index.m3u8
 https://streaming.thestream.cyou/live/7006.m3u8
 #EXTINF:-1 tvg-id="famelack-CX3tgybrTddfmZ" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/xHs1pr1.png" tvg-native-name="Волга" tvg-status="live" group-title="General",Volga
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8
+#EXTINF:-1 tvg-id="Volgograd24.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/gFMnaU5.png" tvg-native-name="Волгоград 24" tvg-status="live" group-title="General",Volgograd 24
+https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8
 #EXTINF:-1 tvg-id="famelack-hpYinYTd4zpJZX" tvg-country="RU" tvg-language="Russian" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png" tvg-native-name="Волейбол" tvg-status="live" group-title="General",Volleyball
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 #EXTINF:-1 tvg-id="VoprosyiOtvety.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/yjETxk1.png" tvg-native-name="Вопросы и ответы" tvg-status="down" group-title="Entertainment",Voprosy i Otvety
 http://stream.mcquack.net/76/index.m3u8
 #EXTINF:-1 tvg-id="Vostok24.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/YEXDsMn.png" tvg-native-name="Восток 24" tvg-status="live" group-title="General",Vostok 24
-http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_VOSTOK24_OTT/variant.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8
 #EXTINF:-1 tvg-id="Vremya.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/jZlj3ga.png" tvg-native-name="Время" tvg-status="live" group-title="General",Vremya
 https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8
 #EXTINF:-1 tvg-id="YaltaTV.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://img.cataloxy.ru/fl/97/e3/808131.gif" tvg-status="down" group-title="General",Yalta TV
@@ -1007,6 +1021,8 @@ https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
 https://streaming.televizor-24-tochka.ru/live/25.m3u8
 #EXTINF:-1 tvg-id="famelack-lE8FGDKaDJpLSG" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/RoYd5pz.png" tvg-native-name="Загородная жизнь" tvg-status="live" group-title="General",Zagorodnaya Zhizn
 https://stream8.cinerama.uz/1044/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Zapad24.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/HerCP0u.png" tvg-native-name="Запад 24" tvg-status="live" group-title="General",Zapad 24
+https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
 #EXTINF:-1 tvg-id="famelack-TNudB3BSBl4YOP" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/jedtE5l.png" tvg-native-name="Здоровое ТВ" tvg-status="live" group-title="General",Zdorovoe TV
 https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="famelack-jPRSsH8WhbxEFJ" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/onNv1tM.png" tvg-native-name="Живая Планета" tvg-status="live" group-title="General",Zhivaya Planeta
