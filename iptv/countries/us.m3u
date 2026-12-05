@@ -206,7 +206,9 @@ https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8
 #EXTINF:-1 tvg-id="famelack-EqhHuVEy2m9qrh" tvg-country="US" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Adrenaline+
 https://a-cdn.klowdtv.com/live3/adr_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="AdultSwim.us" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" tvg-status="live" group-title="Entertainment",Adult Swim
-https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8
+https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
+#EXTINF:-1 tvg-id="AdultSwimAquaTeenHungerForce.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/cvnniFH.png" tvg-status="live" group-title="Animation",Adult Swim Aqua Teen Hunger Force
+https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8
 #EXTINF:-1 tvg-id="famelack-dK8PVX2owrcCxQ" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Adult Swim West [Not 24/7;Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="famelack-OHK9Q24Af2dY0x" tvg-country="US" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",AfroLand African
@@ -317,8 +319,6 @@ https://www.youtube-nocookie.com/embed/ieWEsxh3R6c
 https://aegis-cloudfront-1.tubi.video/a0713659-0883-4501-9aba-f7e651becae9/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-u1FAnCJwVqIehp" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/4d65Bev.png" tvg-status="live" group-title="General",Amazing Facts TV
 https://hlspackager.akamaized.net/live/DB/AMAZING_FACTS/HLS/AMAZING_FACTS.m3u8
-#EXTINF:-1 tvg-id="AMC.us" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" tvg-status="down" group-title="Movies",AMC
-http://41.205.93.154/AMC/index.m3u8
 #EXTINF:-1 tvg-id="AMCenEspanol.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/L1h6W5Q.png" tvg-status="live" group-title="Entertainment",AMC en Espanol
 https://amc-amcespanol-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AMCLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" tvg-status="live" group-title="Movies",AMC Latin America
@@ -1264,8 +1264,8 @@ https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DryBarComedyPlus.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/3N2C60N.png" tvg-status="live" group-title="Comedy",Dry Bar Comedy+
 https://drybar-drybarcomedy-1-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DSports.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" tvg-status="live" group-title="Sports",DSports
-http://45.186.254.75:8000/play/a0en/index.m3u8
-#EXTINF:-1 tvg-id="DSports2.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png" tvg-status="live" group-title="Sports",DSports 2
+http://38.187.7.252:8000/play/a03d/index.m3u8
+#EXTINF:-1 tvg-id="DSports2.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png" tvg-status="down" group-title="Sports",DSports 2
 http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="famelack-RQLjZpBmmmFy6U" tvg-country="US" tvg-language="" tvg-logo="https://i.imgur.com/vMcSlwm.png" tvg-status="live" group-title="General",Duck Dynasty
 https://aegis-cloudfront-1.tubi.video/ae3cd8ce-3c41-452b-92a0-78fdb3c5b855/playlist.m3u8
@@ -1337,11 +1337,11 @@ http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 http://38.211.118.56:50002/play/a0fa/index.m3u8
 #EXTINF:-1 tvg-id="famelack-K4gCMwVvrAHvnE" tvg-country="US" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",ESPN 2 Latin America South
 https://barinaslive1.boldmss.com/ESPN_2/ESPN_2.isml/ESPN_2.m3u8
-#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" tvg-status="live" group-title="Sports",ESPN 3 Latin America
+#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" tvg-status="down" group-title="Sports",ESPN 3 Latin America
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-W28Jd3TqNwX9HO" tvg-country="US" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",ESPN 3 Latin America South
 https://barinaslive1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
-#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" tvg-status="live" group-title="Sports",ESPN 4 Latin America
+#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" tvg-status="down" group-title="Sports",ESPN 4 Latin America
 https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
 #EXTINF:-1 tvg-id="famelack-Ki9COGLAwDPKRW" tvg-country="US" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",ESPN 4 Latin America South
 https://barinaslive1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
@@ -1521,7 +1521,7 @@ http://15.204.246.24:8080/FXHD/index.m3u8
 https://barinaslive1.boldmss.com/FX/FX.isml/FX.m3u8
 #EXTINF:-1 tvg-id="G10TV.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/5VPgAxB.jpg" tvg-status="down" group-title="Legislative",G10TV
 https://reflect-jacksonville.cablecast.tv/live-8/live/live.m3u8
-#EXTINF:-1 tvg-id="Gagsnetwork.us" tvg-country="US" tvg-language="Russian" tvg-logo="https://i.imgur.com/ENj5GIp.png" tvg-status="live" group-title="Comedy",Gagsnetwork
+#EXTINF:-1 tvg-id="Gagsnetwork.us" tvg-country="US" tvg-language="Russian" tvg-logo="https://i.imgur.com/ENj5GIp.png" tvg-status="down" group-title="Comedy",Gagsnetwork
 http://s7.merlive.am/gagsnetwork/index.m3u8
 #EXTINF:-1 tvg-id="Galavision.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Galavision_Logo_2013.svg/960px-Galavision_Logo_2013.svg.png" tvg-status="live" group-title="General",Galavision
 https://streaming-live-fcdn.api.prd.univisionnow.com/galaeast/galaeast.isml/hls/galaeast.m3u8
@@ -2736,7 +2736,7 @@ https://parshls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="famelack-be0rVB6CUa2XW4" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/CM91sME.png" tvg-status="live" group-title="General",Pasco TV
 https://cpcdn.azureedge.net/PASCOCOFLLIVE1/PASCOCOFLLIVE1/playlist.m3u8
 #EXTINF:-1 tvg-id="PasionesLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/VGnbWjO.png" tvg-status="live" group-title="Entertainment",Pasiones Latin America
-http://15.204.246.24:8080/PasionesHD/index.m3u8
+https://cdnbarinas.tvzamora.com/pasiones/index.m3u8
 #EXTINF:-1 tvg-id="famelack-DwXz9p5aswScVu" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",PAW Patrol (English)
 https://www.youtube-nocookie.com/embed/SICKt_uLs4g
 #EXTINF:-1 tvg-id="famelack-7zFLo9wZEOWLN9" tvg-country="US" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",PAW Patrol (Español)
@@ -3183,6 +3183,8 @@ https://59d39900ebfb8.streamlock.net/daniel/daniel/playlist.m3u8
 https://ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioMensajeTV.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/TJNXjS2.png" tvg-status="down" group-title="Religious",RadioMensaje TV
 https://eu1.servers10.com:8081/8230/index.m3u8
+#EXTINF:-1 tvg-id="RaheNejatTV.us" tvg-country="US" tvg-language="Persian" tvg-logo="" tvg-status="live" group-title="Religious",Rahe Nejat TV
+https://hls.rahenejat.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="famelack-uG8pl3LEpu9YZr" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Rainbow Junior: 44 Cats
 https://www.youtube-nocookie.com/embed/cM9oNdezOVs
 #EXTINF:-1 tvg-id="famelack-nbgV9VKSYj5MLe" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/eHNU2OQ.png" tvg-status="live" group-title="General",Rainbow Ruby
@@ -3444,7 +3446,7 @@ https://www.youtube-nocookie.com/embed/7K_InAtHj8A
 #EXTINF:-1 tvg-id="SonyCanalNovelas.us" tvg-country="US" tvg-language="Spanish" tvg-logo="" tvg-status="down" group-title="Movies",Sony Canal Novelas
 https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" tvg-status="live" group-title="General",Sony Channel Andes
-http://15.204.246.24:8080/SonyHD/index.m3u8
+https://cdnbarinas.tvzamora.com/sony/index.m3u8
 #EXTINF:-1 tvg-id="famelack-ScunIFLLAIjEeI" tvg-country="US" tvg-language="Hindi" tvg-logo="https://i.imgur.com/9Qq8DKh.png" tvg-status="live" group-title="General",Sony KAL Hindi
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-RfnlbNnLZFsSyo" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-status="live" group-title="General",Sony Movies
@@ -3980,7 +3982,7 @@ https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-IiUZF0IL8TmqIn" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/UcAwBep.png" tvg-status="live" group-title="General",UN Web TV
 https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
 #EXTINF:-1 tvg-id="Unbeaten.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/LmkNt3v.png" tvg-status="live" group-title="Sports",Unbeaten
-https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/UnbeatenSports-v2/playlist.m3u8
+https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 #EXTINF:-1 tvg-id="famelack-Dsd5R4xZseOlKH" tvg-country="US" tvg-language="" tvg-logo="https://i.imgur.com/quWwELa.png" tvg-status="live" group-title="General",Uncion TV
 https://edge.enhdtv.com/unciontv/index.m3u8
 #EXTINF:-1 tvg-id="UndercoverBossGlobal.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/O9lwu23.png" tvg-status="live" group-title="Entertainment",Undercover Boss Global
@@ -4008,7 +4010,7 @@ https://www.youtube-nocookie.com/embed/010073k-cpk
 #EXTINF:-1 tvg-id="famelack-MaSkEfPWj9DmCk" tvg-country="US" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Universal Monsters
 https://xumo-xumoent-ch824-d4q5c.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" tvg-status="live" group-title="General",Universal TV Latin America
-http://15.204.246.24:8080/UniversalHD/index.m3u8
+http://38.134.250.110:8000/play/a006/index.m3u8
 #EXTINF:-1 tvg-id="famelack-vn2i9Jh6QwJkSK" tvg-country="US" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Universal Westerns
 https://xumo-xumoent-ch834-iwtka.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="Univision.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/mhE1D8w.png" tvg-status="live" group-title="General",Univision
@@ -4106,7 +4108,7 @@ https://d15svg0m77868y.cloudfront.net/v1/hemisphere_wapaplus_1/samsungheadend_us
 #EXTINF:-1 tvg-id="famelack-tOf3YA9TAk8nWO" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Warner Bros. Classics
 https://www.youtube-nocookie.com/embed/400k2SKoeh4
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" tvg-status="live" group-title="Movies",Warner Channel
-http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
+http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTINF:-1 tvg-id="WarnerTVAsia.us" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" tvg-status="live" group-title="Movies",Warner TV Asia
 https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
 #EXTINF:-1 tvg-id="famelack-dKc8z7LC2xZQip" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/FhIRe7O.png" tvg-status="live" group-title="General",WATC-DT 57.1
