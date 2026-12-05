@@ -18,7 +18,7 @@ http://stream.mcquack.net/244/index.m3u8
 #EXTINF:-1 tvg-id="Aunar.ar" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/BfaCaZF.png" tvg-status="down" group-title="Culture",Aunar
 http://190.128.214.97:64333/play/a057/index.m3u8
 #EXTINF:-1 tvg-id="BalchiTV.aw" tvg-country="AW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/XlCaZvF.png" tvg-status="live" group-title="Culture",Balchi TV
-https://rtmpcontrol.com:1936/balchitv/balchitv/playlist.m3u8
+https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8
 #EXTINF:-1 tvg-id="BAMTV.be" tvg-country="BE" tvg-language="French" tvg-logo="https://i.imgur.com/9UmR6cs.png" tvg-status="live" group-title="Culture",BAM-TV
 https://bamlive.tv/hls/bamtv.m3u8
 #EXTINF:-1 tvg-id="BBCFour.uk" tvg-country="UK" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png" tvg-status="live" group-title="Documentary",BBC Four
@@ -53,7 +53,7 @@ https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8
 http://138.59.227.20:8000/play/a05s/index.m3u8
 #EXTINF:-1 tvg-id="FoxSoul.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/YIamDGn.png" tvg-status="live" group-title="Culture",Fox Soul
 https://foxsoul-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="GarshomTV.uk" tvg-country="UK" tvg-language="Malayalam" tvg-logo="https://i.imgur.com/KnbwUyb.png" tvg-status="live" group-title="Culture",Garshom TV
+#EXTINF:-1 tvg-id="GarshomTV.uk" tvg-country="UK" tvg-language="Malayalam" tvg-logo="https://i.imgur.com/KnbwUyb.png" tvg-status="down" group-title="Culture",Garshom TV
 https://j78dp856lq5r-hls-live.5centscdn.com/garshom/a3c0896531ed91d3470e8328ceeea5c9.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="GikTVMX.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Gwz78jZ.png" tvg-status="live" group-title="Culture",GikTVMX
 https://pistream.ddns.net/hls/stream.m3u8
