@@ -35,8 +35,8 @@ https://www.youtube-nocookie.com/embed/2aAuvDd2tSo
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 #EXTINF:-1 tvg-id="famelack-lHa4V9RdrTKUbj" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/bUwarR0.png" tvg-status="live" group-title="General",ATV Alanya
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
-#EXTINF:-1 tvg-id="ATVAvrupa.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.tmgrup.com.tr/aav/site/v1/i/atv-avrupa-logo.png" tvg-status="down" group-title="General",ATV Avrupa
-https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8
+#EXTINF:-1 tvg-id="ATVAvrupa.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.tmgrup.com.tr/aav/site/v1/i/atv-avrupa-logo.png" tvg-status="live" group-title="General",ATV Avrupa
+https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8
 #EXTINF:-1 tvg-id="beINSports1Turk.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" tvg-status="live" group-title="Sports",beIN Sports 1 Turk
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad
 #EXTINF:-1 tvg-id="famelack-ryl2lCtBRetuci" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-status="live" group-title="General",beIN SPORTS Türkiye
@@ -99,6 +99,8 @@ https://saran-live.ercdn.net/disneyjunior/index.m3u8
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-hvA9a09zJ8ENTp" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/qWkHjRA.png" tvg-status="live" group-title="General",Diyar TV
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
+#EXTINF:-1 tvg-id="DMAX.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" tvg-status="live" group-title="Lifestyle",DMAX
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 #EXTINF:-1 tvg-id="famelack-WhJMVtLO9qlGWk" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://dosttv.com/wp-content/uploads/2022/02/dost_logo.png" tvg-status="live" group-title="General",Dost TV
 https://dost.stream.emsal.im/tv/live.m3u8
 #EXTINF:-1 tvg-id="DreamTurk.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/vJ8VaZi.png" tvg-status="live" group-title="Music",Dream Turk
@@ -287,8 +289,6 @@ https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-h0LixAqfar2ZLy" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-status="live" group-title="General",Ruha TV
 https://ruhatv.radyotelekom.com.tr:3515/live/ruhatvlive.m3u8
-#EXTINF:-1 tvg-id="SSport2.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/2jIItAy.png" tvg-status="down" group-title="Sports",S Sport 2
-https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
 #EXTINF:-1 tvg-id="famelack-SOB7xKVjpXl8L7" tvg-country="CY" tvg-language="Turkish" tvg-logo="https://i.imgur.com/cKQIK4i.png" tvg-status="live" group-title="General",Sat 7 Turk
 https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-73xSFKpT68qZuL" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/UVGGrQd.png" tvg-status="live" group-title="General",Semerkand TV
@@ -321,6 +321,8 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe46
 https://canli.tgrthaber.com/tgrt.m3u8
 #EXTINF:-1 tvg-id="famelack-J9YegrVG7tK0JA" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/Mbi0jbz.png" tvg-status="live" group-title="General",Tivi 6
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
+#EXTINF:-1 tvg-id="TivibuSpor.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/qvrKQY3.png" tvg-status="live" group-title="Sports",Tivibu Spor
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 #EXTINF:-1 tvg-id="famelack-vtSycR8Kbn52EY" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/3zHdkYG.png" tvg-status="live" group-title="General",TJK TV
 https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:-1 tvg-id="TJKTV2.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/3zHdkYG.png" tvg-status="down" group-title="Sports",TJK TV 2
