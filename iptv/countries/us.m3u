@@ -80,7 +80,7 @@ http://79.127.238.228:14551
 #EXTINF:-1 tvg-id="famelack-ugGAivxJyE8GHx" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",AAC Television
 https://www.youtube-nocookie.com/embed/IsN8XsRhccA
 #EXTINF:-1 tvg-id="ABC.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/SkHxsJG.png" tvg-status="live" group-title="General",ABC
-https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8
+https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-PUUkRhzl137q4v" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",ABC 10 Duluth MN (WDIO)
 https://amg01942-amg01942c3-stirr-us-10196.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-CN6xGA6muTsPZa" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",ABC 10 San Diego CA (KGTV)
@@ -654,7 +654,7 @@ https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
 #EXTINF:-1 tvg-id="BondiRescue.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/66166989635c7500084105a2/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",Bondi Rescue
 https://jmp2.uk/plu-66166989635c7500084105a2.m3u8
 #EXTINF:-1 tvg-id="Boomerang.us" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" tvg-status="live" group-title="Kids",Boomerang
-http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+http://212.5.144.156:8080/boomerang/index.m3u8
 #EXTINF:-1 tvg-id="famelack-oRBbbA6nudopIk" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Botflix aiTV: Pleasant Programming
 https://www.youtube-nocookie.com/embed/n2pXyIbha88
 #EXTINF:-1 tvg-id="famelack-Qnd56UM2ENkn6a" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Botflix aiTV: Robot Radioo
@@ -663,6 +663,10 @@ https://www.youtube-nocookie.com/embed/vSvuAhlvaLw
 https://www.youtube-nocookie.com/embed/ab4581UgMMg
 #EXTINF:-1 tvg-id="famelack-4wftb8tiCkGCRj" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Botflix aiTV: VH010
 https://www.youtube-nocookie.com/embed/aIqNAYqyWWk
+#EXTINF:-1 tvg-id="BotflixKids.us" tvg-country="US" tvg-language="English" tvg-logo="https://botflixkids.com/assets/img/bk-badge-160.webp" tvg-status="live" group-title="Kids",Botflix Kids
+https://hls.botflix.tv/kids/index.m3u8
+#EXTINF:-1 tvg-id="BotflixNewsNetwork.us" tvg-country="US" tvg-language="English" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" tvg-status="live" group-title="News",Botflix News Network
+https://hls.botflix.tv/bnn/index.m3u8
 #EXTINF:-1 tvg-id="famelack-U8DWoyH3h5I2lE" tvg-country="US" tvg-language="English" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" tvg-status="live" group-title="General",Botflix Radioo
 https://hls.botflix.tv/radioo/index.m3u8
 #EXTINF:-1 tvg-id="famelack-jjxluM4t32zhEk" tvg-country="US" tvg-language="English" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" tvg-status="live" group-title="General",Botflix TV
@@ -852,7 +856,7 @@ https://www.youtube-nocookie.com/embed/37-X4eYGOFY
 #EXTINF:-1 tvg-id="famelack-94QOTvoD2MmNeP" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/U6cu5Ms.png" tvg-status="live" group-title="General",Choppertown
 https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/61eV77C.png" tvg-status="live" group-title="Religious",Christian Youth Channel CYC
-http://media.smc-host.com:1935/cycnow.com/cyc2/playlist.m3u8
+http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CineAdrenalina.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/njCKaMv.png" tvg-status="live" group-title="Movies",Cine Adrenalina
 https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
 #EXTINF:-1 tvg-id="CineAmor.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/eAS86qH.png" tvg-status="live" group-title="Movies",Cine Amor
@@ -1551,8 +1555,6 @@ http://15.204.246.24:8080/FXHD/index.m3u8
 https://barinaslive1.boldmss.com/FX/FX.isml/FX.m3u8
 #EXTINF:-1 tvg-id="G10TV.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/5VPgAxB.jpg" tvg-status="down" group-title="Legislative",G10TV
 https://reflect-jacksonville.cablecast.tv/live-8/live/live.m3u8
-#EXTINF:-1 tvg-id="Gagsnetwork.us" tvg-country="US" tvg-language="Russian" tvg-logo="https://i.imgur.com/ENj5GIp.png" tvg-status="down" group-title="Comedy",Gagsnetwork
-http://s7.merlive.am/gagsnetwork/index.m3u8
 #EXTINF:-1 tvg-id="Galavision.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Galavision_Logo_2013.svg/960px-Galavision_Logo_2013.svg.png" tvg-status="live" group-title="General",Galavision
 https://streaming-live-fcdn.api.prd.univisionnow.com/galaeast/galaeast.isml/hls/galaeast.m3u8
 #EXTINF:-1 tvg-id="GalvestonCountyTV.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/uzjuxdI.png" tvg-status="down" group-title="Legislative",Galveston County TV
@@ -1876,7 +1878,7 @@ https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW
 #EXTINF:-1 tvg-id="IONPlus.us" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/ION_Plus_logo.svg/960px-ION_Plus_logo.svg.png" tvg-status="live" group-title="Entertainment",ION Plus
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
 #EXTINF:-1 tvg-id="IONTV.us" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/ION_Television_2016.svg/960px-ION_Television_2016.svg.png" tvg-status="live" group-title="Entertainment",ION TV
-http://23.237.104.106:8080/USA_ION/index.m3u8
+https://pb-xhb3ic8b61whm.akamaized.net/Ion_US.m3u8
 #EXTINF:-1 tvg-id="IranNationalRevolutionTV.us" tvg-country="US" tvg-language="Persian" tvg-logo="" tvg-status="live" group-title="General",Iran National Revolution TV
 https://hls.irannrtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="IronChef.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/rk7fMNe.png" tvg-status="live" group-title="Series",Iron Chef
@@ -1964,7 +1966,7 @@ https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-wYTw7rsJznkxgw" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",KDFW-DT1
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="KenanKel.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5ffcc5130fd98c0007f2e216/colorLogoSVG.svg" tvg-status="live" group-title="Series",Kenan & Kel
-https://jmp2.uk/plu-5fcea93ffcf94500071c4b2f.m3u8
+https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8
 #EXTINF:-1 tvg-id="KentuckyEducationalTelevision.us" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1c/Kentucky_Educational_Television_logo_in_2019_PBS_color.svg" tvg-status="live" group-title="General",Kentucky Educational Television
 https://2-fss-1.streamhoster.com/pl_122/amlst:200914-2942150/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-bfHsFsgyNC32ys" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/AJcuBCF.png" tvg-status="live" group-title="General",Kern County TV
@@ -2488,7 +2490,7 @@ https://tv.iraniancongress.com/stream/tv.m3u8
 #EXTINF:-1 tvg-id="famelack-TBbF9C6trEZQUO" tvg-country="US" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",NBA FAST Channel
 https://live-manifest.production-public.tubi.io/live/553b8d5e-fd2a-4a61-bdfa-73b34c299d75/playlist.m3u8
 #EXTINF:-1 tvg-id="NBATV.us" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" tvg-status="live" group-title="Sports",NBA TV
-http://23.237.104.106:8080/USA_NBA/index.m3u8
+http://rezofoot.tv/NBATV/index.m3u8
 #EXTINF:-1 tvg-id="NBC.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/divkttQ.png" tvg-status="live" group-title="General",NBC
 https://amg01438-amg01438c8-vizio-us-10941.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-ciN9aJQEiXpv1v" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",NBC 10 Providence MA
@@ -2734,7 +2736,7 @@ https://d1e354daam8g5r.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-yWx96N1LT28ilx" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/Kh4MWaY.png" tvg-status="live" group-title="General",Outdoor Channel
 https://amg00718-outdoorchannela-outdoortv-samsungau-uc7mp.amagi.tv/playlist/amg00718-outdoorchannela-outdoortv-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us" tvg-country="US" tvg-language="English" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f162df8b-6532-43fe-9202-83a658090651/OuterSphere_1500x1000_Logo_Dark_-_Chris_Connors__1_.png" tvg-status="live" group-title="Movies",OuterSphere
-https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
+https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8
 #EXTINF:-1 tvg-id="famelack-yMr7GqgbK0W0MC" tvg-country="US" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",OUTflix Movies
 https://dg37ei3o66x3s.cloudfront.net/OutTV_US.m3u8
 #EXTINF:-1 tvg-id="Outlaw.us" tvg-country="US" tvg-language="English" tvg-logo="https://static.wixstatic.com/media/c9b69f_9ffbf08345cc48419be872e9b4d6a562~mv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/c9b69f_9ffbf08345cc48419be872e9b4d6a562~mv2.png" tvg-status="live" group-title="Entertainment",Outlaw
@@ -2861,6 +2863,8 @@ https://frndlymsl.akamaized.net/hls/live/2006426/pixlmsl/pixlmsl/playlist.m3u8?h
 https://toy.vcdn.fyi/placid/index.m3u8
 #EXTINF:-1 tvg-id="famelack-VUygLVykVOKbWL" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Placid East HD
 https://toy.vcdn.fyi/placid/index.m3u8
+#EXTINF:-1 tvg-id="PleasantProgramming.us" tvg-country="US" tvg-language="English" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" tvg-status="live" group-title="Relax",Pleasant Programming
+https://hls.botflix.tv/pleasant-programming/index.m3u8
 #EXTINF:-1 tvg-id="PlutoClassicMovieWesterns.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/66dad50215d2c60008d7afbd/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto Classic Movie Westerns
 https://jmp2.uk/plu-66dad50215d2c60008d7afbd.m3u8
 #EXTINF:-1 tvg-id="PlutoTVALaMexicana.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5dfcde52d28b09000a42d7a2/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV A La Mexicana
@@ -4032,7 +4036,7 @@ http://45.167.1.138:8000/play/a06m
 #EXTINF:-1 tvg-id="UniversalComedy.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/avBL8pQ.png" tvg-status="down" group-title="Movies",Universal Comedy
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
 #EXTINF:-1 tvg-id="UniversalCrime.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/OwSlGMu.png" tvg-status="live" group-title="Series",Universal Crime
-https://jmp2.uk/plu-6549341853fc9700083901ac.m3u8
+https://xumo-xumoent-vc-107-xmuvk.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="famelack-ad8l1p8pyR2G4Q" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Universal Crime East
 https://xumo-xumoent-vc-107-xmuvk.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="famelack-KGfXY9EKgCoeEb" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Universal Jr: Curious George
@@ -4101,12 +4105,14 @@ https://jmp2.uk/plu-5da0d83f66c9700009b96d0e.m3u8
 https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8
 #EXTINF:-1 tvg-id="VevoTrueSchoolHipHop.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/owUXUih.png" tvg-status="live" group-title="Music",Vevo True School Hip-Hop
 https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
+#EXTINF:-1 tvg-id="VH010.us" tvg-country="US" tvg-language="English" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" tvg-status="live" group-title="Music",VH010
+https://hls.botflix.tv/vh010/index.m3u8
 #EXTINF:-1 tvg-id="VH1.us" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/960px-VH1_logonew.svg.png" tvg-status="live" group-title="Music",VH1
 http://23.237.104.106:8080/USA_VH1/index.m3u8
 #EXTINF:-1 tvg-id="VH1QueensofReality.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/66abefe5d2d50d00082c7d12/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",VH1 Queens of Reality
 https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8
 #EXTINF:-1 tvg-id="VICETV.us" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png" tvg-status="live" group-title="General",VICE TV
-http://23.237.104.106:8080/USA_VICETV/index.m3u8
+https://vicetv-vicefast1-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-pcg1ebiGct2RCG" tvg-country="US" tvg-language="" tvg-logo="https://i.imgur.com/JvH5EdV.png" tvg-status="live" group-title="General",Victory+
 https://d2otd2h2i5t24h.cloudfront.net/Victory_National.m3u8
 #EXTINF:-1 tvg-id="famelack-9CGZYa7fyxzsmq" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/1hJ16i0.png" tvg-status="live" group-title="General",Vida Mejor TV

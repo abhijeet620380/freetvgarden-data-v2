@@ -101,6 +101,8 @@ http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV
 #EXTINF:-1 tvg-id="CETV2.cn" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://i.imgur.com/ZD8XPmw.png" tvg-native-name="中国教育电视台" tvg-status="down" group-title="Education",CETV-2
 http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
+#EXTINF:-1 tvg-id="CETV3.cn" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://i.imgur.com/nkXzRJ6.png" tvg-native-name="中国教育电视台" tvg-status="live" group-title="Education",CETV-3
+http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="famelack-L3TjzrSDP4bXza" tvg-country="TW" tvg-language="Chinese" tvg-logo="https://i.imgur.com/bPoPAbR.png" tvg-native-name="CGN中文台" tvg-status="live" group-title="General",CGNTV Chinese
 https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 #EXTINF:-1 tvg-id="Channel8.sg" tvg-country="SG" tvg-language="Chinese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Mediacorp_Channel_8_2023.svg/960px-Mediacorp_Channel_8_2023.svg.png" tvg-native-name="8頻道" tvg-status="live" group-title="General",Channel 8
@@ -132,7 +134,7 @@ https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
 #EXTINF:-1 tvg-id="CNDFilmDiscoveryChannel.cn" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://i.imgur.com/2FJfPDx.png" tvg-native-name="中央新影-发现之旅" tvg-status="live" group-title="Documentary",CND Film Discovery Channel
 http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://i.imgur.com/4uG8HsQ.png" tvg-native-name="中央新影-中学生" tvg-status="live" group-title="Movies",CND Film Middle School Channel
-http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
+http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 #EXTINF:-1 tvg-id="CTiVariety.tw" tvg-country="TW" tvg-language="Chinese" tvg-logo="https://i.imgur.com/tqsKObw.png" tvg-native-name="中天綜合台" tvg-status="down" group-title="General",CTi Variety
 http://23.237.10.66:16372
 #EXTINF:-1 tvg-id="famelack-hNwc6ncr6s8reS" tvg-country="TW" tvg-language="Chinese" tvg-logo="" tvg-status="live" group-title="General",CTI+
@@ -225,6 +227,8 @@ http://117.156.28.119/270000001111/1110000149/index.m3u8
 http://117.156.28.119/270000001111/1110000146/index.m3u8
 #EXTINF:-1 tvg-id="famelack-bPR0rI0GNI56FZ" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://www.tvchinese.net/uploads/tv/hnjs.jpg" tvg-native-name="湖南经视" tvg-status="live" group-title="General",Hunan Economy Channel
 https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
+#EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://www.tvchinese.net/uploads/tv/hnyl.jpg" tvg-native-name="湖南娱乐频道" tvg-status="live" group-title="Entertainment",Hunan Entertainment Channel
+http://192.151.150.154/live/hnyl.m3u8
 #EXTINF:-1 tvg-id="HunanNewsChannel.cn" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://static.tvtropes.org/pmwiki/pub/images/hunantv_logo.png" tvg-native-name="长沙新闻频道" tvg-status="down" group-title="News",Hunan News Channel
 http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8
 #EXTINF:-1 tvg-id="HunanPoliticsLawChannel.cn" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://www.tvchinese.net/uploads/tv/cszfpd.jpg" tvg-native-name="长沙政法频道" tvg-status="down" group-title="Legislative",Hunan Politics & Law Channel

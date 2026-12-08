@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="30ADarcizzleOffshore.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/Q4l2uao.png" tvg-status="live" group-title="Outdoor",30A Darcizzle Offshore
 https://30a-tv.com/darcizzle.m3u8
+#EXTINF:-1 tvg-id="AgroTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/ls9NLa4.png" tvg-status="live" group-title="Outdoor",Agro TV
+https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
 #EXTINF:-1 tvg-id="AgroTVMoldova.md" tvg-country="MD" tvg-language="Romanian" tvg-logo="https://i.imgur.com/yY2RhEB.png" tvg-status="live" group-title="Outdoor",Agro TV Moldova
 https://live.agrotv.md/hls/agrotv/index.m3u8
 #EXTINF:-1 tvg-id="AgroBrasilTV.br" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/aNkP7Zd.png" tvg-status="down" group-title="Outdoor",AgroBrasil TV
@@ -25,10 +27,6 @@ https://lbgo.bozztv.com/ssh101/ssh101/verycoolfgr/playlist.m3u8
 http://185.246.209.113/CottageLife/index.m3u8
 #EXTINF:-1 tvg-id="DigiAnimalWorld.ro" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/LUvGjAz.png" tvg-status="live" group-title="Outdoor",Digi Animal World
 https://dokagents.site/live/digianimalw/mono.m3u8
-#EXTINF:-1 tvg-id="Dikayaokhota.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/EOue13e.png" tvg-native-name="Дикая охота" tvg-status="down" group-title="Outdoor",Dikaya okhota
-http://stream.mcquack.net/274/index.m3u8
-#EXTINF:-1 tvg-id="Dikayarybalka.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/e3BFVgt.png" tvg-native-name="Дикая рыбалка" tvg-status="down" group-title="Outdoor",Dikaya rybalka
-http://stream.mcquack.net/275/index.m3u8
 #EXTINF:-1 tvg-id="FishTV.br" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://www.fishtv.com/public/site/images/logos/fishtv.svg" tvg-status="live" group-title="Outdoor",Fish TV
 http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 tvg-id="InTrouble.nl" tvg-country="NL" tvg-language="English" tvg-logo="https://i.imgur.com/a40chFI.png" tvg-status="live" group-title="Auto",InTrouble
@@ -38,7 +36,7 @@ https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 #EXTINF:-1 tvg-id="MonsterJam.us" tvg-country="US" tvg-language="English" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" tvg-status="live" group-title="Sports",Monster Jam
 https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
 #EXTINF:-1 tvg-id="MoyaPlaneta.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/uIiAdBv.png" tvg-native-name="Моя Планета" tvg-status="down" group-title="Outdoor",Moya Planeta
-http://stream.mcquack.net/124/index.m3u8
+https://fs.uplink.kz/moya_planeta/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="OutsideTV.us" tvg-country="US" tvg-language="English" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/666988d3bac4421ebc533616/images/logo_20231219_220634_59.png" tvg-status="live" group-title="Outdoor",Outside TV
 https://outsidetv-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PescaeCaccia.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/nW5dJBl.png" tvg-status="live" group-title="Outdoor",Pesca e Caccia
@@ -57,16 +55,12 @@ https://linear-205.frequency.stream/dist/glewedtv/205/hls/master/playlist.m3u8
 https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/index.m3u8
 #EXTINF:-1 tvg-id="Rybalkaiokhota.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://www.cableman.ru/sites/default/files/rybalka_i_ohota_int.png" tvg-native-name="Рыбалка и охота" tvg-status="down" group-title="Outdoor",Rybalka i okhota
 https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2
-#EXTINF:-1 tvg-id="Rybolov.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/wJMTcFS.png" tvg-native-name="Рыболов" tvg-status="down" group-title="Outdoor",Rybolov
-http://stream.mcquack.net/264/index.m3u8
 #EXTINF:-1 tvg-id="SpikeOutdoors.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/cdCD2A2.png" tvg-status="live" group-title="Outdoor",Spike Outdoors
 https://jmp2.uk/plu-5c393cad2de254456f7ef8c2.m3u8
 #EXTINF:-1 tvg-id="TerraViva.br" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/wnYsE3O.png" tvg-status="live" group-title="Outdoor",Terra Viva
 http://170.83.16.50/TERRA_VIVA/index.m3u8
 #EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu" tvg-country="HU" tvg-language="Czech" tvg-logo="https://i.imgur.com/KcTTnUA.png" tvg-status="live" group-title="Outdoor",The Fishing & Hunting Channel
 http://88.212.7.14/live/fishing_hun/index.m3u8
-#EXTINF:-1 tvg-id="Trofei.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/VDt4mKB.png" tvg-native-name="Трофей" tvg-status="down" group-title="Outdoor",Trofei
-http://stream.mcquack.net/357/index.m3u8
 #EXTINF:-1 tvg-id="TVAgro.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/9nzY7Ch.png" tvg-status="live" group-title="Outdoor",TVAgro
 http://181.78.211.244:8005/play/a06z/index.m3u8
 #EXTINF:-1 tvg-id="WildEarth.za" tvg-country="ZA" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Wild_Earth.png" tvg-status="live" group-title="Outdoor",WildEarth
