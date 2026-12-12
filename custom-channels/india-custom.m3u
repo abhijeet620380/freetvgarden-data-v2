@@ -1,15 +1,9 @@
-# --- Added 2026-12-04: Lucas TV (Brazil, Portuguese) - submitted by Lucas (mellolucas750@gmail.com) ---
-# Brazilian entertainment/nostalgia channel on air since 2019: telenovelas, cartoons, anime, tokusatsu.
-# No logo URL was supplied with the submission, so tvg-logo is intentionally omitted.
 #EXTINF:-1 tvg-id="LucasTV.br" tvg-country="BR" tvg-language="Portuguese" tvg-status="live" group-title="Entertainment",Lucas TV
-https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8  
+https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MTV.in" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MTV/images/LOGO_HD/image.png" tvg-status="live" group-title="Entertainment",MTV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ZeeCinema.in" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA_HD/images/LOGO_HD/LOGO_HD_image.png" tvg-status="live" group-title="Movies",Zee Cinema IND
-https://d1g8wgjurz8via.cloudfront.net/bpk-tv/NGCHD/default/NGCHD.m3u8
 
 #EXTINF:-1 tvg-id="FreeTVGarden.Promo" tvg-country="IN" tvg-language="English" tvg-logo="https://freetvgarden.com/favicon.ico" tvg-status="live" group-title="Entertainment",FreeTVGarden.com
 https://www.youtube-nocookie.com/embed/90MuXFn-oR8
@@ -22,3 +16,5 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chun
 #EXTINF:-1 tvg-id="AndTV.in@HD" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDTV/images/LOGO_HD/LOGO_HD_image.png" tvg-status="live" group-title="Entertainment",&TV HD
 https://3f56f997.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/b66ca5d7-dae4-4669-b5c5-35dce9efc0b3/5.m3u8
 
+#EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://direct.animationvideophoto.fr/logo/logo-webtv.png" tvg-status="live" group-title="Entertainment",AnimationVideoPhoto WebTV
+https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
