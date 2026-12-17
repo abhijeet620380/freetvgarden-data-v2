@@ -165,7 +165,7 @@ http://rtmp.one.by:2200
 https://live20.bozztv.com/akamaissh101/ssh101/fsradiotv/playlist.m3u8
 #EXTINF:-1 tvg-id="FolkKlubTV.au" tvg-country="AU" tvg-language="Macedonian" tvg-logo="https://i.imgur.com/Seq7Od7.png" tvg-status="live" group-title="Music",Folk Klub TV
 http://tv1.intv.mk:1935/live2/folkklub/index.m3u8
-#EXTINF:-1 tvg-id="FolkTV.mk" tvg-country="MK" tvg-language="Macedonian" tvg-logo="https://i.imgur.com/4b9aZ9P.png" tvg-status="live" group-title="Music",Folk TV
+#EXTINF:-1 tvg-id="FolkTV.mk" tvg-country="MK" tvg-language="Macedonian" tvg-logo="https://i.imgur.com/4b9aZ9P.png" tvg-status="down" group-title="Music",Folk TV
 https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8
 #EXTINF:-1 tvg-id="FolkloreTV.pe" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/QdOGJes.png" tvg-status="down" group-title="Music",Folklore TV
 https://play.folkloretv.pe/StreamSD/index.m3u8
@@ -199,7 +199,7 @@ http://tv1.intv.mk:1935/live/intv/index.m3u8
 http://80.241.215.175:1935/isangostar/isangostar/playlist.m3u8
 #EXTINF:-1 tvg-id="Italianissimo.ve" tvg-country="VE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/JCpbUZB.png" tvg-status="down" group-title="Music",Italianissimo
 https://vcp.myplaytv.com/italianissimo/italianissimo/playlist.m3u8
-#EXTINF:-1 tvg-id="JazzTV.mk" tvg-country="MK" tvg-language="Macedonian" tvg-logo="https://i.imgur.com/CbQlSFX.png" tvg-status="live" group-title="Music",Jazz TV
+#EXTINF:-1 tvg-id="JazzTV.mk" tvg-country="MK" tvg-language="Macedonian" tvg-logo="https://i.imgur.com/CbQlSFX.png" tvg-status="down" group-title="Music",Jazz TV
 https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
 #EXTINF:-1 tvg-id="JoeFM.be" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.ibb.co/k9KJWzN/320px-Joe-radio-logo-2016-svg.png" tvg-status="down" group-title="Music",Joe FM
 https://dpp-streamlive-plain.medialaancdn.be/joe_kijklive/plain/hls_hd.m3u8
@@ -233,7 +233,7 @@ https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m
 https://live.creacast.com/littoralfm-ch1/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="LIVExLIVE.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/KFzEoed.png" tvg-status="live" group-title="Music",LIVExLIVE
 https://livestream.liveone.com/lc1/p1.m3u8
-#EXTINF:-1 tvg-id="LoveTV.mk" tvg-country="MK" tvg-language="Macedonian" tvg-logo="https://i.imgur.com/B8iaejQ.png" tvg-status="live" group-title="Music",Love TV
+#EXTINF:-1 tvg-id="LoveTV.mk" tvg-country="MK" tvg-language="Macedonian" tvg-logo="https://i.imgur.com/B8iaejQ.png" tvg-status="down" group-title="Music",Love TV
 https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8
 #EXTINF:-1 tvg-id="M1.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/wbRdUw8.png" tvg-status="down" group-title="Music",M1
 http://dtv.vol.net.ua/M1-HD/index.m3u8
@@ -471,7 +471,7 @@ https://webtv.topwebhost.gr:3302/stream/play.m3u8
 https://tls-cl.cdnz.cl/rewindtv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="RJTV.us" tvg-country="US" tvg-language="Persian" tvg-logo="https://i.imgur.com/a1zuW2C.png" tvg-status="live" group-title="Music",RJTV
 https://rjtvhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="RockTV.mk" tvg-country="MK" tvg-language="Macedonian" tvg-logo="https://i.imgur.com/Y9miDQo.png" tvg-status="live" group-title="Music",Rock TV
+#EXTINF:-1 tvg-id="RockTV.mk" tvg-country="MK" tvg-language="Macedonian" tvg-logo="https://i.imgur.com/Y9miDQo.png" tvg-status="down" group-title="Music",Rock TV
 https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8
 #EXTINF:-1 tvg-id="RomanticFM.ro" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://assets.antenaplay.ro/2023/08/16/u0AuO3YCe1bdz3xSHgeK.png" tvg-status="live" group-title="Music",Romantic FM
 https://stream1.antenaplay.ro/zurtv/rfmprem/chunklist.m3u8
@@ -576,9 +576,9 @@ https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8
 #EXTINF:-1 tvg-id="VantageBase.ee" tvg-country="EE" tvg-language="English" tvg-logo="https://vantagetv.eu/vantage_base.png" tvg-status="live" group-title="Music",Vantage Base
 https://hls.lulzy.eu/vbase_1080/index.m3u8
 #EXTINF:-1 tvg-id="VantageClassic.ee" tvg-country="EE" tvg-language="English" tvg-logo="https://vantagetv.ee/vantage_classic.png" tvg-status="live" group-title="Music",Vantage Classic
-https://hls.vantagetv.ee/vclassic_stream/index.m3u8
+https://hls.lulzy.eu/vclassic_1080/index.m3u8
 #EXTINF:-1 tvg-id="VantageDance.ee" tvg-country="EE" tvg-language="English" tvg-logo="https://vantagetv.ee/vantage_dance.png" tvg-status="live" group-title="Music",Vantage Dance
-https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8
+https://hls.lulzy.eu/vdance_1080/index.m3u8
 #EXTINF:-1 tvg-id="VantageMusic.ee" tvg-country="EE" tvg-language="English" tvg-logo="https://vantagetv.ee/vantage_music.png" tvg-status="live" group-title="Music",Vantage Music
 https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8
 #EXTINF:-1 tvg-id="VantageRock.ee" tvg-country="EE" tvg-language="English" tvg-logo="https://vantagetv.ee/vantage_rock.png" tvg-status="live" group-title="Music",Vantage Rock
