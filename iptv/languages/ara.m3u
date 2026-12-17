@@ -13,6 +13,8 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
 #EXTINF:-1 tvg-id="famelack-tRJLm7iZgOpKay" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/WhPlJzh.jpeg" tvg-status="live" group-title="General",ABNsat
 https://mediaserver.abnvideos.com/streams/abnsat.m3u8
+#EXTINF:-1 tvg-id="AdenTV.ye" tvg-country="YE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/ut3fI8D.png" tvg-native-name="عدن" tvg-status="live" group-title="General",Aden TV
+http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
 #EXTINF:-1 tvg-id="AfaqTV.iq" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/t7CaTu3.png" tvg-native-name="قناة آفاق الفضائية" tvg-status="down" group-title="General",Afaq TV
 https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-GHMkz8n5RMiQPf" tvg-country="AF" tvg-language="Arabic" tvg-logo="" tvg-status="live" group-title="General",Afghanistan International
@@ -103,10 +105,10 @@ https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
 https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="famelack-WhmO3Ns2GASpVE" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/Ts3RjTV.png" tvg-native-name="الريان" tvg-status="live" group-title="General",Al Rayyan TV
 https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="AlResalah.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/7o4HgrP.png" tvg-native-name="الرساله" tvg-status="down" group-title="Religious",Al Resalah
+#EXTINF:-1 tvg-id="AlResalah.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/7o4HgrP.png" tvg-native-name="الرساله" tvg-status="live" group-title="Religious",Al Resalah
 https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8
-#EXTINF:-1 tvg-id="AlRiyadhRadio.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/8PH1Lak.png" tvg-native-name="إذاعة الرياض" tvg-status="down" group-title="General",Al Riyadh Radio
-https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8
+#EXTINF:-1 tvg-id="AlRiyadhRadio.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/8PH1Lak.png" tvg-native-name="إذاعة الرياض" tvg-status="live" group-title="General",Al Riyadh Radio
+https://m3u8-byte.alwaysdata.net/live/12.m3u8
 #EXTINF:-1 tvg-id="famelack-Eq3xJxs4Urzf32" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/GRQTndk.png" tvg-native-name="السعودية" tvg-status="live" group-title="General",Al Saudiya
 https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8
 #EXTINF:-1 tvg-id="AlSaudiyaAlaan.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/sEOjApe.png" tvg-native-name="السعودية الآن" tvg-status="live" group-title="General",Al Saudiya Alaan
@@ -491,6 +493,14 @@ https://htvint.mada.ps/kolalnas/index.m3u8
 https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-ReX8AreJwWmYHR" tvg-country="SA" tvg-language="Arabic" tvg-logo="" tvg-status="live" group-title="General",KSA Sports
 https://www.youtube-nocookie.com/embed/TK1XWtPXj6w
+#EXTINF:-1 tvg-id="KSASports1.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/ONKNOAp.png" tvg-native-name="القناة الرياضية السعودية" tvg-status="live" group-title="Sports",KSA Sports 1
+https://m3u8-byte.alwaysdata.net/live/9.m3u8
+#EXTINF:-1 tvg-id="KSASports2.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/v8ULLqg.png" tvg-native-name="القناة الرياضية السعودية" tvg-status="live" group-title="Sports",KSA Sports 2
+https://m3u8-byte.alwaysdata.net/live/10.m3u8
+#EXTINF:-1 tvg-id="KSASports3.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/BXfCvez.png" tvg-native-name="القناة الرياضية السعودية" tvg-status="live" group-title="Sports",KSA Sports 3
+https://m3u8-byte.alwaysdata.net/live/16.m3u8
+#EXTINF:-1 tvg-id="KSASports4.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/TNZEKP6.png" tvg-native-name="القناة الرياضية السعودية" tvg-status="live" group-title="Sports",KSA Sports 4
+https://m3u8-byte.alwaysdata.net/live/17.m3u8
 #EXTINF:-1 tvg-id="famelack-qmnARgUFZrDat0" tvg-country="KW" tvg-language="Arabic" tvg-logo="https://i.imgur.com/kG0d8Ay.png" tvg-native-name="دولة الكويت - الأولى" tvg-status="live" group-title="General",KTV 1
 https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="famelack-NIQOtoyZQ8vFBv" tvg-country="KW" tvg-language="Arabic" tvg-logo="https://i.imgur.com/naVEZtj.png" tvg-status="live" group-title="General",KTV Al Qurain
@@ -525,6 +535,8 @@ https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8
 https://597f64b67707a.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-YSG1ZKKDkWTBCC" tvg-country="NG" tvg-language="Arabic" tvg-logo="https://i.imgur.com/KYMjRjK.png" tvg-status="live" group-title="General",LoveWorld Arabic
 https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="LuaLuaTV.uk" tvg-country="UK" tvg-language="Arabic" tvg-logo="https://i.imgur.com/Xoeeogw.png" tvg-native-name="قناة اللؤلؤة" tvg-status="live" group-title="News",LuaLua TV
+http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
 #EXTINF:-1 tvg-id="famelack-BTtGRzfmUhRe8V" tvg-country="PS" tvg-language="Arabic" tvg-logo="https://i.imgur.com/hRFa03k.png" tvg-status="live" group-title="General",Ma'an TV
 https://htvmada.mada.ps:4443/maannews/index.m3u8
 #EXTINF:-1 tvg-id="MahdawiounTV.iq" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://mahdawioun.tv/wp-content/uploads/2024/03/New-Logo-Color.png" tvg-native-name="قناة مهدويون" tvg-status="live" group-title="Religious",MahdawiounTV
@@ -683,8 +695,6 @@ https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/ind
 https://cdn.bestream.io/prime/prime.m3u8
 #EXTINF:-1 tvg-id="famelack-fmocYbtQ1fFZhn" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png" tvg-status="live" group-title="General",Pulse95 Radio
 https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
-#EXTINF:-1 tvg-id="QafTV.tr" tvg-country="TR" tvg-language="Arabic" tvg-logo="https://i.imgur.com/hrk7Uce.png" tvg-status="live" group-title="General",Qaf TV
-https://customer-9vqui33qma2rownb.cloudflarestream.com/7792e558fe54e23bdd4b462ec275cdba/manifest/video.m3u8
 #EXTINF:-1 tvg-id="famelack-sCYZ4Box9Vsqsi" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/N5RB4sp.png" tvg-native-name="تلفزيون قطر" tvg-status="live" group-title="General",Qatar Television
 https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8
 #EXTINF:-1 tvg-id="famelack-nRS5DLp96YBtfJ" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/iWJxDUm.png" tvg-native-name="قناة قطر 2" tvg-status="live" group-title="General",Qatar Television 2
@@ -715,7 +725,7 @@ https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8
 https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
 #EXTINF:-1 tvg-id="famelack-XUZvlMOrh5z0lP" tvg-country="SY" tvg-language="Arabic" tvg-logo="https://i.imgur.com/JSvJpD8.png" tvg-status="live" group-title="General",Ronahi TV
 https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
-#EXTINF:-1 tvg-id="RotanaCinemaEgypt.eg" tvg-country="EG" tvg-language="Arabic" tvg-logo="https://i.imgur.com/dGlKoLW.png" tvg-native-name="روتانا سينما مصر" tvg-status="down" group-title="Movies",Rotana Cinema Egypt
+#EXTINF:-1 tvg-id="RotanaCinemaEgypt.eg" tvg-country="EG" tvg-language="Arabic" tvg-logo="https://i.imgur.com/dGlKoLW.png" tvg-native-name="روتانا سينما مصر" tvg-status="live" group-title="Movies",Rotana Cinema Egypt
 https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 tvg-id="RotanaCinemaKSA.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/pGgp38I.png" tvg-native-name="روتانا سينما السعودية" tvg-status="live" group-title="Movies",Rotana Cinema KSA
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
@@ -723,13 +733,13 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlis
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="RotanaClip.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/nhREk0o.png" tvg-native-name="روتانا كليب" tvg-status="live" group-title="General",Rotana Clip
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="RotanaComedy.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/IlT8U6S.png" tvg-native-name="روتانا كوميدي" tvg-status="down" group-title="Comedy",Rotana Comedy
+#EXTINF:-1 tvg-id="RotanaComedy.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/IlT8U6S.png" tvg-native-name="روتانا كوميدي" tvg-status="live" group-title="Comedy",Rotana Comedy
 https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
-#EXTINF:-1 tvg-id="RotanaDrama.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/btnhPjZ.png" tvg-native-name="روتانا دراما" tvg-status="down" group-title="Series",Rotana Drama
+#EXTINF:-1 tvg-id="RotanaDrama.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/btnhPjZ.png" tvg-native-name="روتانا دراما" tvg-status="live" group-title="Series",Rotana Drama
 https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 tvg-id="RotanaFMKSA.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://rotanaradios.com/wp-content/uploads/2024/10/Asset-4.png" tvg-status="down" group-title="Music",Rotana FM KSA
 rtmp://live.restream.io/pull/play_320121_94512612fd0e084bd284
-#EXTINF:-1 tvg-id="RotanaKhalijia.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/6HMluzv.png" tvg-native-name="روتانا خليجية" tvg-status="down" group-title="Music",Rotana Khalijia
+#EXTINF:-1 tvg-id="RotanaKhalijia.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/6HMluzv.png" tvg-native-name="روتانا خليجية" tvg-status="live" group-title="Music",Rotana Khalijia
 https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 tvg-id="RotanaMusic.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/2zFQbQi.png" tvg-status="live" group-title="Music",Rotana Music
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
@@ -748,7 +758,7 @@ https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-FisH1US2wvGJGI" tvg-country="MR" tvg-language="Arabic" tvg-logo="https://i.imgur.com/pnzWYwT.png" tvg-native-name="صحراء 24" tvg-status="live" group-title="General",Sahara 24
 https://live.saharamedias.net:3317/live/shara24live.m3u8
 #EXTINF:-1 tvg-id="SamarraTV.iq" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/7uQoIXi.png" tvg-native-name="قناة سامراء الفضائية" tvg-status="live" group-title="General",Samarra TV
-https://samarra.tv/proxy.php/hls/main3/playlist.m3u8
+https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-m0RI6HqHFeSa3t" tvg-country="CY" tvg-language="Arabic" tvg-logo="https://i.imgur.com/BzDjQeQ.png" tvg-status="live" group-title="General",Sat 7 Arabic
 https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="famelack-jeM871QPFywzzg" tvg-country="CY" tvg-language="Arabic" tvg-logo="https://i.imgur.com/M0ik0i2.png" tvg-status="live" group-title="General",Sat 7 Kids
@@ -795,6 +805,8 @@ https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017
 #EXTINF:-1 tvg-id="famelack-g63Y2eYd6n78hx" tvg-country="TR" tvg-language="Arabic" tvg-logo="" tvg-status="live" group-title="General",Syria TV
 https://www.youtube-nocookie.com/embed/h6cB5IUmVF0
+#EXTINF:-1 tvg-id="SyrianNewsChannel.sy" tvg-country="SY" tvg-language="Arabic" tvg-logo="https://i.imgur.com/G17eCq6.png" tvg-status="live" group-title="News",Syrian News Channel
+http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
 #EXTINF:-1 tvg-id="TahaTV.lb" tvg-country="LB" tvg-language="Arabic" tvg-logo="https://i.imgur.com/hdsrxvX.png" tvg-status="live" group-title="Kids",Taha TV
 https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
 #EXTINF:-1 tvg-id="famelack-HaSrGVIiTCsULV" tvg-country="UK" tvg-language="Arabic" tvg-logo="https://i.imgur.com/Cvnps2J.jpg" tvg-status="live" group-title="General",Takbeer TV
@@ -805,7 +817,7 @@ https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8
 https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8
 #EXTINF:-1 tvg-id="TaybaTV.sd" tvg-country="SD" tvg-language="Arabic" tvg-logo="https://user-images.githubusercontent.com/41021857/75287296-67145080-581a-11ea-8978-5e31cdd84243.jpg" tvg-native-name="قناة طيبة الفضائية" tvg-status="live" group-title="General",Tayba TV
 http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8
-#EXTINF:-1 tvg-id="TeleLiban.lb" tvg-country="LB" tvg-language="Arabic" tvg-logo="https://i.imgur.com/5VPYxJi.png" tvg-status="down" group-title="General",Tele Liban
+#EXTINF:-1 tvg-id="TeleLiban.lb" tvg-country="LB" tvg-language="Arabic" tvg-logo="https://i.imgur.com/5VPYxJi.png" tvg-status="live" group-title="General",Tele Liban
 https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-R9UIEd40h1hSAD" tvg-country="TD" tvg-language="Arabic" tvg-logo="https://i.imgur.com/udSzfHD.png" tvg-status="live" group-title="General",Tele Tchad
 https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
@@ -819,6 +831,8 @@ https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 https://www.youtube-nocookie.com/embed/sat-YpJQ-fg
 #EXTINF:-1 tvg-id="TV2.dz" tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/VEb631f.png" tvg-native-name="الجزائر تي في" tvg-status="live" group-title="General",TV2
 http://185.9.2.18/chid_347/index.m3u8
+#EXTINF:-1 tvg-id="TV3.dz" tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/EQTGCbm.png" tvg-native-name="الجزائرية الثالثة" tvg-status="live" group-title="News",TV3
+http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
 #EXTINF:-1 tvg-id="UNews.lb" tvg-country="LB" tvg-language="Arabic" tvg-logo="" tvg-status="down" group-title="News",UNews
 https://cdn.catiacast.video/abr/9436b5ab3c1171ab04a59af11951292f/playlist.m3u8
 #EXTINF:-1 tvg-id="UTV.iq" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/9qFHjnu.png" tvg-status="live" group-title="General",UTV
@@ -843,6 +857,8 @@ https://htvint.mada.ps/orient/index.m3u8
 https://htvmada.mada.ps:4443/wattan/index.m3u8
 #EXTINF:-1 tvg-id="famelack-juxXjhcoxJLbzK" tvg-country="SY" tvg-language="Arabic" tvg-logo="https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4" tvg-native-name="قناة ولات" tvg-status="live" group-title="General",Welat TV
 https://stream.badinan.xyz/welat/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="YemenShababChannel.ye" tvg-country="YE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/H5Oi2NS.png" tvg-native-name="يمن شباب" tvg-status="live" group-title="Culture",Yemen Shabab Channel
+http://edge01.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8
 #EXTINF:-1 tvg-id="YemenTodayTV.ye" tvg-country="YE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/8TzcJu5.png" tvg-status="live" group-title="General",Yemen Today TV
 https://video.yementdy.tv/hls/yementoday.m3u8
 #EXTINF:-1 tvg-id="famelack-1BItbbUxYfR9by" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/9Mspf32.png" tvg-native-name="قناة زاكروس الفضائية" tvg-status="live" group-title="General",Zagros TV
