@@ -1,8 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="AfroMagicChannel.ci" tvg-country="CI" tvg-language="French" tvg-logo="https://i.imgur.com/yQzXErU.png" tvg-status="down" group-title="Culture",Afro Magic Channel
 https://video1.getstreamhosting.com:1936/8306/8306/playlist.m3u8
-#EXTINF:-1 tvg-id="AfrocultureTV.ci" tvg-country="CI" tvg-language="French" tvg-logo="https://i.imgur.com/bjaZ3kO.png" tvg-status="live" group-title="Culture",Afroculture TV
+#EXTINF:-1 tvg-id="AfrocultureTV.ci" tvg-country="CI" tvg-language="French" tvg-logo="https://i.imgur.com/bjaZ3kO.png" tvg-status="down" group-title="Culture",Afroculture TV
 https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8
+#EXTINF:-1 tvg-id="AlSafwa.ae" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/bMk4O5E.png" tvg-status="live" group-title="News",Al Safwa
+http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
 #EXTINF:-1 tvg-id="AlternaTV.ar" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://tv.alterna.ar/alternatv.png" tvg-status="live" group-title="Music",AlternaTV
 https://tv.alterna.ar/live.m3u8
 #EXTINF:-1 tvg-id="AmaniTV.sn" tvg-country="SN" tvg-language="French" tvg-logo="https://i.imgur.com/0cY4K7G.png" tvg-status="live" group-title="Culture",Amani TV
@@ -16,7 +18,7 @@ http://170.83.16.50/ARTE_1/index.m3u8
 #EXTINF:-1 tvg-id="ATR.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/lRJAXC7.png" tvg-native-name="АТР" tvg-status="down" group-title="Culture",ATR
 https://atr-live.cdn-01.cosmonova.net.ua/hls/atr_ua_hi/index.m3u8
 #EXTINF:-1 tvg-id="BalchiTV.aw" tvg-country="AW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/XlCaZvF.png" tvg-status="live" group-title="Culture",Balchi TV
-https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8
+https://rtmpcontrol.com:1936/balchitv/balchitv/playlist.m3u8
 #EXTINF:-1 tvg-id="BAMTV.be" tvg-country="BE" tvg-language="French" tvg-logo="https://i.imgur.com/9UmR6cs.png" tvg-status="live" group-title="Culture",BAM-TV
 https://bamlive.tv/hls/bamtv.m3u8
 #EXTINF:-1 tvg-id="BBCFour.uk" tvg-country="UK" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png" tvg-status="live" group-title="Documentary",BBC Four
@@ -67,12 +69,12 @@ http://91.235.165.117:8001/play/a02f/index.m3u8
 https://webtvstream.bhtelecom.ba/hrt3.m3u8
 #EXTINF:-1 tvg-id="HTVCPureVietnamese.vn" tvg-country="VN" tvg-language="Vietnamese" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/8/8c/HTVC_thuanviet.png" tvg-status="live" group-title="Culture",HTVC Pure Vietnamese
 https://freem3u.xyz/api/live/play.m3u8?vid=13
-#EXTINF:-1 tvg-id="ImaiTV.lk" tvg-country="LK" tvg-language="Tamil" tvg-logo="https://i.imgur.com/9tODclu.png" tvg-status="live" group-title="Culture",Imai TV
+#EXTINF:-1 tvg-id="ImaiTV.lk" tvg-country="LK" tvg-language="Tamil" tvg-logo="https://i.imgur.com/9tODclu.png" tvg-status="down" group-title="Culture",Imai TV
 https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8
 #EXTINF:-1 tvg-id="IndigenousTV.tw" tvg-country="TW" tvg-language="Chinese" tvg-logo="https://i.imgur.com/vmk4F9u.png" tvg-native-name="原住民族電視台" tvg-status="down" group-title="Culture",Indigenous TV
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="IRIB4.ir" tvg-country="IR" tvg-language="Persian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_TV4_logo.svg/960px-IRIB_TV4_logo.svg.png" tvg-native-name="شبكه چهار" tvg-status="live" group-title="Culture",IRIB 4
-https://ncdn.telewebion.ir/tv4/live/playlist.m3u8
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8
 #EXTINF:-1 tvg-id="JTBSClassic.in" tvg-country="IN" tvg-language="Bengali" tvg-logo="https://jtbsclassic.dpdns.org/logo.png" tvg-status="live" group-title="Religious",JTBS Classic
 https://jtbsclassic.dpdns.org/live.m3u8
 #EXTINF:-1 tvg-id="JusHindi.us" tvg-country="US" tvg-language="Hindi" tvg-logo="https://i.imgur.com/5GI7Nh7.png" tvg-status="down" group-title="Culture",Jus Hindi
