@@ -67,7 +67,7 @@ https://stmv2.voxtvhd.com.br/telefamilia/telefamilia/playlist.m3u8
 https://stream.canaltelesantiago.com:8000/play/TELESANTIAGO/index.m3u8
 #EXTINF:-1 tvg-id="CanalTRO.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/ZS5WTCd.png" tvg-status="live" group-title="General",Canal TRO
 http://181.78.211.244:8005/play/a08c/index.m3u8
-#EXTINF:-1 tvg-id="CanalTROPlus.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Vs1H6bK.png" tvg-status="down" group-title="Entertainment",Canal TRO +
+#EXTINF:-1 tvg-id="CanalTROPlus.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Vs1H6bK.png" tvg-status="live" group-title="Entertainment",Canal TRO +
 https://liveingesta118.cdnmedia.tv/canaltro2live/smil:troplus.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalTV3.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/pyeBDpg.jpeg" tvg-status="live" group-title="General",Canal TV3
 https://streaming.telenetdigital.net.co:8086/canal3tv/stream.m3u8
@@ -121,6 +121,8 @@ https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8
 https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8
 #EXTINF:-1 tvg-id="famelack-dGlGj1o58afxz8" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/AJ182BG.png" tvg-status="live" group-title="General",Heliconia Radio TV
 https://eu1.servers10.com:8081/8178/index.m3u8
+#EXTINF:-1 tvg-id="HogarTV.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/zqovMhf.png" tvg-status="live" group-title="Lifestyle",Hogar TV
+http://181.78.211.244:8005/play/a06w/index.m3u8
 #EXTINF:-1 tvg-id="HuilaTV.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/hFlGHNZ.png" tvg-status="live" group-title="General",Huila TV
 https://server.asilivehd.com:3333/live/huilatvlive.m3u8
 #EXTINF:-1 tvg-id="famelack-02mPmZWllvm8GE" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/MO4w3OT.jpeg" tvg-status="live" group-title="General",Kalu TV
@@ -219,13 +221,13 @@ https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
 https://us.streaminghd.cl/suramtv/index.m3u8
 #EXTINF:-1 tvg-id="TDIColombia.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/svNeBNv.png" tvg-status="live" group-title="General",TDI Colombia
 https://live.amelbatv.co:81/tdicolombiatv/index.m3u8
-#EXTINF:-1 tvg-id="TeleAmiga.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/gBZFZNv.png" tvg-status="down" group-title="Culture",Tele Amiga
+#EXTINF:-1 tvg-id="TeleAmiga.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/gBZFZNv.png" tvg-status="live" group-title="Culture",Tele Amiga
 https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-HgBlAsHZW8C65f" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/XHtpEfu.png" tvg-status="live" group-title="General",Tele Mocoa Canal 10
 https://live.amelbatv.co:81/telemocoalive/index.m3u8
 #EXTINF:-1 tvg-id="TeleSanJacinto.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/t8aT4eT.png" tvg-status="live" group-title="General",Tele San Jacinto
 https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8
-#EXTINF:-1 tvg-id="TeleVid.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/OZ4kiXP.png" tvg-status="down" group-title="Religious",Tele Vid
+#EXTINF:-1 tvg-id="TeleVid.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/OZ4kiXP.png" tvg-status="live" group-title="Religious",Tele Vid
 https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleAndes.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/0kZrwD3.png" tvg-status="live" group-title="General",TeleAndes
 https://eu1.servers10.com:8081/teleandes/index.m3u8
@@ -237,12 +239,12 @@ https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8
 http://138.121.15.230:9002/TELECAFE/index.m3u8
 #EXTINF:-1 tvg-id="Telecaribe.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/E35cXHt.png" tvg-status="live" group-title="General",Telecaribe
 http://138.121.15.230:9002/TELECARIBE/index.m3u8
-#EXTINF:-1 tvg-id="TelecaribePlus.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/su7Y5bC.png" tvg-status="down" group-title="General",Telecaribe Plus
+#EXTINF:-1 tvg-id="TelecaribePlus.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/su7Y5bC.png" tvg-status="live" group-title="General",Telecaribe Plus
 https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp02.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-NNAoypPSm0OCzN" tvg-country="CO" tvg-language="Islander Creole English" tvg-logo="https://i.imgur.com/aKHGRyk.png" tvg-status="live" group-title="General",Teleislas
 https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8
-#EXTINF:-1 tvg-id="Telemedellin.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/6NGOIhH.png" tvg-status="down" group-title="General",Telemedellin
-http://181.78.82.130:8000/play/a0ru/index.m3u8
+#EXTINF:-1 tvg-id="Telemedellin.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/6NGOIhH.png" tvg-status="live" group-title="General",Telemedellin
+https://liveingesta118.cdnmedia.tv/tvtelemedellinlive/smil:rtmp01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleNostalgia.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/WZeMZNy.png" tvg-status="live" group-title="Classic",TeleNostalgia
 http://38.134.250.110:8000/play/a01q/index.m3u8
 #EXTINF:-1 tvg-id="Telepacifico.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/39hy97J.png" tvg-status="live" group-title="General",Telepacifico
