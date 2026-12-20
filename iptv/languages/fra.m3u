@@ -153,6 +153,14 @@ https://hls.savoir.media/live/stream.m3u8
 https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8
 #EXTINF:-1 tvg-id="CanalZoom.be" tvg-country="BE" tvg-language="French" tvg-logo="https://i.imgur.com/JUNP8Rx.png" tvg-status="down" group-title="General",Canal Zoom
 https://tvlocales-live.freecaster.com/live/95d2e3af-5ab8-45a9-9dc9-f544d006b5d5/95d2e3af-5ab8-45a9-9dc9-f544d006b5d5.isml/master.m3u8
+#EXTINF:-1 tvg-id="CanalPlus.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/5HcyMnW.png" tvg-status="live" group-title="Entertainment",Canal+
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/RPZFpcH.png" tvg-status="live" group-title="Movies",Canal+ Box Office
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusDocs.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/WFXhE8f.png" tvg-status="live" group-title="Documentary",Canal+ Docs
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusFoot.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png" tvg-status="live" group-title="Sports",Canal+ Foot
+http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
 #EXTINF:-1 tvg-id="famelack-tiXtRLicL19CEx" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/atlgnum.png" tvg-status="live" group-title="General",Cannes Lerins TV
 https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8
 #EXTINF:-1 tvg-id="famelack-fjYriRacd46Tsw" tvg-country="CH" tvg-language="French" tvg-logo="https://i.imgur.com/TSc35U6.png" tvg-status="live" group-title="General",Carac 1
@@ -205,6 +213,10 @@ https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/
 https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
 #EXTINF:-1 tvg-id="CinePlusClassic.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/y2zeLS3.jpeg" tvg-status="live" group-title="Movies",Cine+ Classic
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
+#EXTINF:-1 tvg-id="CinePlusEmotion.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/upYjPvc.jpeg" tvg-status="live" group-title="Movies",Cine+ Emotion
+http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
+#EXTINF:-1 tvg-id="CinePlusFrisson.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/MwFtbnR.jpeg" tvg-status="live" group-title="Movies",Cine+ Frisson
+http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
 #EXTINF:-1 tvg-id="CNews.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/sSNhk2g.png" tvg-status="live" group-title="News",CNews
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
 #EXTINF:-1 tvg-id="CNEWSPRIME.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://www.cnews.fr/themes/cnews/img/cnews-prime.png" tvg-status="live" group-title="News",CNEWS PRIME
@@ -237,6 +249,8 @@ https://vdo3.pro-fhi.net:3218/stream/play.m3u8
 https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8
 #EXTINF:-1 tvg-id="DigitalCongoTV.cd" tvg-country="CD" tvg-language="French" tvg-logo="https://i.imgur.com/uz2Rsu7.png" tvg-status="down" group-title="General",Digital Congo TV
 http://51.254.199.122:8080/DigitalCongoTV/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-status="live" group-title="Entertainment",Discovery Channel
+http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.be" tvg-country="BE" tvg-language="French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-status="live" group-title="Kids",Disney Channel
 http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
 #EXTINF:-1 tvg-id="DossiersFBI.us" tvg-country="US" tvg-language="French" tvg-logo="https://i.imgur.com/8Zx6dA7.png" tvg-status="live" group-title="Documentary",Dossiers FBI
@@ -319,8 +333,6 @@ https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
 https://srv1964792.hstgr.cloud/tv/index.m3u8
 #EXTINF:-1 tvg-id="famelack-zpTt3vP2V1Xpqc" tvg-country="SN" tvg-language="French" tvg-logo="https://i.imgur.com/Ue02CIH.png" tvg-status="live" group-title="General",GMS TV
 https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8
-#EXTINF:-1 tvg-id="GolfPlus.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/WHnddkg.png" tvg-status="live" group-title="Sports",Golf +
-http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8
 #EXTINF:-1 tvg-id="famelack-BHktLaXb4NGD72" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/lA9UFMG.png" tvg-status="live" group-title="General",Gong
 https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
 #EXTINF:-1 tvg-id="GTV.gh" tvg-country="GH" tvg-language="French" tvg-logo="https://i.imgur.com/5cFLWKO.png" tvg-status="down" group-title="General",GTV
@@ -428,7 +440,7 @@ https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="LouisLaBrocante.us" tvg-country="US" tvg-language="French" tvg-logo="https://i.imgur.com/I1w7rFb.png" tvg-status="live" group-title="Series",Louis La Brocante
 https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8
 #EXTINF:-1 tvg-id="M6.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Logo_M6_%282020%2C_fond_clair%29.svg/1280px-Logo_M6_%282020%2C_fond_clair%29.svg.png" tvg-status="live" group-title="Entertainment",M6
-https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+http://99.27.51.147:8080/M6/index.m3u8
 #EXTINF:-1 tvg-id="M6International.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/67KIo8a.png" tvg-status="down" group-title="Entertainment",M6 International
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778
 #EXTINF:-1 tvg-id="M6Music.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630" tvg-status="live" group-title="Music",M6 Music
@@ -491,6 +503,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/nouvelle-caledonie-1ere.m3u8
 #EXTINF:-1 tvg-id="NovelaChannel.ci" tvg-country="CI" tvg-language="French" tvg-logo="https://i.ibb.co/V3pfjfB/novela-channel-telepack.jpg" tvg-status="down" group-title="Series",Novela Channel
 https://video1.getstreamhosting.com:1936/8284/8284/playlist.m3u8
+#EXTINF:-1 tvg-id="NovelasTV.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/HZw19jM.png" tvg-status="live" group-title="Series",Novelas TV
+http://edge01.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
 #EXTINF:-1 tvg-id="NOVO19.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_NOVO19_-_2025.svg/960px-Logo_NOVO19_-_2025.svg.png" tvg-status="live" group-title="General",NOVO19
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="NRJHits.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/2xDVwOh.png" tvg-status="down" group-title="Music",NRJ Hits
@@ -517,8 +531,16 @@ https://vdo2.pro-fhi.net:3207/stream/play.m3u8
 https://live20.bozztv.com/giatv/giatv-pmtv/pmtv/playlist.m3u8
 #EXTINF:-1 tvg-id="ParisPremiere.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/ily4bEm.png" tvg-status="live" group-title="General",Paris Premiere
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="PiwiPlus.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/Ahckjj2.png" tvg-status="live" group-title="General",Piwi+
+http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
+#EXTINF:-1 tvg-id="PlanetePlus.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/RMbMGMg.png" tvg-status="live" group-title="General",Planete+
+http://edge01.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
+#EXTINF:-1 tvg-id="PlanetePlusAventure.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/h09sbN0.png" tvg-status="live" group-title="General",Planete+ Aventure
+http://edge01.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
 #EXTINF:-1 tvg-id="PlanetePlusCanada.ca" tvg-country="CA" tvg-language="French" tvg-logo="https://i.imgur.com/xmwKS1g.png" tvg-status="down" group-title="Documentary",Planete+ Canada
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110
+#EXTINF:-1 tvg-id="PlanetePlusCrime.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/xGGBbun.png" tvg-status="live" group-title="Series",Planete+ Crime
+http://edge01.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
 #EXTINF:-1 tvg-id="PlayTV.cm" tvg-country="CM" tvg-language="French" tvg-logo="https://i.imgur.com/1dmBqpf.png" tvg-status="live" group-title="Music",Play TV
 http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8
 #EXTINF:-1 tvg-id="PLEXTV.cm" tvg-country="CM" tvg-language="French" tvg-logo="https://i.ibb.co/H4VktvG/Plex-TV-237.jpg" tvg-status="live" group-title="Entertainment",PLEX TV
@@ -611,6 +633,8 @@ https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8
 https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
 #EXTINF:-1 tvg-id="famelack-oHu9taZgmNAnls" tvg-country="FR" tvg-language="French" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/edito/attachment/animation/tile/169RMCLIFEPETITvLaura.jpg?h=512" tvg-status="live" group-title="General",RMC Life
 https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
+#EXTINF:-1 tvg-id="RMCSport1.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/NsFTG7u.png" tvg-status="live" group-title="Sports",RMC Sport 1
+http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 #EXTINF:-1 tvg-id="famelack-WRXxoyW4bEOLd9" tvg-country="FR" tvg-language="French" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png" tvg-status="live" group-title="General",RMC Story
 https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
 #EXTINF:-1 tvg-id="RTFrance.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png" tvg-status="live" group-title="News",RT France
@@ -715,6 +739,8 @@ https://haititivi.com/haiti/telemix1/index.m3u8
 https://58c04fb1d143f.streamlock.net/rezopropartner_1_live/rezopropartner_1_live/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-DYsVgwn2CBEpRU" tvg-country="BE" tvg-language="French" tvg-logo="https://i.imgur.com/TuIAkA3.png" tvg-status="live" group-title="General",Telesambre
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8
+#EXTINF:-1 tvg-id="TeletoonPlus.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png" tvg-status="live" group-title="Animation",Teletoon+
+http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
 #EXTINF:-1 tvg-id="famelack-9SSAW7tNi1dY8x" tvg-country="TG" tvg-language="French" tvg-logo="https://i.imgur.com/utBh0xL.png" tvg-status="live" group-title="General",Television Espoir 47
 https://cdn140m.panaccess.com/HLS/Espoir47/index.m3u8
 #EXTINF:-1 tvg-id="Teva.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/kDW0hN5.png" tvg-status="live" group-title="General",Teva
@@ -725,6 +751,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TFX.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/d91GcVf.png" tvg-status="live" group-title="General",TFX
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TiJi.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/ZjsfAGb.png" tvg-status="live" group-title="Kids",TiJi
+http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
 #EXTINF:-1 tvg-id="TiVi5Monde.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/fVVKpmk.png" tvg-status="down" group-title="General",TiVi5 Monde
 https://ott.tv5monde.com/Content/HLS/Live/channel(tivi5)/variant.m3u8
 #EXTINF:-1 tvg-id="TM1TV.ml" tvg-country="ML" tvg-language="French" tvg-logo="https://i.imgur.com/83BgaBa.png" tvg-status="down" group-title="General",TM1 TV
@@ -795,6 +823,8 @@ https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-
 https://tvs.kasumay.international/hls/radiomulhouse.m3u8
 #EXTINF:-1 tvg-id="famelack-inGlxKW8S2QpWf" tvg-country="FR" tvg-language="French" tvg-logo="https://i.ibb.co/X2yd0zL/logo-tv3v.jpg" tvg-status="live" group-title="General",TV3V
 https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
+#EXTINF:-1 tvg-id="TV5Monde.fr" tvg-country="FR" tvg-language="French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_TV5_Monde_-_2021.svg/960px-Logo_TV5_Monde_-_2021.svg.png" tvg-status="live" group-title="General",TV5 Monde
+http://edge01.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
 #EXTINF:-1 tvg-id="TV5QuebecCanada.ca" tvg-country="CA" tvg-language="French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TV5_%28logo%29.svg/960px-TV5_%28logo%29.svg.png" tvg-status="live" group-title="Culture",TV5 Quebec Canada
 http://192.99.186.30/stream/192/index.m3u8
 #EXTINF:-1 tvg-id="TV5Unis.ca" tvg-country="CA" tvg-language="French" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3a/TV5_Unis.svg" tvg-status="down" group-title="General",TV5 Unis
