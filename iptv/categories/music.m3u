@@ -197,8 +197,8 @@ https://vcp.myplaytv.com/italianissimo/italianissimo/playlist.m3u8
 https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
 #EXTINF:-1 tvg-id="JoeFM.be" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.ibb.co/k9KJWzN/320px-Joe-radio-logo-2016-svg.png" tvg-status="down" group-title="Music",Joe FM
 https://dpp-streamlive-plain.medialaancdn.be/joe_kijklive/plain/hls_hd.m3u8
-#EXTINF:-1 tvg-id="JuiceTV.nz" tvg-country="NZ" tvg-language="English" tvg-logo="https://i.imgur.com/WaaaW0w.png" tvg-status="down" group-title="Music",Juice TV
-https://juicex.nz/hls/mystream.m3u8
+#EXTINF:-1 tvg-id="JuiceTV.nz" tvg-country="NZ" tvg-language="English" tvg-logo="https://i.imgur.com/WaaaW0w.png" tvg-status="live" group-title="Music",Juice TV
+https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
 #EXTINF:-1 tvg-id="KaraokeChannel.il" tvg-country="IL" tvg-language="Hebrew" tvg-logo="https://www.karaoketv.co.il/images/logo.png" tvg-native-name="ערוץ הקריוקי" tvg-status="live" group-title="Music",Karaoke Channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="KpopTVPlay.br" tvg-country="BR" tvg-language="Korean" tvg-logo="https://i.imgur.com/Tf0vweF.png" tvg-status="live" group-title="Music",KpopTV Play
@@ -322,7 +322,7 @@ http://185.121.1.163:8083/MUZTV/index.m3u8
 #EXTINF:-1 tvg-id="MuzsikaTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/kmQ5vYC.png" tvg-status="live" group-title="Music",Muzsika TV
 http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="Muzyka1.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/DIKe5vA.png" tvg-native-name="Музыка 1" tvg-status="live" group-title="Music",Muzyka 1
-https://kino-1.catcast.tv/content/37742/index.m3u8
+https://kino-1.catcast.tv/content/37745/index.m3u8
 #EXTINF:-1 tvg-id="MuzykaKino.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/2SG0Swa.png" tvg-native-name="Музыка Кино" tvg-status="live" group-title="Music",Muzyka Kino
 https://kino-1.catcast.tv/content/37739/index.m3u8
 #EXTINF:-1 tvg-id="MuzzOne.kz" tvg-country="KZ" tvg-language="Kazakh" tvg-logo="https://i.imgur.com/nHVABXh.png" tvg-status="down" group-title="Music",MuzzOne
@@ -497,6 +497,8 @@ http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
 https://nginx.smashradiott.com/hls/program/master.m3u8
 #EXTINF:-1 tvg-id="StarPlusTelevizija.mk" tvg-country="MK" tvg-language="Macedonian" tvg-logo="https://i.imgur.com/01yz22a.png" tvg-status="down" group-title="Music",Star Plus Televizija
 https://live.muzickatv.mk/live/StarMusic2.m3u8
+#EXTINF:-1 tvg-id="STARRADIOSHOWTV.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://cbox.im/i/kE0Bz.png" tvg-status="live" group-title="Music",STAR RADIO SHOW TV
+https://novacasthd.com/hls/straradioshowtv/index.m3u8
 #EXTINF:-1 tvg-id="StingrayClassica.ca" tvg-country="CA" tvg-language="English" tvg-logo="https://i.imgur.com/nh1k5RC.png" tvg-status="live" group-title="Music",Stingray Classica
 https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayStargaze.ca" tvg-country="CA" tvg-language="English" tvg-logo="https://www.stingray.com/wp-content/uploads/2026/01/stargaze_logo_200x98.png" tvg-status="live" group-title="Music",Stingray Stargaze
@@ -553,7 +555,7 @@ https://ssh101.bozztv.com/ssh101/rtvarberiaretro/playlist.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8
 #EXTINF:-1 tvg-id="TVDugaPlus.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/qZV3JW5.png" tvg-native-name="ТВ Дуга+" tvg-status="live" group-title="Music",TV Duga+
 http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8
-#EXTINF:-1 tvg-id="TVRodina.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="" tvg-native-name="ТВ Родина" tvg-status="live" group-title="Music",TV Rodina
+#EXTINF:-1 tvg-id="TVRodina.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="" tvg-native-name="ТВ Родина" tvg-status="down" group-title="Music",TV Rodina
 https://shift03.isp.bg/RodinaTV/index.m3u8
 #EXTINF:-1 tvg-id="TVONENicaragua.ni" tvg-country="NI" tvg-language="Spanish" tvg-logo="https://i.imgur.com/FNk6rdz.png" tvg-status="down" group-title="Music",TVONE Nicaragua
 https://hdbox.chunklistv.com/live?stream=tvone
@@ -566,11 +568,11 @@ https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8
 #EXTINF:-1 tvg-id="VantageBase.ee" tvg-country="EE" tvg-language="English" tvg-logo="https://vantagetv.eu/vantage_base.png" tvg-status="live" group-title="Music",Vantage Base
 https://hls.lulzy.eu/vbase_1080/index.m3u8
 #EXTINF:-1 tvg-id="VantageClassic.ee" tvg-country="EE" tvg-language="English" tvg-logo="https://vantagetv.ee/vantage_classic.png" tvg-status="live" group-title="Music",Vantage Classic
-https://hls.lulzy.eu/vclassic_1080/index.m3u8
+https://hls.vantagetv.ee/vclassic_stream/index.m3u8
 #EXTINF:-1 tvg-id="VantageDance.ee" tvg-country="EE" tvg-language="English" tvg-logo="https://vantagetv.ee/vantage_dance.png" tvg-status="live" group-title="Music",Vantage Dance
-https://hls.lulzy.eu/vdance_1080/index.m3u8
+https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8
 #EXTINF:-1 tvg-id="VantageMusic.ee" tvg-country="EE" tvg-language="English" tvg-logo="https://vantagetv.ee/vantage_music.png" tvg-status="live" group-title="Music",Vantage Music
-https://hls.lulzy.eu/vmusic_1080/index.m3u8
+https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8
 #EXTINF:-1 tvg-id="VantageRock.ee" tvg-country="EE" tvg-language="English" tvg-logo="https://vantagetv.ee/vantage_rock.png" tvg-status="live" group-title="Music",Vantage Rock
 https://hls.lulzy.eu/vrock_1080/index.m3u8
 #EXTINF:-1 tvg-id="VantageXmas.ee" tvg-country="EE" tvg-language="English" tvg-logo="https://vantagetv.eu/vantage_christmas.png" tvg-status="live" group-title="Music",Vantage Xmas
