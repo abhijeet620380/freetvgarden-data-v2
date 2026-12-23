@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ANTV.ve" tvg-country="VE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Qm88HT0.png" tvg-status="live" group-title="Legislative",ANTV
+#EXTINF:-1 tvg-id="ANTV.ve" tvg-country="VE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Qm88HT0.png" tvg-status="down" group-title="Legislative",ANTV
 http://181.78.8.199:8000/play/a0fo/index.m3u8
 #EXTINF:-1 tvg-id="ATL26.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/s4fqNMt.png" tvg-status="down" group-title="Legislative",ATL 26
 https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8
@@ -31,8 +31,6 @@ https://congresodirecto.akamaized.net/hls/live/2038277/canal4/master.m3u8
 https://congresodirecto.akamaized.net/hls/live/2038278/canal5/master.m3u8
 #EXTINF:-1 tvg-id="ContraCostaTV.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/3oYkwPc.png" tvg-status="down" group-title="Legislative",Contra Costa TV
 https://reflect-contra-costa.cablecast.tv/live-7/live/live.m3u8
-#EXTINF:-1 tvg-id="CortsValencianes.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/bVkRBg5.png" tvg-status="down" group-title="Legislative",Corts Valencianes
-https://streamserver3.seneca.tv/cval_live/cdn_enc_3/master.m3u8
 #EXTINF:-1 tvg-id="CPACEnglish.ca" tvg-country="CA" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/2016_CPAC_logo.svg/960px-2016_CPAC_logo.svg.png" tvg-status="down" group-title="Legislative",CPAC English
 https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8
 #EXTINF:-1 tvg-id="EscambiaCountyTV.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/TAvJdpo.png" tvg-status="down" group-title="Legislative",Escambia County TV
@@ -50,7 +48,7 @@ https://reflect-gtv6-glendale.cablecast.tv/live-2/live/live.m3u8
 #EXTINF:-1 tvg-id="GreensboroTV.us" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="Legislative",Greensboro TV
 https://lin12.isilive.ca/live/greensboro/GTN/index.m3u8
 #EXTINF:-1 tvg-id="HunanPoliticsLawChannel.cn" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://www.tvchinese.net/uploads/tv/cszfpd.jpg" tvg-native-name="长沙政法频道" tvg-status="live" group-title="Legislative",Hunan Politics & Law Channel
-http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8
+https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA
 #EXTINF:-1 tvg-id="JusticiaTV.pe" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/VOjLXJd.png" tvg-status="down" group-title="Legislative",Justicia TV
 http://190.93.224.42/JUSTICIA-TV/index.m3u8
 #EXTINF:-1 tvg-id="KBRI8.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/r8lLsyh.png" tvg-status="down" group-title="Legislative",KBRI-8
@@ -99,8 +97,6 @@ https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8
 https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk2/_definst_/live/video/hk2_de.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Parlamentsfernsehen3.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/mksEgwx.png" tvg-status="down" group-title="Legislative",Parlamentsfernsehen 3
 https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk3/_definst_/live/video/hk3_de.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Parlamentsfernsehen4.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/mksEgwx.png" tvg-status="down" group-title="Legislative",Parlamentsfernsehen 4
-https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk4/_definst_/live/video/hk4_de.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ParliamentofMalta.mt" tvg-country="MT" tvg-language="Maltese" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/53/Logo_of_the_Parliament_of_Malta.png" tvg-status="live" group-title="Legislative",Parliament of Malta
 http://80.79.6.221:25461/smash/public/23
 #EXTINF:-1 tvg-id="ParliamentTV.mn" tvg-country="MN" tvg-language="Mongolian" tvg-logo="https://i.imgur.com/OD7YKuz.jpeg" tvg-native-name="Парламент TV" tvg-status="live" group-title="Legislative",Parliament TV
@@ -109,8 +105,6 @@ https://cdn4.skygo.mn/live/disk1/Parlament/DASH-FTA/Parlament.mpd
 https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8
 #EXTINF:-1 tvg-id="SGTV.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/rVyWa2A.png" tvg-status="down" group-title="Legislative",SGTV
 https://live.seminolecountyfl.gov/live-2/live/stream-1/live.m3u8
-#EXTINF:-1 tvg-id="StocktonGovTV.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/Ko4m4iw.png" tvg-status="down" group-title="Legislative",Stockton Gov TV
-https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/stockton/G0044_008/playlist.m3u8
 #EXTINF:-1 tvg-id="TheParliamentaryChannel.bs" tvg-country="BS" tvg-language="English" tvg-logo="https://i.imgur.com/ZQagV0x.png" tvg-status="down" group-title="Legislative",The Parliamentary Channel
 https://zns-edge1.streamcomedia.cloud/abr_parliamentarychannel/abr-parliament_streams/playlist.m3u8
 #EXTINF:-1 tvg-id="Thornton8.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/C013OWn.png" tvg-status="down" group-title="Legislative",Thornton 8
