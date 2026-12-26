@@ -60,7 +60,7 @@ https://jmp2.uk/plu-663e09e4b18d700008e48dcf.m3u8
 #EXTINF:-1 tvg-id="BLKRegionalTV.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/JLgnPG1.png" tvg-status="down" group-title="General",BLK Regional TV
 https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:BLKonline_high/playlist.m3u8
 #EXTINF:-1 tvg-id="BRFernsehen.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_Bayerischer_Rundfunk_2024.svg/960px-Logo_Bayerischer_Rundfunk_2024.svg.png" tvg-status="live" group-title="General",BR Fernsehen
-https://mcdn.br.de/br/fs/bfs_nord/hls/de/master360p1200.m3u8
+https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
 #EXTINF:-1 tvg-id="famelack-LW180mFtaK1hEs" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",BR Fernsehen Nord
 https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
 #EXTINF:-1 tvg-id="famelack-JSLwEcr5bsmuaF" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",BR Fernsehen Sud
@@ -184,7 +184,7 @@ https://ms02.w24.at/R9Partner/kanal3.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-hkGnYbKbnHGzDM" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/CVJWiM0.png" tvg-status="live" group-title="General",KaufBei TV
 https://elephant.t62a.com/hls/8103/index.m3u8
 #EXTINF:-1 tvg-id="KiKA.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/vZdNp5S.png" tvg-status="live" group-title="Kids",KiKA
-https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
+https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
 #EXTINF:-1 tvg-id="famelack-5tTy78tgvm7wa1" tvg-country="AT" tvg-language="German" tvg-logo="https://i.imgur.com/5rDo1Za.png" tvg-status="live" group-title="General",KIT-TV
 https://everest.pa-hosting.de:3591/live/joseflive.m3u8
 #EXTINF:-1 tvg-id="famelack-0U8AHRskM6eU3e" tvg-country="AT" tvg-language="German" tvg-logo="https://i.imgur.com/dQJQv1X.png" tvg-status="live" group-title="General",Kronehit
@@ -199,7 +199,7 @@ http://58bd5b7a98e04.streamlock.net/medienasa-live/kulturmd_high/playlist.m3u8
 https://schautv.mdn.ors.at/live/eds/kuriertv_hd/hls_nodrm/kuriertv_hd-nodrm.m3u8
 #EXTINF:-1 tvg-id="famelack-KUkwyVOcL5Mkvr" tvg-country="US" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",L.O.L. Surprise!
 https://www.youtube-nocookie.com/embed/hpGNlHrO6EE
-#EXTINF:-1 tvg-id="labor14.de" tvg-country="DE" tvg-language="German" tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg" tvg-status="down" group-title="General",labor14
+#EXTINF:-1 tvg-id="labor14.de" tvg-country="DE" tvg-language="German" tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg" tvg-status="live" group-title="General",labor14
 https://5acade5fc0c29.streamlock.net/OKGera/tmbz_live_high.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-Jt2AJ1clq01S32" tvg-country="AT" tvg-language="German" tvg-logo="https://i.imgur.com/omLVQ4r.png" tvg-status="live" group-title="General",Landle TV
 https://streaming13.huberwebmedia.at/LiveApp/streams/985585225397790082777809.m3u8
@@ -315,6 +315,8 @@ https://s.ok54.de/abr_ok4/live/playlist.m3u8
 https://s.ok54.de/ott/webstream/tv/webstream_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-MdeoF65PEO9tKW" tvg-country="AT" tvg-language="German" tvg-logo="https://i.imgur.com/9XfhgbS.png" tvg-status="live" group-title="General",Okto
 https://cdn3.wowza.com/1/MHFtazJReW5rOFhP/N2NWNDZ2/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-id="One.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/960px-One_2022.svg.png" tvg-status="live" group-title="Entertainment",One
+https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8
 #EXTINF:-1 tvg-id="OneAdria.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/NYkMamU.png" tvg-status="down" group-title="Music",One Adria
 https://oneadriaapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="OneMusicTelevision.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/dLgoKJ0.png" tvg-status="live" group-title="Music",One Music Television
@@ -519,8 +521,12 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
 https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
 #EXTINF:-1 tvg-id="SRF.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/92XNBmr.png" tvg-status="down" group-title="General",SRF
 https://58de7a369a9c4.streamlock.net/srf/stream_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="SRF1.ch" tvg-country="CH" tvg-language="German" tvg-logo="https://i.imgur.com/xgml2Pl.png" tvg-status="live" group-title="General",SRF 1
+https://lsvs-srf1-d.akamaized.net/out/v1/lsvs/srf-1/cmaf-dash-widevine-l3/dash-master.mpd
 #EXTINF:-1 tvg-id="SRFinfo.ch" tvg-country="CH" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Logo_SRF_info.svg/960px-Logo_SRF_info.svg.png" tvg-status="live" group-title="General",SRF info
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="SRFzwei.ch" tvg-country="CH" tvg-language="German" tvg-logo="https://i.imgur.com/887SKjm.png" tvg-status="live" group-title="General",SRF zwei
+https://lsvs-srfzwei-d.akamaized.net/out/v1/lsvs/srf-2/cmaf-dash-widevine-l3/dash-master.mpd
 #EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/69776b58036e883f39e5ab8a/colorLogoSVG_1769434091095.svg" tvg-status="down" group-title="Movies",Star Trek: The Original Series
 https://jmp2.uk/plu-69776b58036e883f39e5ab8a.m3u8
 #EXTINF:-1 tvg-id="famelack-FprwnAkCKvi17W" tvg-country="AT" tvg-language="German" tvg-logo="https://i.imgur.com/AJrUPze.png" tvg-status="live" group-title="General",Steiermark TV
@@ -536,7 +542,7 @@ https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
 #EXTINF:-1 tvg-id="famelack-QI9tblHy5Mfhsp" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png" tvg-status="live" group-title="General",SWR Fernsehen HD
 https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="SWRFernsehenRheinlandPfalz.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png" tvg-status="down" group-title="General",SWR Fernsehen Rheinland-Pfalz
-https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
+https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8
 #EXTINF:-1 tvg-id="famelack-dViXNUvwXWn2sW" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/LH0Gctv.png" tvg-status="live" group-title="General",tagesschau24
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-id="TakeshisCastle.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/6054a9f4bc8a5f000771504c/colorLogoSVG.svg" tvg-status="live" group-title="Comedy",Takeshi's Castle

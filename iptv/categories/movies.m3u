@@ -102,7 +102,7 @@ http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
 #EXTINF:-1 tvg-id="AXN.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-status="down" group-title="Movies",AXN
 http://188.115.15.121:8000/play/a02z
 #EXTINF:-1 tvg-id="AXNAsia.sg" tvg-country="SG" tvg-language="English" tvg-logo="https://freem3u.xyz/static/images/global/axn.png" tvg-status="live" group-title="Movies",AXN Asia
-http://103.165.207.108:8000/play/a00n/index.m3u8
+http://antm.dynu.net:14285/rtp/232.84.1.14:8058
 #EXTINF:-1 tvg-id="AXNBlack.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/Peo1QiZ.png" tvg-status="down" group-title="Movies",AXN Black
 http://46.244.99.71:8181/stream/35/index.m3u8
 #EXTINF:-1 tvg-id="AXNBlack.us" tvg-country="US" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/Peo1QiZ.png" tvg-status="live" group-title="Movies",AXN Black
@@ -414,7 +414,7 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8
 #EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png" tvg-status="down" group-title="Movies",HBO Signature Latin America
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" tvg-status="live" group-title="Movies",HBO Xtreme Latin America
-http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
+http://181.78.61.202:8000/play/a02a
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" tvg-status="live" group-title="Movies",HBO+ Latin America
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
 #EXTINF:-1 tvg-id="HerSphere.us" tvg-country="US" tvg-language="English" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3ed082aa-5659-4fd0-8775-22613a65f924/HerSphere_1500x1000_Logo_Dark.png" tvg-status="live" group-title="Movies",HerSphere
@@ -543,7 +543,7 @@ https://void.greenhosting.ru/MovifyKino_Mpeg4/index.m3u8
 http://88.212.7.14/live/mozi_plusz/index.m3u8
 #EXTINF:-1 tvg-id="Moziverzum.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/NMifecQ.png" tvg-status="live" group-title="Movies",Moziverzum
 http://88.212.7.14/live/moziverzum/index.m3u8
-#EXTINF:-1 tvg-id="MultiPremier.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/H3PzGZW.png" tvg-status="live" group-title="Movies",MultiPremier
+#EXTINF:-1 tvg-id="MultiPremier.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/H3PzGZW.png" tvg-status="down" group-title="Movies",MultiPremier
 http://168.196.127.137:6001/play/a08n/index.m3u8
 #EXTINF:-1 tvg-id="Muzhskoekino.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/8RN3tQC.png" tvg-native-name="Мужское кино" tvg-status="live" group-title="Movies",Muzhskoe kino
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
@@ -573,9 +573,9 @@ https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 https://jmp2.uk/plu-6728d2be529ac9000830dc15.m3u8
 #EXTINF:-1 tvg-id="NovosilkyTV.ua" tvg-country="UA" tvg-language="Russian" tvg-logo="https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg" tvg-status="down" group-title="Movies",Novosilky TV
 https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
-#EXTINF:-1 tvg-id="nowBaoguMovies.hk" tvg-country="HK" tvg-language="Chinese" tvg-logo="https://i.imgur.com/3BnztrM.png" tvg-native-name="now爆谷台" tvg-status="live" group-title="Movies",now Baogu Movies
+#EXTINF:-1 tvg-id="nowBaoguMovies.hk" tvg-country="HK" tvg-language="Chinese" tvg-logo="https://i.imgur.com/3BnztrM.png" tvg-native-name="now爆谷台" tvg-status="down" group-title="Movies",now Baogu Movies
 http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
-#EXTINF:-1 tvg-id="nowBaoguSuperstars.hk" tvg-country="HK" tvg-language="Yue Chinese" tvg-logo="https://i.imgur.com/d2atGOi.png" tvg-native-name="now爆谷星影台" tvg-status="live" group-title="Movies",now Baogu Superstars
+#EXTINF:-1 tvg-id="nowBaoguSuperstars.hk" tvg-country="HK" tvg-language="Yue Chinese" tvg-logo="https://i.imgur.com/d2atGOi.png" tvg-native-name="now爆谷星影台" tvg-status="down" group-title="Movies",now Baogu Superstars
 http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y
 #EXTINF:-1 tvg-id="OSNMoviesAction.ae" tvg-country="AE" tvg-language="English" tvg-logo="https://i.imgur.com/uOzyKup.png" tvg-status="live" group-title="Movies",OSN Movies Action
 http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
@@ -817,6 +817,8 @@ http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8
 http://team-tv.co:81/raimovie/index.m3u8
 #EXTINF:-1 tvg-id="Rawhide.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/65660223635c3c00086c2578/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Rawhide
 https://jmp2.uk/plu-65660223635c3c00086c2578.m3u8
+#EXTINF:-1 tvg-id="REDESBC.br" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg" tvg-status="live" group-title="General",REDE SBC
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 tvg-id="RiahTV.us" tvg-country="US" tvg-language="English" tvg-logo="https://riahstudio.github.io/riah-tv/logo-512.png" tvg-status="live" group-title="Comedy",Riah TV
 https://tv.riahstudio.com/live.m3u8
 #EXTINF:-1 tvg-id="RotanaCinemaEgypt.eg" tvg-country="EG" tvg-language="Arabic" tvg-logo="https://i.imgur.com/dGlKoLW.png" tvg-native-name="روتانا سينما مصر" tvg-status="down" group-title="Movies",Rotana Cinema Egypt
