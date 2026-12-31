@@ -88,20 +88,44 @@ async function famelackGet(type, file, timeoutMs = 30000) {
   return last;
 }
 
+// ---------------------------------------------------------------------
+// EXTRA FAMELACK CATEGORIES (added)
+// Famelack has categories iptv-org does not, e.g. "top-news" and "show". The old code only
+// looked at iptv-org's category list, so those two never reached your site. Add any new
+// Famelack category here (id -> display name) and it will get its own
+// iptv/categories/<id>.m3u file. Menu entry: add it to the TV menu list in assets/app.js.
+// ---------------------------------------------------------------------
+const FAMELACK_EXTRA_CATEGORY_NAMES = new Map([
+  ["top-news", "Top News"],
+  ["show", "Show"]
+]);
+
+// Returns Map(nanoid -> [category ids]). A channel can be in SEVERAL Famelack categories
+// (e.g. News and Top News). The ids are ordered the same way as `categoryIds` (iptv-org's
+// categories first, the extras last), so the FIRST id - the channel's main category - is
+// always the same, run after run.
 async function fetchFamelackCategoryMap(categoryIds) {
-  const nanoidToCategoryId = new Map();
+  const inCategory = new Map();   // category id -> Set of nanoids that are in it
   await Promise.all(categoryIds.map(async (id) => {
     try {
       const res = await famelackGet("tv", id, 15000);
       if (!res.ok) return;
       const list = await res.json();
       if (!Array.isArray(list)) return;
-      for (const raw of list) {
-        if (raw && raw.nanoid && !nanoidToCategoryId.has(raw.nanoid)) nanoidToCategoryId.set(raw.nanoid, id);
-      }
+      const set = new Set();
+      for (const raw of list) if (raw && raw.nanoid) set.add(raw.nanoid);
+      inCategory.set(id, set);
     } catch {}
   }));
-  return nanoidToCategoryId;
+  // Put the answers back in the order of categoryIds (the downloads finish in random order).
+  const nanoidToCategoryIds = new Map();
+  for (const id of categoryIds) {
+    for (const nanoid of inCategory.get(id) || []) {
+      if (!nanoidToCategoryIds.has(nanoid)) nanoidToCategoryIds.set(nanoid, []);
+      nanoidToCategoryIds.get(nanoid).push(id);
+    }
+  }
+  return nanoidToCategoryIds;
 }
 
 const FAMELACK_CACHE_PATH = path.join(OUT_DIR, "famelack-cache.json");
@@ -129,16 +153,17 @@ async function writeFamelackCache(data) {
 async function fetchFamelackSupplementary(categoriesData) {
   console.log("Fetching Famelack data (tv/categories/all.json)...");
   const categoryNameById = new Map(categoriesData.map(c => [c.id, c.name]));
+  for (const [id, name] of FAMELACK_EXTRA_CATEGORY_NAMES) if (!categoryNameById.has(id)) categoryNameById.set(id, name);
   const cached = await readFamelackCache();
 
   let data = null;
-  let nanoidToCategoryId = new Map();
+  let nanoidToCategoryIds = new Map();
   try {
     const [res, catMap] = await Promise.all([
       famelackGet("tv", "all", 60000),
-      fetchFamelackCategoryMap(categoriesData.map(c => c.id))
+      fetchFamelackCategoryMap([...new Set([...categoriesData.map(c => c.id), ...FAMELACK_EXTRA_CATEGORY_NAMES.keys()])])
     ]);
-    nanoidToCategoryId = catMap;
+    nanoidToCategoryIds = catMap;
     if (res.ok) {
       const parsed = await res.json();
       if (Array.isArray(parsed) && parsed.length > 0) data = parsed;
@@ -169,10 +194,12 @@ async function fetchFamelackSupplementary(categoriesData) {
   const collected = [];
   let categorized = 0;
   for (const raw of data) {
-    const categoryId = raw && raw.nanoid ? nanoidToCategoryId.get(raw.nanoid) : undefined;
+    const catIds = (raw && raw.nanoid && nanoidToCategoryIds.get(raw.nanoid)) || [];
+    const categoryId = catIds[0];   // main category (used for group-title); all of catIds are kept below
     const categoryName = categoryId ? (categoryNameById.get(categoryId) || categoryId) : null;
     const entry = normalizeFamelackEntry(raw, categoryId, categoryName);
     if (entry) {
+      entry.categories = catIds;      // the channel is listed in EVERY category it belongs to
       if (categoryId) categorized++;
       collected.push(entry);
     }
@@ -633,6 +660,7 @@ async function main() {
 
   const channelById = new Map(channels.map(c => [c.id, c]));
   const categoryNameById = new Map(categoriesData.map(c => [c.id, c.name]));
+  for (const [id, name] of FAMELACK_EXTRA_CATEGORY_NAMES) if (!categoryNameById.has(id)) categoryNameById.set(id, name);
   const languageNameByCode = new Map(languagesData.map(l => [l.code, l.name]));
 
   const logoByChannel = new Map();
