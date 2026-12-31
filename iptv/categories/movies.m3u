@@ -10,8 +10,8 @@ https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
 #EXTINF:-1 tvg-id="312Kino.kg" tvg-country="KG" tvg-language="Russian" tvg-logo="https://i.ibb.co/3m9LrLj/k7gIibH.png" tvg-status="down" group-title="Movies",312 Kino
 http://176.126.166.43:1935/live/312kino/playlist.m3u8
 #EXTINF:-1 tvg-id="50CentAction.us" tvg-country="US" tvg-language="English" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png" tvg-status="live" group-title="Movies",50 Cent Action
-https://amg00353-amg00353c49-vizio-us-7989.playouts.now.amagi.tv/playlist.m3u8
-#FTALT:https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
+https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
+#FTALT:https://amg00353-amg00353c49-vizio-us-7989.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="70sCinema.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/mgXeEE4.png" tvg-status="live" group-title="Movies",70s Cinema
 https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
 #EXTINF:-1 tvg-id="80sRewind.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/nkEeYfI.png" tvg-status="live" group-title="Movies",80s Rewind
@@ -171,9 +171,9 @@ https://cdn.pishow.tv/ott/live/227/master.m3u8
 #FTALT:https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8
 #EXTINF:-1 tvg-id="BattlestarGalactica.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/69d7ebff029c431826bd328e/colorLogoSVG_1776982986391.svg" tvg-status="live" group-title="Movies",Battlestar Galactica
 https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8
-#EXTINF:-1 tvg-id="BETCinema.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/58af4c093a41ca9d4ecabe96/colorLogoSVG_1759338288304.svg" tvg-status="live" group-title="Movies",BET Cinema
+#EXTINF:-1 tvg-id="BETCinema.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/58af4c093a41ca9d4ecabe96/colorLogoSVG_1759338288304.svg" tvg-status="down" group-title="Movies",BET Cinema
 https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
-#EXTINF:-1 tvg-id="BETComedyMovies.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/68c32d88f56983aba40052bd/colorLogoSVG_1759246622732.svg" tvg-status="live" group-title="Movies",BET Comedy Movies
+#EXTINF:-1 tvg-id="BETComedyMovies.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/68c32d88f56983aba40052bd/colorLogoSVG_1759246622732.svg" tvg-status="down" group-title="Movies",BET Comedy Movies
 https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8
 #EXTINF:-1 tvg-id="BETVisionaries.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/663946c1b18d700008d9c168/colorLogoSVG_1759338807502.svg" tvg-status="live" group-title="Movies",BET Visionaries
 https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8
@@ -199,8 +199,8 @@ https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 #EXTINF:-1 tvg-id="famelack-enzlbWUJPkIQyG" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png" tvg-status="live" group-title="Movies",Bom Cine
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 tvg-id="Bonanza.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoSVG_1768842647658.svg" tvg-status="live" group-title="Movies",Bonanza
-https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
-#FTALT:https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
+https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
+#FTALT:https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
 #EXTINF:-1 tvg-id="famelack-5fPdHbPWBlhNGl" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/KSquHTG.png" tvg-status="live" group-title="Movies",Boreal
 https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BoxHits.vn" tvg-country="VN" tvg-language="Vietnamese" tvg-logo="https://i.imgur.com/kL9ubfw.png" tvg-status="live" group-title="Movies",Box Hits
@@ -272,6 +272,8 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8
 https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8
 #EXTINF:-1 tvg-id="famelack-3pQTDpQw05VKHc" tvg-country="MX" tvg-language="English" tvg-logo="https://i.imgur.com/qHtOVRO.png" tvg-status="live" group-title="Movies",Cine Mexicano
 https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8
+#EXTINF:-1 tvg-id="CineMo.ph" tvg-country="PH" tvg-language="Tagalog" tvg-logo="https://i.imgur.com/rGAOD3f.png" tvg-status="live" group-title="Movies",Cine Mo!
+http://136.239.158.30:6610/001/2/ch00000090990000001254/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpP1%2FTBq4G4yW%2Bysf7XC2GUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001547&contentid=ch00000000000000001547&videoid=ch00000090990000001254&recommendtype=0&userid=1828619826254&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=RW7BWNI1AISXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 tvg-id="famelack-6h59DxtixgipIc" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/YnUZd3W.png" tvg-status="live" group-title="Movies",Cine Nanar
 https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CinePremiere.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/PdhWTO6.png" tvg-status="live" group-title="Movies",Cine Premiere
@@ -326,7 +328,7 @@ https://cdn4.skygo.mn/live/disk1/CinemaTV/DASH-FTA/CinemaTV.mpd
 #FTALT:https://cdn4.skygo.mn/live/disk1/CinemaTV/HLSv3-FTA/CinemaTV.m3u8
 #EXTINF:-1 tvg-id="Cinema.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/b5e9qUA.png" tvg-status="live" group-title="Movies",Cinema
 http://catchup.videoline.ru/cinema/playlist.m3u8
-#EXTINF:-1 tvg-id="CineMaraton.ro" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/BY8UZa0.png" tvg-status="live" group-title="Movies",CineMaraton
+#EXTINF:-1 tvg-id="CineMaraton.ro" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/BY8UZa0.png" tvg-status="down" group-title="Movies",CineMaraton
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444187
 #EXTINF:-1 tvg-id="famelack-1DmoeocJqgePZb" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png" tvg-status="live" group-title="Movies",Cinemaraton Plus
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
@@ -354,6 +356,8 @@ https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 http://213.91.179.28:8000/play/a05h
 #EXTINF:-1 tvg-id="CineStarActionBulgaria.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/bTf7A9J.png" tvg-status="live" group-title="Movies",CineStar Action Bulgaria
 http://213.91.179.28:8000/play/a06b
+#EXTINF:-1 tvg-id="Cinethronix.ro" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/dd/Cinethronix.svg/revision/latest?cb=20220925082736" tvg-status="live" group-title="Movies",Cinethronix
+http://91.235.165.117:8001/play/a00o/index.m3u8
 #EXTINF:-1 tvg-id="Cinevault80s.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/xaCyyDd.png" tvg-status="live" group-title="Movies",Cinevault 80s
 https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-npt66LQQyJpNE9" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://cdn.gamma.app/tfnglu66dwji8hw/d36b2d5c45a544749b3739d46fb119cc/original/CineWow.png" tvg-status="live" group-title="Movies",CineWow
@@ -648,8 +652,8 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8
 #EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png" tvg-status="down" group-title="Movies",HBO Signature Latin America
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" tvg-status="live" group-title="Movies",HBO Xtreme Latin America
-http://181.78.61.202:8000/play/a02a
-#FTALT:http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
+http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
+#FTALT:http://181.78.61.202:8000/play/a02a
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" tvg-status="live" group-title="Movies",HBO+ Latin America
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
 #EXTINF:-1 tvg-id="famelack-6K6oFgTHq5fj7V" tvg-country="FI" tvg-language="Finnish" tvg-logo="https://i.imgur.com/4t5JQLY.png" tvg-status="live" group-title="Movies",Hero
@@ -665,8 +669,6 @@ http://dtv.vol.net.ua/Hollywood-HD/index.m3u8
 https://homeplushls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="famelack-GUp0mv9qudQwRw" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/ZbOqfy4.png" tvg-status="live" group-title="Movies",Horoshee Kino
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
-#EXTINF:-1 tvg-id="HTVCMovies.vn" tvg-country="VN" tvg-language="Vietnamese" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png" tvg-status="live" group-title="Series",HTVC Movies
-https://dethich.pw/htvcphim/index.m3u8
 #EXTINF:-1 tvg-id="famelack-tD1CNioAcMdOEa" tvg-country="GN" tvg-language="French" tvg-logo="https://i.imgur.com/k8QBM5W.png" tvg-status="live" group-title="Movies",IBM Soul TV
 https://playtv4k.live/live/ibmsoultv/index.m3u8
 #EXTINF:-1 tvg-id="ICCplus.us" tvg-country="US" tvg-language="Persian" tvg-logo="" tvg-status="down" group-title="Movies",ICC plus
@@ -840,7 +842,7 @@ https://shift03.isp.bg/MovieStar/index.m3u8
 #EXTINF:-1 tvg-id="MovieBox.mn" tvg-country="MN" tvg-language="Mongolian" tvg-logo="https://www.mongolsat.mn/assets/img/channel/909.png" tvg-status="live" group-title="Movies",MovieBox
 https://cdn4.skygo.mn/live/disk1/Moviebox/DASH-FTA/Moviebox.mpd
 #FTALT:https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8
-#EXTINF:-1 tvg-id="Moviedome.us" tvg-country="US" tvg-language="German" tvg-logo="https://i.imgur.com/8c54ycg.png" tvg-status="live" group-title="Movies",Moviedome
+#EXTINF:-1 tvg-id="Moviedome.us" tvg-country="US" tvg-language="German" tvg-logo="https://i.imgur.com/8c54ycg.png" tvg-status="down" group-title="Movies",Moviedome
 https://jmp2.uk/plu-615c1e5ce3039400070a0547.m3u8
 #EXTINF:-1 tvg-id="MoviesAction.sa" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/NIVhISa.png" tvg-status="live" group-title="Movies",Movies Action
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
@@ -906,7 +908,7 @@ https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB1700007PK&channel_i
 https://newfhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="NextHD.py" tvg-country="PY" tvg-language="Spanish" tvg-logo="https://i.imgur.com/c2rF3SS.png" tvg-status="live" group-title="Movies",Next HD
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
-#EXTINF:-1 tvg-id="NHBollyFlix.in" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://i.ibb.co/yF9MPTDK/blyflx.png" tvg-status="live" group-title="Movies",NH BollyFlix
+#EXTINF:-1 tvg-id="NHBollyFlix.in" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://i.ibb.co/yF9MPTDK/blyflx.png" tvg-status="down" group-title="Movies",NH BollyFlix
 https://jmp2.uk/stvp-IN46000140Q
 #EXTINF:-1 tvg-id="famelack-6O974hLxHvYpZ0" tvg-country="IN" tvg-language="Tamil" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400061DB_20260623T015348SQUARE.png" tvg-status="live" group-title="Movies",NH Tamil Gold
 https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf
@@ -1037,7 +1039,7 @@ https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8
 #FTALT:https://jmp2.uk/plu-5dd7ea2aeab5230009986735.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCineRomantico.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f1ac9a2d3611d0007a844bb/colorLogoSVG_1747044089433.svg" tvg-status="down" group-title="Movies",Pluto TV Cine Romantico
 https://jmp2.uk/plu-5f1ac9a2d3611d0007a844bb.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCineSucessos.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/5f120e94a5714d00074576a1/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Cine Sucessos
+#EXTINF:-1 tvg-id="PlutoTVCineSucessos.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/5f120e94a5714d00074576a1/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Cine Sucessos
 https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCineSuspenso.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5ddc4e8bcbb9010009b4e84f/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Cine Suspenso
 https://jmp2.uk/plu-5ddc4e8bcbb9010009b4e84f.m3u8
@@ -1082,7 +1084,7 @@ https://jmp2.uk/plu-61c09515fbb4b50007d221f5.m3u8
 #FTALT:https://jmp2.uk/plu-61c0afa0a09bbe00078f8378.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFilmAzione.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa20a2e7f270007c4878d/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Film Azione
 https://jmp2.uk/plu-608aa20a2e7f270007c4878d.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilmCommedia.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa512d67fd900072323db/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Film Commedia
+#EXTINF:-1 tvg-id="PlutoTVFilmCommedia.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa512d67fd900072323db/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Film Commedia
 https://jmp2.uk/plu-608aa512d67fd900072323db.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFilmRomantici.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa4a4cc92820007b663af/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Film Romantici
 https://jmp2.uk/plu-608aa4a4cc92820007b663af.m3u8
@@ -1267,6 +1269,8 @@ https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8
 https://mumt04.tangotv.in/m18aqlK4SHEMAROOJOSH/index.m3u8
 #FTALT:https://cdn.pishow.tv/ott/live/337/master.m3u8
 #FTALT:https://fta.ektv.in/live/21/master.m3u8
+#EXTINF:-1 tvg-id="ShowtimeExtreme.us" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Showtime_Extreme.svg/960px-Showtime_Extreme.svg.png" tvg-status="live" group-title="Movies",Showtime Extreme
+http://4.30.180.36:8420/showtimeextreme/index.m3u8?token=test
 #EXTINF:-1 tvg-id="famelack-Nzdl8BH1gG7FXh" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://i.imgur.com/RQhorAG.png" tvg-status="live" group-title="Movies",Shubh Cinema TV
 https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8
 #FTALT:https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8
@@ -1459,9 +1463,9 @@ https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8
 #EXTINF:-1 tvg-id="VelvetSovetskoeKino.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://interra-cdn-europe1.b-cdn.net/soviet.png" tvg-status="down" group-title="Classic",Velvet. Sovetskoe Kino
 https://cdn.rostelekom-tv.xyz/live/nF4sFCa49nFPHSF_.m3u8
 #EXTINF:-1 tvg-id="ViafreeMovies.se" tvg-country="SE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/62bebc3459624e00078209c3/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Viafree Movies
-https://jmp2.uk/plu-62f64ec9eb1045000728cad6.m3u8
-#FTALT:https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8
+https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8
 #FTALT:https://jmp2.uk/plu-62beb44e3afd120007915d1b.m3u8
+#FTALT:https://jmp2.uk/plu-62f64ec9eb1045000728cad6.m3u8
 #EXTINF:-1 tvg-id="ViasatKino.ro" tvg-country="RO" tvg-language="English" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346" tvg-status="live" group-title="Movies",Viasat Kino
 http://91.235.165.117:8001/play/a055/index.m3u8
 #FTALT:https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8
@@ -1483,8 +1487,6 @@ http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000russkoe.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/Meak2y4.png" tvg-status="live" group-title="Movies",viju TV1000 russkoe
 http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #FTALT:http://31.148.48.15/TV1000_Russkoe_kino/index.m3u8
-#EXTINF:-1 tvg-id="VinhLongTV3.vn" tvg-country="VN" tvg-language="Vietnamese" tvg-logo="https://i.imgur.com/OQXEhqu.png" tvg-status="live" group-title="Movies",Vinh Long TV 3
-https://dethich.pw/thvl3/index.m3u8
 #EXTINF:-1 tvg-id="famelack-tOf3YA9TAk8nWO" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="Movies",Warner Bros. Classics
 https://www.youtube-nocookie.com/embed/400k2SKoeh4
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" tvg-status="live" group-title="Movies",Warner Channel
