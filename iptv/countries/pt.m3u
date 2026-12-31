@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="famelack-UMtS6zsgi9sFxf" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.ibb.co/HGfTJwt/ADBTV.jpg" tvg-status="live" group-title="General",ADB TV
+#EXTINF:-1 tvg-id="famelack-UMtS6zsgi9sFxf" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.ibb.co/HGfTJwt/ADBTV.jpg" tvg-status="live" group-title="Religious",ADB TV
 https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-aMfHfOa13YZ4ZC" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/y00t9hr.png" tvg-status="live" group-title="General",ARTV
+#EXTINF:-1 tvg-id="famelack-aMfHfOa13YZ4ZC" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/y00t9hr.png" tvg-status="live" group-title="Legislative",ARTV
 https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
 #EXTINF:-1 tvg-id="AXN.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-status="down" group-title="Movies",AXN
 http://188.115.15.121:8000/play/a02z
@@ -11,43 +11,45 @@ http://50.7.120.34:8080/AXN_BLACK/index.m3u8
 https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-status="down" group-title="Kids",Disney Channel
 http://151.80.18.177:86/Disney_Channel_HD/index.m3u8
-#EXTINF:-1 tvg-id="famelack-xoEKmYJhUCh2jH" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.ibb.co/tMmRp18/Fama-TV-cor-whitebg-hotizontal.jpg" tvg-status="live" group-title="General",Famatv
+#FTALT:http://zntx.dyndns.org:8085/hls/disney.m3u8
+#EXTINF:-1 tvg-id="famelack-xoEKmYJhUCh2jH" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.ibb.co/tMmRp18/Fama-TV-cor-whitebg-hotizontal.jpg" tvg-status="live" group-title="Music",Famatv
 https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8
-#EXTINF:-1 tvg-id="famelack-qRQX6zHTSR3gUI" tvg-country="PT" tvg-language="" tvg-logo="https://i.imgur.com/I8mviBy.png" tvg-status="live" group-title="General",FUEL TV
+#EXTINF:-1 tvg-id="famelack-qRQX6zHTSR3gUI" tvg-country="PT" tvg-language="English" tvg-logo="https://i.imgur.com/I8mviBy.png" tvg-status="live" group-title="Sports",FUEL TV
 https://amg01074-fueltv-amg01074c1-stirr-us-4214.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Iuaewjg35O2O7W" tvg-country="PT" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",FUEL TV APAC
+#EXTINF:-1 tvg-id="famelack-Iuaewjg35O2O7W" tvg-country="PT" tvg-language="English" tvg-logo="" tvg-status="live" group-title="Sports",FUEL TV APAC
 https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-q2KimDhflePyDK" tvg-country="PT" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",FUEL TV Europe
+#FTALT:https://amg01074-fueltv-fueltvnz-samsungnz-i8ani.amagi.tv/playlist/amg01074-fueltv-fueltvnz-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-q2KimDhflePyDK" tvg-country="PT" tvg-language="English" tvg-logo="" tvg-status="live" group-title="Sports",FUEL TV Europe
 https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
-#EXTINF:-1 tvg-id="famelack-b7x9FsdKa3CXRR" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/CZViCwB.jpg" tvg-status="live" group-title="General",Kuriakos Cine
+#EXTINF:-1 tvg-id="famelack-b7x9FsdKa3CXRR" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/CZViCwB.jpg" tvg-status="live" group-title="Movies",Kuriakos Cine
 https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Mi17BkbSFMtULi" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/SRX6EPY.png" tvg-status="live" group-title="General",Kuriakos Kids
+#EXTINF:-1 tvg-id="famelack-Mi17BkbSFMtULi" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/SRX6EPY.png" tvg-status="live" group-title="Animation",Kuriakos Kids
 https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="KuriakosMusic.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/Zl40NYi.jpg" tvg-status="live" group-title="Music",Kuriakos Music
 http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-FvVFbOQRNLjmw4" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/xdAW0D5.png" tvg-status="live" group-title="General",Kuriakos TV
+#EXTINF:-1 tvg-id="famelack-FvVFbOQRNLjmw4" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/xdAW0D5.png" tvg-status="live" group-title="Religious",Kuriakos TV
 https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-0J7I6WaxhPR14s" tvg-country="PT" tvg-language="English" tvg-logo="https://i.imgur.com/FRDJSim.png" tvg-status="live" group-title="General",Mana Church Online
+#EXTINF:-1 tvg-id="famelack-0J7I6WaxhPR14s" tvg-country="PT" tvg-language="English" tvg-logo="https://i.imgur.com/FRDJSim.png" tvg-status="live" group-title="Religious",Mana Church Online
 https://w2.manasat.com/church-online/smil:church-online.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Juc1gztvVlHTFZ" tvg-country="PT" tvg-language="Slovak" tvg-logo="https://i.imgur.com/tYhXeRq.png" tvg-status="live" group-title="General",Mana Cirkev Online
+#EXTINF:-1 tvg-id="famelack-Juc1gztvVlHTFZ" tvg-country="PT" tvg-language="Slovak" tvg-logo="https://i.imgur.com/tYhXeRq.png" tvg-status="live" group-title="Religious",Mana Cirkev Online
 https://w2.manasat.com/cirkev-online/smil:cirkev-online.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-zLkjrrJO2d7fZT" tvg-country="PT" tvg-language="French" tvg-logo="https://i.imgur.com/xQYly8O.png" tvg-status="live" group-title="General",Mana Eglise Online
+#EXTINF:-1 tvg-id="famelack-zLkjrrJO2d7fZT" tvg-country="PT" tvg-language="French" tvg-logo="https://i.imgur.com/xQYly8O.png" tvg-status="live" group-title="Religious",Mana Eglise Online
 https://w2.manasat.com/eglise-online/smil:eglise-online.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-uxVkA6yj2qeiYj" tvg-country="PT" tvg-language="Spanish" tvg-logo="https://i.imgur.com/0IUvfcJ.png" tvg-status="live" group-title="General",Mana Iglesia Online
+#EXTINF:-1 tvg-id="famelack-uxVkA6yj2qeiYj" tvg-country="PT" tvg-language="Spanish" tvg-logo="https://i.imgur.com/0IUvfcJ.png" tvg-status="live" group-title="Religious",Mana Iglesia Online
 https://w2.manasat.com/iglesia-online/smil:iglesia-online.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-vzYrcxLiw69sbE" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/0IUvfcJ.png" tvg-status="live" group-title="General",Mana Igreja Online
+#EXTINF:-1 tvg-id="famelack-vzYrcxLiw69sbE" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/0IUvfcJ.png" tvg-status="live" group-title="Religious",Mana Igreja Online
 https://w1.manasat.com/igrejaonline/smil:igrejaonline.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-2pdGna4gJSqznu" tvg-country="PT" tvg-language="Russian" tvg-logo="https://i.imgur.com/PruXLqS.png" tvg-status="live" group-title="General",Mana Tserkov' Onlayn
+#EXTINF:-1 tvg-id="famelack-2pdGna4gJSqznu" tvg-country="PT" tvg-language="Russian" tvg-logo="https://i.imgur.com/PruXLqS.png" tvg-status="live" group-title="Religious",Mana Tserkov' Onlayn
 https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NPCRadioeTV.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/mw1lYWE.png" tvg-status="down" group-title="Music",NPC Radio e TV
 https://stmv5.samcast.com.br/nasciparacantartv/nasciparacantartv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-oGBDTLuvXcCKsV" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png" tvg-status="live" group-title="General",ON FM
+#EXTINF:-1 tvg-id="famelack-oGBDTLuvXcCKsV" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png" tvg-status="live" group-title="Music",ON FM
 https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-xjxSZKwVluReVC" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/DwziwMY.png" tvg-status="live" group-title="General",Porto Canal
 https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioSines.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/Oe6F1nL.png" tvg-status="live" group-title="General",Radio Sines
 https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-PUdpiv6E36htAt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/I60nQuR.png" tvg-status="live" group-title="General",RFPtv
+#EXTINF:-1 tvg-id="famelack-PUdpiv6E36htAt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/I60nQuR.png" tvg-status="live" group-title="Music",RFPtv
 https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
 #EXTINF:-1 tvg-id="RTP1.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp1_2026.png" tvg-status="live" group-title="General",RTP 1
 https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
@@ -55,6 +57,7 @@ https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
 https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RTPAcores.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpacores_2026.png" tvg-status="live" group-title="General",RTP Acores
 https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8
+#FTALT:https://streaming-live.rtp.pt/liverepeater/smil:rtpacores.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RTPAfrica.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpafrica_2026.png" tvg-status="live" group-title="General",RTP Africa
 https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RTPMadeira.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpmadeira_2026.png" tvg-status="live" group-title="General",RTP Madeira
@@ -63,39 +66,40 @@ https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8
 https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RTPMundo.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/RTP_Mundo.svg/1920px-RTP_Mundo.svg.png" tvg-status="live" group-title="General",RTP Mundo
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
+#FTALT:https://op-group1-swiftservehd-1.dens.tv/s/s38/index.m3u8
+#FTALT:https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RTPNoticias.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png" tvg-status="live" group-title="News",RTP Noticias
 https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-MegvelUFPkbBIn" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/VdPwyQv.png" tvg-status="live" group-title="General",SIC Alta Definicao
-https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/fc831b20-f252-4e7d-8cc5-2d05f4d43c1c/media_.m3u8
+#FTALT:https://streaming-live.rtp.pt/livetvhlsDVR/rtpndvr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-zaAkI6WHIrtB9m" tvg-country="PT" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="Religious",SalvePlay
+https://salveplay.com/envivo/canal.m3u8
 #EXTINF:-1 tvg-id="SICMulher.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c4/Sicmulher.png" tvg-status="down" group-title="General",SIC Mulher
 http://zntx.dyndns.org:8085/hls/sicm.m3u8
 #EXTINF:-1 tvg-id="SICNoticias.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/Gi6Q26M.png" tvg-status="down" group-title="News",SIC Noticias
 https://sicnot.live.impresa.pt/sicnot.m3u8
-#EXTINF:-1 tvg-id="famelack-YRjUd2eOFQrHrU" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/fj84mXz.png" tvg-status="live" group-title="General",SIC Replay
-https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/d47eae0f-ad77-414a-9a1d-2a6628ba18c3/media_.m3u8
 #EXTINF:-1 tvg-id="SportTV6.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/qmlQkyI.png" tvg-status="down" group-title="Sports",Sport TV6
 http://zntx.dyndns.org:8085/hls/stv6.m3u8
 #EXTINF:-1 tvg-id="SportTV7.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/2HmCAm5.png" tvg-status="down" group-title="Sports",Sport TV7
 http://zntx.dyndns.org:8085/hls/stv7.m3u8
-#EXTINF:-1 tvg-id="famelack-f1Qql9BKGeNMZz" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/6jNqpTP.png" tvg-status="live" group-title="General",TV Mana 1
+#EXTINF:-1 tvg-id="famelack-f1Qql9BKGeNMZz" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/6jNqpTP.png" tvg-status="live" group-title="Religious",TV Mana 1
 https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-3uF7WRN0kFbgMG" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/VYNjVov.png" tvg-status="live" group-title="General",TV Mana 2
+#EXTINF:-1 tvg-id="famelack-3uF7WRN0kFbgMG" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/VYNjVov.png" tvg-status="live" group-title="Religious",TV Mana 2
 https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-jkn0Y9QQQ5juVa" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/AFb712e.png" tvg-status="live" group-title="General",TV Mana Brasil
+#EXTINF:-1 tvg-id="famelack-jkn0Y9QQQ5juVa" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/AFb712e.png" tvg-status="live" group-title="Religious",TV Mana Brasil
 https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-dwddHqZf8SNFMu" tvg-country="PT" tvg-language="English" tvg-logo="https://i.imgur.com/I66IkCw.png" tvg-status="live" group-title="General",TV Mana English
+#EXTINF:-1 tvg-id="famelack-dwddHqZf8SNFMu" tvg-country="PT" tvg-language="English" tvg-logo="https://i.imgur.com/I66IkCw.png" tvg-status="live" group-title="Religious",TV Mana English
 https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-uCIQpHv1Z9YPGJ" tvg-country="PT" tvg-language="Spanish" tvg-logo="https://i.imgur.com/sUlrSwP.png" tvg-status="live" group-title="General",TV Mana Espanhol
+#EXTINF:-1 tvg-id="famelack-uCIQpHv1Z9YPGJ" tvg-country="PT" tvg-language="Spanish" tvg-logo="https://i.imgur.com/sUlrSwP.png" tvg-status="live" group-title="Religious",TV Mana Espanhol
 https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-tSl4b1yvIcpNm0" tvg-country="PT" tvg-language="Russian" tvg-logo="https://i.imgur.com/fACHqmY.png" tvg-status="live" group-title="General",TV Mana Russkiy
+#EXTINF:-1 tvg-id="famelack-tSl4b1yvIcpNm0" tvg-country="PT" tvg-language="Russian" tvg-logo="https://i.imgur.com/fACHqmY.png" tvg-status="live" group-title="Religious",TV Mana Russkiy
 https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-8Zval48r5m3T99" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/H9AZgJq.png" tvg-status="live" group-title="General",TVI
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
-#EXTINF:-1 tvg-id="famelack-5NRBrsFyvfZbSZ" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png" tvg-status="live" group-title="General",TVI Ficcao
+#EXTINF:-1 tvg-id="famelack-5NRBrsFyvfZbSZ" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png" tvg-status="live" group-title="Series",TVI Ficcao
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8
-#EXTINF:-1 tvg-id="famelack-tGv4j2p1NLefx4" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/C9rxqA5.png" tvg-status="live" group-title="General",TVI Reality
+#EXTINF:-1 tvg-id="famelack-tGv4j2p1NLefx4" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/C9rxqA5.png" tvg-status="live" group-title="Entertainment",TVI Reality
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
 #EXTINF:-1 tvg-id="famelack-T3Gkrq05ByAYXs" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/HHHCHCT.png" tvg-status="live" group-title="General",V+ TVI
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
-#EXTINF:-1 tvg-id="WayTV.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.ibb.co/gdpvKpS/cropped-Asset-1.png" tvg-status="live" group-title="Religious",Way TV
+#EXTINF:-1 tvg-id="famelack-cN3NlbsB40rgyy" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.ibb.co/gdpvKpS/cropped-Asset-1.png" tvg-status="live" group-title="Religious",Way TV
 https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8

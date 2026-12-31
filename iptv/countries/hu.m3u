@@ -3,7 +3,7 @@
 https://cloudfront44.lexanetwork.com:1344/freerelay/16tv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-JUpX0mln7J2NIB" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/CnUhAlK.png" tvg-status="live" group-title="General",7.TV
 https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8
-#EXTINF:-1 tvg-id="famelack-IAuzwfi3ffN5aQ" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/W6jg8iM.png" tvg-status="live" group-title="General",Alfold TV
+#EXTINF:-1 tvg-id="famelack-IAuzwfi3ffN5aQ" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/W6jg8iM.png" tvg-status="live" group-title="Entertainment",Alfold TV
 https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/30/Animal_Planet_2018_II.svg/revision/latest?cb=20191206182106" tvg-status="live" group-title="General",Animal Planet
 http://88.212.7.14/live/animal_hun/index.m3u8
@@ -13,8 +13,11 @@ https://live.apostoltv.hu/live/playlist.m3u8
 http://88.212.7.14/live/arena4/index.m3u8
 #EXTINF:-1 tvg-id="ATV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/85sIvrX.png" tvg-status="live" group-title="General",ATV
 http://88.212.7.14/live/test_atv_hungary_1200_atk/playlist.m3u8
+#FTALT:https://streamservers.atv.hu/atvlive/atvstream_1_aac/playlist.m3u8
+#FTALT:https://stream.atv.hu/atvlive/atvstream_2_aac/playlist.m3u8
 #EXTINF:-1 tvg-id="ATVSpirit.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/JINE5xS.png" tvg-status="live" group-title="General",ATV Spirit
 http://88.212.7.14/live/test_atv_spirit/playlist.m3u8
+#FTALT:https://streamservers.atv.hu/atvliveedge/_definst_/atvstream_2_aac/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNSpin.hu" tvg-country="HU" tvg-language="Serbian" tvg-logo="https://i.imgur.com/uVFenKm.png" tvg-status="live" group-title="Entertainment",AXN Spin
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
 #EXTINF:-1 tvg-id="famelack-ZTvTYkAMkRF41z" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/cyReGWh.png" tvg-status="live" group-title="General",Bajai TV
@@ -33,6 +36,8 @@ https://citytv.hu/playlist.m3u8
 http://141.94.193.53/Cool_HD/index.m3u8
 #EXTINF:-1 tvg-id="CsurgoTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/vVOEYuj.png" tvg-status="down" group-title="General",Csurgo TV
 https://cstv.medialivecdn.hu/csurgotv/27725804dc13aa23b3970414524d2dbf.sdp/playlist.m3u8
+#FTALT:http://79.120.178.90:1935/csurgotv/csurgolive/playlist.m3u8
+#FTALT:https://5cd03f21c7193.streamlock.net/csurgotv/csurgolive/playlist.m3u8
 #EXTINF:-1 tvg-id="DaruTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/0P7QHde.png" tvg-status="down" group-title="General",Daru TV
 https://5cd03f21c7193.streamlock.net/darutv/darutvlive/playlist.m3u8
 #EXTINF:-1 tvg-id="DikhTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/aAcORTL.png" tvg-status="live" group-title="Culture",Dikh TV
@@ -51,11 +56,14 @@ http://88.212.7.14/live/duna_hun/index.m3u8
 http://88.212.7.14/live/duna_world_hun/index.m3u8
 #EXTINF:-1 tvg-id="EgykerTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/yhMhvPq.png" tvg-status="down" group-title="General",Egyker TV
 https://iptv01.eurocable.co.hu/EC-EGYKERTVHD/index.m3u8
-#EXTINF:-1 tvg-id="famelack-7lZXVo773nUBKh" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/OCZ8CfK.png" tvg-status="live" group-title="General",ESTV
-https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE040.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-F8W8ZnEWFqrysS" tvg-country="HU" tvg-language="Hungarian" tvg-logo="" tvg-status="live" group-title="General",Euronews Hungarian
+#EXTINF:-1 tvg-id="ESTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/OCZ8CfK.png" tvg-status="live" group-title="General",ESTV
+https://cloudfront44.lexanetwork.com:1344/relay01/HDE032.sdp/playlist.m3u8
+#FTALT:https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE040.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-F8W8ZnEWFqrysS" tvg-country="HU" tvg-language="Hungarian" tvg-logo="" tvg-status="live" group-title="News",Euronews Hungarian
 https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8
-#EXTINF:-1 tvg-id="famelack-kxhdttjwNYioi6" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/LdsRz2E.png" tvg-status="live" group-title="General",EWTN/Bonum TV
+#FTALT:https://budapest-cache-1.antik.sk/live/test_euronews_hu_1200_atk/playlist.m3u8
+#FTALT:https://www.youtube-nocookie.com/embed/jAn7L2Kt32U
+#EXTINF:-1 tvg-id="famelack-kxhdttjwNYioi6" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/LdsRz2E.png" tvg-status="live" group-title="Religious",EWTN/Bonum TV
 https://dash2.antik.sk/live/ewtn_bonum/index.m3u8
 #EXTINF:-1 tvg-id="FehervarTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://www.fehervartv.hu/css/img/icon-1-2.png" tvg-status="live" group-title="General",Fehervar TV
 https://cloudfront44.lexanetwork.com:1344/freerelay/fehervartv.sdp/playlist.m3u8
@@ -63,8 +71,9 @@ https://cloudfront44.lexanetwork.com:1344/freerelay/fehervartv.sdp/playlist.m3u8
 http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="FilmCafe.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/jaKRnzU.png" tvg-status="live" group-title="Movies",Film Cafe
 http://88.212.7.14/live/film_cafe/index.m3u8
-#EXTINF:-1 tvg-id="FilmMania.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/crhsomk.png" tvg-status="live" group-title="Movies",Film Mania
-https://live.colatvromania.com/filmmania/manifest
+#FTALT:https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
+#FTALT:https://atlantida1.aquax1.cfd/cofyfilm/usergendxn8lzrnd.m3u8
+#FTALT:https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444127
 #EXTINF:-1 tvg-id="FilmPlus.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/OWqzJyy.png" tvg-status="live" group-title="Movies",Film+
 http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
 #EXTINF:-1 tvg-id="Film4.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/19/Film4_2026.svg/revision/latest?cb=20260903130958" tvg-status="live" group-title="Movies",Film4
@@ -89,13 +98,14 @@ rtmp://212.92.13.108/live/livestream1
 https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8
 #EXTINF:-1 tvg-id="HegyvidekTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/t5bw1J1.png" tvg-status="down" group-title="General",Hegyvidek TV
 https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8
+#FTALT:https://tv.hegyvidek.hu/stream_mpeg.flv
 #EXTINF:-1 tvg-id="HetiTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/9vPTuBf.png" tvg-status="down" group-title="General",Heti TV
 http://213.163.13.122:1559/udp/239.1.10.54:2000
 #EXTINF:-1 tvg-id="famelack-iRMHvMNoQ8D1Pg" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/zuWQKDm.png" tvg-status="live" group-title="General",Hevizi TV
 https://cloudfront44.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HGTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/KMcR9z9.png" tvg-status="live" group-title="Lifestyle",HGTV
 http://88.212.7.14/live/hgtv_hun/index.m3u8
-#EXTINF:-1 tvg-id="HirTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/xmIUDRN.png" tvg-status="live" group-title="News",Hir TV
+#EXTINF:-1 tvg-id="famelack-XhwcqTVLHCEw2f" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/xmIUDRN.png" tvg-status="live" group-title="News",Hir TV
 https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
 #EXTINF:-1 tvg-id="History.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/OWIK7FJ.png" tvg-status="live" group-title="Documentary",History
 http://88.212.7.14/live/history_hun/index.m3u8
@@ -107,6 +117,7 @@ http://88.212.7.14/live/izaura/index.m3u8
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast007.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="JimJam.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/ODhkYyx.png" tvg-status="live" group-title="Kids",JimJam
 http://88.212.15.50/live/test_jim_jam/playlist.m3u8
+#FTALT:http://88.212.7.14/live/jim_jam_hun/index.m3u8
 #EXTINF:-1 tvg-id="JockyTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/wLawFVP.png" tvg-status="live" group-title="Entertainment",Jocky TV
 http://88.212.7.14/live/jocky/index.m3u8
 #EXTINF:-1 tvg-id="famelack-NQB6tBEbXbMz8O" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/l02znlE.png" tvg-status="live" group-title="General",Kanizsa TV
@@ -137,14 +148,13 @@ http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
 http://88.212.7.14/live/m2_hun/index.m3u8
 #EXTINF:-1 tvg-id="M4Sport.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d6/M4_Sport_2025.svg/revision/latest?cb=20250725212653" tvg-status="live" group-title="Sports",M4 Sport
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
+#FTALT:http://88.212.7.14/live/m4_hun/index.m3u8
 #EXTINF:-1 tvg-id="M5.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/y21wFd0.png" tvg-status="live" group-title="Education",M5
 http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="MagyarMoziTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/cXajs8V.png" tvg-status="live" group-title="Movies",Magyar Mozi TV
 http://88.212.7.14/live/mozi/index.m3u8
 #EXTINF:-1 tvg-id="MakoiVarosiTelevizio.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/PF3BP4X.png" tvg-status="live" group-title="General",Makoi Varosi Televizio
 http://makomedia.mikrohalo.hu/hls/makotv.m3u8
-#EXTINF:-1 tvg-id="Match4.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/55/Match4_2026.svg/revision/latest?cb=20260903131006" tvg-status="down" group-title="Sports",Match4
-http://141.94.193.53/Match4_HD/index.m3u8
 #EXTINF:-1 tvg-id="MAX4.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bd/Max4_2026.svg/revision/latest?cb=20260903131009" tvg-status="down" group-title="Movies",MAX4
 http://141.94.193.53/MAX4_HD/index.m3u8
 #EXTINF:-1 tvg-id="MezokovesdiTelevizio.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/2zCOXmH.png" tvg-status="live" group-title="General",Mezokovesdi Televizio
@@ -175,11 +185,13 @@ http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
 http://88.212.7.14/live/nicktoons_hungary/index.m3u8
 #EXTINF:-1 tvg-id="famelack-keerWZjLOhWdmx" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/P0fxUH5.png" tvg-status="live" group-title="General",Oroszlanyi Varosi Televizio
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast002.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-C4WEiFY5k9mJhz" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/hbblRpZ.png" tvg-status="live" group-title="General",Orszaggyules: OGY plenaris
+#EXTINF:-1 tvg-id="OrszaggyulesOGYplenaris.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/hbblRpZ.png" tvg-status="live" group-title="Legislative",Orszaggyules: OGY plenaris
 https://plenaris.parlament.hu:446/edgelive/smil:mkogyplen.smil/playlist.m3u8
+#FTALT:http://plenaris.parlament.hu:1935/edgelive/smil:mkogyplen.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="OrszaggyulesOGYTAB.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/hbblRpZ.png" tvg-status="live" group-title="Legislative",Orszaggyules: OGY TAB
 https://tab.parlament.hu:446/edgelive/smil:mkogytab.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-vyv7aN2DLRtAEV" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://oxygenmusic.hu/static/media/logo.png" tvg-status="live" group-title="General",Oxygen Music
+#FTALT:http://tab.parlament.hu:1935/edgelive/smil:mkogytab.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-vyv7aN2DLRtAEV" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://oxygenmusic.hu/static/media/logo.png" tvg-status="live" group-title="Music",Oxygen Music
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 #EXTINF:-1 tvg-id="OzdiVarosiTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/t0Aq3UD.png" tvg-status="live" group-title="General",Ozdi Varosi TV
 http://stream.nmih.hu:7980/live.m3u8
@@ -231,6 +243,7 @@ http://88.212.7.14/live/sport1_hun/index.m3u8
 http://88.212.7.14/live/sport2_hun/index.m3u8
 #EXTINF:-1 tvg-id="Story4.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c7/Story4_2026.svg/revision/latest?cb=20260903131013" tvg-status="live" group-title="General",Story4
 http://88.212.7.14/live/story_4_cze_atk/index.m3u8
+#FTALT:http://88.212.7.14/live/test_story_4_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperTV2.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/JCu1u2v.png" tvg-status="live" group-title="General",Super TV2
 http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="SzecsenyTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/ilRmZtF.png" tvg-status="down" group-title="General",Szecseny TV
@@ -243,6 +256,7 @@ https://cloudfront44.lexanetwork.com:1344/relay01/broadcast006.sdp/playlist.m3u8
 https://cloudfront44.lexanetwork.com:1344/relay02/livestream004.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu" tvg-country="HU" tvg-language="Czech" tvg-logo="https://i.imgur.com/KcTTnUA.png" tvg-status="live" group-title="Outdoor",The Fishing & Hunting Channel
 http://88.212.7.14/live/fishing_hun/index.m3u8
+#FTALT:http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
 #EXTINF:-1 tvg-id="TiszaTV.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/Q2bShnh.png" tvg-status="down" group-title="General",Tisza TV
 https://www.tiszatv.hu/onlinetv/tiszatv_1.m3u8
 #EXTINF:-1 tvg-id="TLC.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" tvg-status="live" group-title="Lifestyle",TLC
@@ -271,7 +285,7 @@ http://88.212.7.14/live/tv2_kids/index.m3u8
 http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TV4.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/71/TV4_2026.svg/revision/latest?cb=20260903131018" tvg-status="live" group-title="General",TV4
 http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="VasarhelyiTelevizio.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/WOEqdmx.png" tvg-status="live" group-title="General",Vasarhelyi Televizio
+#EXTINF:-1 tvg-id="famelack-zm1DJdY6bU4270" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/WOEqdmx.png" tvg-status="live" group-title="General",Vasarhelyi Televizio
 https://stream.vasarhelyitelevizio.hu/stream/stream.m3u8
 #EXTINF:-1 tvg-id="Viasat3.hu" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/ehx7R3A.png" tvg-status="live" group-title="General",Viasat 3
 http://88.212.7.14/live/viasat3/index.m3u8

@@ -9,23 +9,25 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8
 https://load-balancer.azotosolutions.com/cdnedge37/canale50/playlist.m3u8
 #EXTINF:-1 tvg-id="51RadioTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://www.51news.it/images/loghi/logo_tv_radio_51news.png" tvg-status="live" group-title="Music",51 Radio TV
 http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Eu1GvmnWYa5GBs" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/7gold.jpg/960px-7gold.jpg" tvg-status="live" group-title="General",7 Gold
+#FTALT:https://59d7d6f47d7fc.streamlock.net/canale51/canale51/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-Eu1GvmnWYa5GBs" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/7gold.jpg/960px-7gold.jpg" tvg-status="live" group-title="Entertainment",7 Gold
 https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
-#EXTINF:-1 tvg-id="7RadioVisione.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://radio7note.com/img/favicon/android-icon-192x192.png" tvg-status="live" group-title="Music",7 RadioVisione
+#EXTINF:-1 tvg-id="famelack-yngiaKgtaE21WQ" tvg-country="IT" tvg-language="Italian" tvg-logo="https://radio7note.com/img/favicon/android-icon-192x192.png" tvg-status="live" group-title="Music",7 RadioVisione
 https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-UnocQxyrv9YNqn" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/y4kNV3Q.png" tvg-status="live" group-title="General",70-80 TV
+#EXTINF:-1 tvg-id="famelack-UnocQxyrv9YNqn" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/y4kNV3Q.png" tvg-status="live" group-title="Music",70-80 TV
 https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-AxkHU8DJYXqb2o" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/U8cHMOt.png" tvg-status="live" group-title="General",ACI Sport TV
+#EXTINF:-1 tvg-id="famelack-AxkHU8DJYXqb2o" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/U8cHMOt.png" tvg-status="live" group-title="Sports",ACI Sport TV
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
 #EXTINF:-1 tvg-id="Adnkronos.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/mEoDAf1.png" tvg-status="down" group-title="News",Adnkronos
 https://5e73cf528f404.streamlock.net/GR_sport/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="AlmaTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/MfFOnJp.png" tvg-status="live" group-title="Lifestyle",Alma TV
 http://80.79.6.221:25461/smash/public/27
+#FTALT:http://151.0.207.99:1935/AlmaTv/AlmaTv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-1nAsZx7oCuohp2" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/yt7JJrn.png" tvg-status="live" group-title="General",AltoAdige TV
 https://5f204aff97bee.streamlock.net/AltoAdigeTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-2d4cOi3xUrRR5k" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/kNrzk3X.png" tvg-status="live" group-title="General",Antenna 2 TV
 https://58f12ffd2447a.streamlock.net/Antenna2/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="AntennaSicilia.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fc/Antennasicilia.png" tvg-status="live" group-title="General",Antenna Sicilia
+#EXTINF:-1 tvg-id="famelack-sP0CXBsFgd0MCf" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fc/Antennasicilia.png" tvg-status="live" group-title="General",Antenna Sicilia
 https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/antennasicilia/master.m3u8
 #EXTINF:-1 tvg-id="AntennaSud.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/Sf0bA4P.png" tvg-status="down" group-title="General",Antenna Sud
 https://live.antennasudwebtv.it:9443/hls/vod.m3u8
@@ -33,17 +35,21 @@ https://live.antennasudwebtv.it:9443/hls/vod.m3u8
 https://live.antennasudwebtv.it:9443/hls/vod92.m3u8
 #EXTINF:-1 tvg-id="AntennaTre.it" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="down" group-title="General",Antenna Tre
 https://59d8c0cee6f3d.streamlock.net/antennatreveneto/antennatreveneto.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-qVg6FeIeH4mzo2" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/Y1Yq3iV.png" tvg-status="live" group-title="General",Aurora Arte
+#EXTINF:-1 tvg-id="famelack-qVg6FeIeH4mzo2" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/Y1Yq3iV.png" tvg-status="live" group-title="Culture",Aurora Arte
 https://59d7d6f47d7fc.streamlock.net/auroraarte/auroraarte/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-Q5wo3yTwHN0sFx" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/qWIZNEc.png" tvg-status="live" group-title="General",Azzurra TV
 https://ed05.top-ix.org/avtvlive/azzurra/streaming/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-aDSSb0MXYf6HZV" tvg-country="IT" tvg-language="Italian" tvg-logo="https://bejoy.kids/wp-content/uploads/2025/09/Logo_Bejoy.png" tvg-status="live" group-title="General",BeJoy.kids
+#EXTINF:-1 tvg-id="famelack-iLdAAV2yITxzBn" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",BBC Drama Italy
+https://amg00793-amg00793c41-rakuten-it-5445.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-opQlGPPRIgPreO" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",BBC Top Gear Italy
+https://amg00793-amg00793c43-rakuten-it-5537.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-aDSSb0MXYf6HZV" tvg-country="IT" tvg-language="Italian" tvg-logo="https://bejoy.kids/wp-content/uploads/2025/09/Logo_Bejoy.png" tvg-status="live" group-title="Kids",BeJoy.kids
 https://stream.paroledivita.org/bejoy.m3u8
 #EXTINF:-1 tvg-id="famelack-dIt1b8LUM0hcHN" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/Np3RaKv.png" tvg-status="live" group-title="General",Bergamo TV
 https://db142859fd5541b09de25d6507f1f2d3.msvdn.net/live/S17501676/oIxAsgEEA46M/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="BikeChannel.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/WrNxg2k.png" tvg-status="live" group-title="General",Bike Channel
+#EXTINF:-1 tvg-id="famelack-Ocmn3dnsuq3E7g" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/WrNxg2k.png" tvg-status="live" group-title="General",Bike Channel
 https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-C2iSEG6ol5I30Q" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/rabKj9i.png" tvg-status="live" group-title="General",Boing
+#EXTINF:-1 tvg-id="famelack-C2iSEG6ol5I30Q" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/rabKj9i.png" tvg-status="live" group-title="Kids",Boing
 https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
 #EXTINF:-1 tvg-id="BoingPlus.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/STbfHwE.png" tvg-status="down" group-title="Kids",Boing Plus
 http://95.141.36.9:8080/stream/181/index.m3u8
@@ -55,23 +61,28 @@ http://102.129.186.182:81/cacciapesca/index.m3u8
 https://srvx1.selftv.video/cafe/live/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-YuBy0QEyEVrO0O" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/noTgJJp.png" tvg-status="live" group-title="General",Calabria TV
 https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-UTKM2yB8tUj85p" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/hv4zi9N.png" tvg-status="live" group-title="General",Camera dei Deputati
+#EXTINF:-1 tvg-id="famelack-UTKM2yB8tUj85p" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/hv4zi9N.png" tvg-status="live" group-title="Legislative",Camera dei Deputati
 https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-JiP5cLnzC72htv" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/7XXdN5T.png" tvg-status="live" group-title="General",Canale 2 Altamura
 https://59d7d6f47d7fc.streamlock.net/canale2/canale2/playlist.m3u8
 #EXTINF:-1 tvg-id="Canale5.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/960px-Canale_5_-_2018_logo.svg.png" tvg-status="live" group-title="Entertainment",Canale 5
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
+#FTALT:http://185.227.34.62/stream/17/index.m3u8
+#FTALT:https://live02-seg.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8
+#FTALT:https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(C5)/index.m3u8
 #EXTINF:-1 tvg-id="Canale7.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://canale7.tv/assets/front/img/fb_logo.jpg" tvg-status="live" group-title="General",Canale 7
 http://wms.shared.streamshow.it/canale7/canale7/playlist.m3u8
+#FTALT:http://wms.shared.streamshow.it/canale7/mp4:canale7/playlist.m3u8
 #EXTINF:-1 tvg-id="Canale8.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/xwYmFgj.png" tvg-status="live" group-title="General",Canale 8
 http://wms.shared.streamshow.it/canale8/canale8/playlist.m3u8
+#FTALT:http://wms.shared.streamshow.it/canale8/mp4:canale8/playlist.m3u8
 #EXTINF:-1 tvg-id="CanaleDieci.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/8Pay0Vv.png" tvg-status="down" group-title="General",Canale Dieci
 http://37.187.142.147:1935/ch10live/high.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="CanaleItalia.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/ZqxOFkN.png" tvg-status="down" group-title="General",Canale Italia
+#EXTINF:-1 tvg-id="famelack-z2SWaKhNk86Yha" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/ZqxOFkN.png" tvg-status="live" group-title="General",Canale Italia
 https://liveac915ha.streamcloud.it/channel11/playlist.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-status="down" group-title="Animation",Cartoon Network
 http://185.227.34.104/stream/122/index.m3u8
-#EXTINF:-1 tvg-id="famelack-k6G3LVSwIgLHNR" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/6vYWCD0.png" tvg-status="live" group-title="General",Cartoonito
+#EXTINF:-1 tvg-id="famelack-k6G3LVSwIgLHNR" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/6vYWCD0.png" tvg-status="live" group-title="Animation",Cartoonito
 https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
 #EXTINF:-1 tvg-id="CasaItalia53.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/X8BI1Md.png" tvg-status="live" group-title="Shop",Casa Italia 53
 https://ovp-live.akamaized.net/ac115_live/canale3.smil/playlist.m3u8
@@ -81,15 +92,17 @@ https://cgentertainment-cgtv-1-it.samsung.wurl.tv/playlist.m3u8
 https://jmp2.uk/plu-65cb78b83a116800079e2e35.m3u8
 #EXTINF:-1 tvg-id="Cine34.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cine34_logo.svg/960px-Cine34_logo.svg.png" tvg-status="down" group-title="Movies",Cine34
 https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8
+#FTALT:https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(b6)/index.m3u8
 #EXTINF:-1 tvg-id="ClassCNBC.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Class_CNBC_2026.svg/960px-Class_CNBC_2026.svg.png" tvg-status="live" group-title="Business",Class CNBC
 https://www.dailymotion.com/cdn/live/video/x91c8ww.m3u8?sec=D9OwEfHs-e7O6pQ-qlnROg
-#EXTINF:-1 tvg-id="famelack-F36d923PmJXiTz" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Class-tv-moda.png/960px-Class-tv-moda.png" tvg-status="live" group-title="General",Class TV Moda
+#FTALT:https://amg14891-amg14891c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-F36d923PmJXiTz" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Class-tv-moda.png/960px-Class-tv-moda.png" tvg-status="live" group-title="Lifestyle",Class TV Moda
 https://www.dailymotion.com/cdn/live/video/x98rt88.m3u8?sec=3FZxZQeceI08NWbQwAxAKdpdnH8gYPtFSg2hr2m8v11-0gQsz2FldP--C6DTACA-
-#EXTINF:-1 tvg-id="ClubTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="Sports",Club TV
+#EXTINF:-1 tvg-id="famelack-qyYilapMZm7B1R" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="Sports",Club TV
 https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" tvg-status="live" group-title="Comedy",Comedy Central
 http://team-tv.co:81/comedy/index.m3u8
-#EXTINF:-1 tvg-id="famelack-zY8UN9MRRHxEYy" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/ccdwsWj.png" tvg-status="live" group-title="General",Company TV
+#EXTINF:-1 tvg-id="famelack-zY8UN9MRRHxEYy" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/ccdwsWj.png" tvg-status="live" group-title="Music",Company TV
 https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
 #EXTINF:-1 tvg-id="famelack-hZp7qm64VGZ6aj" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/fOluzuE.png" tvg-status="live" group-title="General",Cusano Italia TV
 https://router.xdevel.com/video0s975363-69/stream/playlist.m3u8
@@ -101,23 +114,23 @@ https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/p
 https://59d7d6f47d7fc.streamlock.net/pierstyle/pierstyle/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-6jBz2q9Am2AqOo" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/2AqKAMy.png" tvg-status="live" group-title="General",DI.TV 80
 https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-wGsd3AGeVCjyY0" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-status="live" group-title="General",Discovery Channel
+#EXTINF:-1 tvg-id="famelack-wGsd3AGeVCjyY0" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-status="live" group-title="Entertainment",Discovery Channel
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="famelack-AJP8r9gOLSUx6e" tvg-country="IT" tvg-language="Italian" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Discovery_Turbo_Italy.svg/1920px-Discovery_Turbo_Italy.svg.png" tvg-status="live" group-title="General",Discovery Turbo
+#EXTINF:-1 tvg-id="famelack-AJP8r9gOLSUx6e" tvg-country="IT" tvg-language="Italian" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Discovery_Turbo_Italy.svg/1920px-Discovery_Turbo_Italy.svg.png" tvg-status="live" group-title="Auto",Discovery Turbo
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="DonnaTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/39cSNHs.png" tvg-status="down" group-title="Series",Donna TV
 https://streaming.softwarecreation.it/DonnaTv/DonnaTv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-BrM3wf2aWU1ejo" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/gZxjLph.png" tvg-status="live" group-title="General",Elive TV Brescia
 https://59d7d6f47d7fc.streamlock.net/elivebresciatv/elivebresciatv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-mym6E40kAgg8uT" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/pGJcMmB.png" tvg-status="live" group-title="General",Entella TV
+#EXTINF:-1 tvg-id="EntellaTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/pGJcMmB.png" tvg-status="live" group-title="General",Entella TV
 https://5f22d76e220e1.streamlock.net/EntellaTV/EntellaTV/playlist.m3u8
-#EXTINF:-1 tvg-id="EQUtv.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/qGwFGQ4.png" tvg-status="down" group-title="Sports",EQUtv
+#EXTINF:-1 tvg-id="famelack-WoJUR278oRCn3h" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/qGwFGQ4.png" tvg-status="live" group-title="Sports",EQUtv
 https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8
 #EXTINF:-1 tvg-id="famelack-kNkzKA2MNou9IN" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/NZJi7mm.png" tvg-status="live" group-title="General",Espansione TV
 https://b53136fc0d724da78cac7754d601393d.msvdn.net/live/S13070333/lgUidxJCmpO3/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-uMJ8iorUJpOhZt" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/81/ESPERIATV18_verde.png" tvg-status="live" group-title="General",Esperia TV
 https://59d7d6f47d7fc.streamlock.net/esperiatv/esperiatv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-9WSiayxnGFvm8r" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/lSI5QgV.png" tvg-status="live" group-title="General",Etna Espresso Channel
+#EXTINF:-1 tvg-id="EtnaEspressoChannel.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/lSI5QgV.png" tvg-status="live" group-title="News",Etna Espresso Channel
 https://5db313b643fd8.streamlock.net/Etnachannelponte/Etnachannelponte/playlist.m3u8
 #EXTINF:-1 tvg-id="eTvMarche.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/U6OW577.png" tvg-status="down" group-title="News",eTv Marche
 https://live.ipstream.it/etvmarche/etvmarche.stream/playlist.m3u8
@@ -129,110 +142,131 @@ http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
 https://5f22d76e220e1.streamlock.net/eurotv/eurotv/playlist.m3u8
 #EXTINF:-1 tvg-id="EuronewsItalian.fr" tvg-country="FR" tvg-language="Italian" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ca19114a-f498-4ac3-bade-257fb304e0be/ITLogo_Euronews_stacked_white_on_italien_1500x1000whtrdx2.png" tvg-status="live" group-title="News",Euronews Italian
 https://acb6ca89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0l0YWxpYW5vX0hMUw/playlist.m3u8
+#FTALT:https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
+#FTALT:https://jmp2.uk/plu-61b86ea479a4390007c6d5fc.m3u8
 #EXTINF:-1 tvg-id="FanoTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/rN6h7XU.png" tvg-status="down" group-title="General",Fano TV
 https://5cbd3bc28341f.streamlock.net:444/fanotv_live/_definst_/43DA-3923-9C72-4E9F/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-3PQ0eIc5ACKlQF" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/54CO2u9.png" tvg-status="live" group-title="General",FM ITALIA
+#EXTINF:-1 tvg-id="famelack-3PQ0eIc5ACKlQF" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/54CO2u9.png" tvg-status="live" group-title="Music",FM ITALIA
 https://stream2.xdevel.com/video0s975817-1183/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-7mF9lPyV9Hym2p" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-status="live" group-title="General",Food Network
+#EXTINF:-1 tvg-id="famelack-7mF9lPyV9Hym2p" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-status="live" group-title="Cooking",Food Network
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="GamberoRossoChannel.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/x5cwb1q.png" tvg-status="live" group-title="Cooking",Gambero Rosso Channel
+#EXTINF:-1 tvg-id="famelack-EkRX5ECzNoxWPQ" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/x5cwb1q.png" tvg-status="live" group-title="Cooking",Gambero Rosso Channel
 https://amg14891-amg14891c3-amgplt0033.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14891-amg14891c3-amgplt0033/playlist.m3u8
 #EXTINF:-1 tvg-id="GeordieShore.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/619263ee9541940007d20d60/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",Geordie Shore
 https://jmp2.uk/plu-65c4960d11ced7000812c433.m3u8
-#EXTINF:-1 tvg-id="famelack-bT0DyxeO3Y36es" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/2Y5qiao.png" tvg-status="live" group-title="General",Giornale Radio TV
+#FTALT:https://jmp2.uk/plu-619263ee9541940007d20d60.m3u8
+#EXTINF:-1 tvg-id="famelack-bT0DyxeO3Y36es" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/2Y5qiao.png" tvg-status="live" group-title="News",Giornale Radio TV
 https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Fsy8GZ76VPTJUS" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Giovanni Paolo TV
+#EXTINF:-1 tvg-id="GiovanniPaoloTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="Religious",Giovanni Paolo TV
 https://media2021.rtvweb.com/giovannipaolotv/web/playlist.m3u8
-#EXTINF:-1 tvg-id="GOTVCanale163.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/11V0QSp.png" tvg-status="live" group-title="General",GO-TV Canale 163
+#EXTINF:-1 tvg-id="famelack-v3jEvjJoQwE3I4" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/11V0QSp.png" tvg-status="live" group-title="General",GO-TV Canale 163
 https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648993a.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-uyiyfk5r0UmGtm" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/Yzc47k9.png" tvg-status="live" group-title="General",Gold TV
+#EXTINF:-1 tvg-id="famelack-uyiyfk5r0UmGtm" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/Yzc47k9.png" tvg-status="live" group-title="Entertainment",Gold TV
 https://5a1178b42cc03.streamlock.net/golditalia/golditalia/playlist.m3u8
 #EXTINF:-1 tvg-id="GoldTVSat.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/gQzNIg5.png" tvg-status="down" group-title="Entertainment",Gold TV Sat
 https://streaming.softwarecreation.it/GoldTvSat/GoldTvSat/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-1xnRIVzGMzHUgY" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/jasSHXJ.png" tvg-status="live" group-title="General",GRP VERATV
 https://webstream.multistream.it/memfs/a3195c96-f884-4c74-924f-2648814fc0b5_output_0.m3u8
+#EXTINF:-1 tvg-id="famelack-Mve6J37YYbHvvV" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Hell's Kitchen Italy
+https://amg00654-itv-amg00654c20-rakuten-it-3615.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HorseTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/nK4UUX4.png" tvg-status="live" group-title="Sports",Horse TV
 https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
+#FTALT:https://cdn78-at.azotosolutions.com/cdnedge39/Canale4/master.m3u8
+#FTALT:https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
+#FTALT:https://streams2.sofast.tv/vglive-sk-469239/index.m3u8
 #EXTINF:-1 tvg-id="famelack-NbbeOMQDvaSlf5" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/nWBWzNy.png" tvg-status="live" group-title="General",Icaro TV
 https://59d7d6f47d7fc.streamlock.net/icarotv/icarotv/playlist.m3u8
 #EXTINF:-1 tvg-id="IlBancodeiPugni.us" tvg-country="US" tvg-language="Italian" tvg-logo="https://i.imgur.com/NZDUlME.png" tvg-status="live" group-title="Entertainment",Il Banco dei Pugni
 https://jmp2.uk/plu-60e4507a06171800072339a3.m3u8
 #EXTINF:-1 tvg-id="IlTestimone.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/61fbd3f0733df400076c9a2d/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",Il Testimone
 https://jmp2.uk/plu-61fbd3f0733df400076c9a2d.m3u8
-#EXTINF:-1 tvg-id="famelack-MZH8rDH6usyrWm" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/FUTqh2L.png" tvg-status="live" group-title="General",Inter TV
+#EXTINF:-1 tvg-id="famelack-MZH8rDH6usyrWm" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/FUTqh2L.png" tvg-status="live" group-title="Sports",Inter TV
 https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
 #EXTINF:-1 tvg-id="Iris.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/ZLnSLh4.png" tvg-status="down" group-title="Entertainment",Iris
 https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
+#FTALT:https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ki)/index.m3u8
 #EXTINF:-1 tvg-id="Italia1.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/500px-Italia_1_logo.svg.png" tvg-status="live" group-title="General",Italia 1
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
+#FTALT:http://185.227.34.62/stream/21/index.m3u8
+#FTALT:https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i1)/index.m3u8
 #EXTINF:-1 tvg-id="Italia2.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Logo_Italia2.svg/960px-Logo_Italia2.svg.png" tvg-status="live" group-title="Entertainment",Italia 2
 https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
+#FTALT:https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i2)/index.m3u8
 #EXTINF:-1 tvg-id="Italia7.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/xc0kUHk.png" tvg-status="down" group-title="General",Italia 7
 http://151.0.207.99:1935/italia7/italia7/playlist.m3u8
 #EXTINF:-1 tvg-id="Italia2TV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/TDSgG28.png" tvg-status="live" group-title="General",Italia2TV
 http://wms.shared.streamshow.it/italia2/mp4:italia2/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-R8E994mqmmDshs" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/qrn6tUO.png" tvg-status="live" group-title="General",Italian Fishing TV
+#EXTINF:-1 tvg-id="ItalianFishingTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/qrn6tUO.png" tvg-status="live" group-title="Outdoor",Italian Fishing TV
 https://fms.premio.link/fishingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-YhG2yKqVnyrY83" tvg-country="IT" tvg-language="Italian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/98/Italiana_%282026%29.svg/revision/latest?cb=20260824144626" tvg-status="live" group-title="General",Italiana
+#EXTINF:-1 tvg-id="famelack-YhG2yKqVnyrY83" tvg-country="IT" tvg-language="Italian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/98/Italiana_%282026%29.svg/revision/latest?cb=20260824144626" tvg-status="live" group-title="Documentary",Italiana
 https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
-#EXTINF:-1 tvg-id="famelack-j1Osxy010FfNXv" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/RsGiBwE.png" tvg-status="live" group-title="General",Kiss Kiss Napoli TV
+#EXTINF:-1 tvg-id="famelack-j1Osxy010FfNXv" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/RsGiBwE.png" tvg-status="live" group-title="Music",Kiss Kiss Napoli TV
 https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-ugdsT19rRUMRPJ" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/ja6c2YZ.png" tvg-status="live" group-title="General",Kiss Kiss TV
+#EXTINF:-1 tvg-id="famelack-ugdsT19rRUMRPJ" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/ja6c2YZ.png" tvg-status="live" group-title="Music",Kiss Kiss TV
 https://58f12ffd2447a.streamlock.net/KKMulti/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-49gFoSLfLIIVE3" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/05YWVCq.png" tvg-status="live" group-title="General",L'altro Corriere TV
+#FTALT:https://58f12ffd2447a.streamlock.net/KKTV01/livestream/playlist.m3u8
+#FTALT:https://59253971be783.streamlock.net/KissKissTV/KissKissTV.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-49gFoSLfLIIVE3" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/05YWVCq.png" tvg-status="live" group-title="News",L'altro Corriere TV
 https://52ee6512fee4427889eba89957975fa0.msvdn.net/live/S24350460/BEj8ZmQiQ9UG/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-pXyiT3BHMZPFs5" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/TF4LKp0.png" tvg-status="live" group-title="General",La C TV
 https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-99nLbZS1PkL0qS" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/OHMv86A.png" tvg-status="live" group-title="General",La Nuova TV
-https://5dcabf026b188.streamlock.net/lanuovatvbas/livestream/playlist.m3u8
+https://play.video.serverroom.net/lanuovatvbas/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-5LLVHmQ8JEsCfJ" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/R4sqZQu.png" tvg-status="live" group-title="General",La TR3 Marsala
 https://tsw.streamingwebtv24.it:1936/eslife1/eslife1/playlist.m3u8
 #EXTINF:-1 tvg-id="La5.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/La5_Mediaset.svg/960px-La5_Mediaset.svg.png" tvg-status="down" group-title="Entertainment",La5
 https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="famelack-Zkiezd87MXfpb3" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/LA7_-_Logo_2011.svg/960px-LA7_-_Logo_2011.svg.png" tvg-status="live" group-title="General",LA7
 https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
+#FTALT:https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/la_7/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="La7Cinema.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/khPweok.png" tvg-status="live" group-title="General",La7 Cinema
 http://102.129.186.182:81/la7d/index.m3u8
-#EXTINF:-1 tvg-id="famelack-MuWQIWfTHI6gY7" tvg-country="IT" tvg-language="Italian" tvg-logo="https://www.omnys.com/media/news/lac-news24-icona.png" tvg-status="live" group-title="General",LaC News 24
+#EXTINF:-1 tvg-id="famelack-MuWQIWfTHI6gY7" tvg-country="IT" tvg-language="Italian" tvg-logo="https://www.omnys.com/media/news/lac-news24-icona.png" tvg-status="live" group-title="News",LaC News 24
 https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-GVTfU86YlWYBhq" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/vDB8HFq.png" tvg-status="live" group-title="General",Lazio Style Channel
+#EXTINF:-1 tvg-id="famelack-GVTfU86YlWYBhq" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/vDB8HFq.png" tvg-status="live" group-title="Sports",Lazio Style Channel
 https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="LazioTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/TNLD9yD.png" tvg-status="down" group-title="General",Lazio TV
 http://151.0.207.99:1935/live/LAZIOTV12/playlist.m3u8
+#FTALT:https://streaming.softwarecreation.it/LazioTv/LazioTv/playlist.m3u8
 #EXTINF:-1 tvg-id="LeCronacheTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/d8ziiEJ.png" tvg-status="live" group-title="General",Le Cronache TV
 http://77.68.40.210:8888/hls/cronache.m3u8
+#FTALT:http://stucazz.com:8888/hls/cronache.m3u8
 #EXTINF:-1 tvg-id="LesorelleMcLeod.us" tvg-country="US" tvg-language="Italian" tvg-logo="https://i.imgur.com/OkGiH9a.png" tvg-status="live" group-title="Series",Le sorelle McLeod
 https://jmp2.uk/plu-60a2837f8154ab0007c4dcdf.m3u8
-#EXTINF:-1 tvg-id="famelack-QUgozEv0vZrkjK" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/sC9ELuY.jpg" tvg-status="live" group-title="General",Lira TV
+#EXTINF:-1 tvg-id="famelack-QUgozEv0vZrkjK" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/sC9ELuY.jpg" tvg-status="live" group-title="News",Lira TV
 https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-2eXLwbsjjec141" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/frVhm9q.png" tvg-status="live" group-title="General",Lombardia TV
 https://5db313b643fd8.streamlock.net/lmbiatv/lmbiatv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-ZF9e1n3GNe54qv" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Radio_m2o_-_Logo_2019.svg/500px-Radio_m2o_-_Logo_2019.svg.png" tvg-status="live" group-title="General",m2o TV
+#EXTINF:-1 tvg-id="famelack-ZF9e1n3GNe54qv" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Radio_m2o_-_Logo_2019.svg/500px-Radio_m2o_-_Logo_2019.svg.png" tvg-status="live" group-title="Music",m2o TV
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-hRCPRwYpEDOZ41" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/47X44DD.png" tvg-status="live" group-title="General",MadeinBO TV
+#EXTINF:-1 tvg-id="famelack-hRCPRwYpEDOZ41" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/47X44DD.png" tvg-status="live" group-title="Sports",MadeinBO TV
 https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
-#EXTINF:-1 tvg-id="MatchMusic.it" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="Music",Match Music
+#EXTINF:-1 tvg-id="famelack-6x4nffKvDomiq2" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="Music",Match Music
 https://5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/playlist.m3u8
 #EXTINF:-1 tvg-id="MediasetItalia.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/F4gyqhw.png" tvg-status="live" group-title="General",Mediaset Italia
 https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
+#FTALT:https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8
+#FTALT:https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(i2)/index.m3u8
+#FTALT:https://d3k8wzt41aflvx.cloudfront.net/MediasetUSA/Live.m3u8
 #EXTINF:-1 tvg-id="famelack-UQ8fe85DKBxrDA" tvg-country="AU" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Mediaset Italia Australia
 https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
 #EXTINF:-1 tvg-id="famelack-h2XzDudhqixkMg" tvg-country="US" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Mediaset Italia USA
 https://d3k8wzt41aflvx.cloudfront.net/MediasetUSA/Live.m3u8
 #EXTINF:-1 tvg-id="MediterraniaTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/PJbXCoe.png" tvg-status="down" group-title="General",MediterraniaTV
 https://59bb40cf810aa.streamlock.net:4443/streamingvincente/streamingvincente/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-ffGmMhn32f5osC" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Medjugorje Italia TV
+#EXTINF:-1 tvg-id="famelack-ffGmMhn32f5osC" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="Religious",Medjugorje Italia TV
 https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8
 #EXTINF:-1 tvg-id="MilanTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/gAMQfUw.png" tvg-status="live" group-title="Sports",Milan TV
 http://team-tv.co:81/milan/index.m3u8
-#EXTINF:-1 tvg-id="famelack-fR0ICU1okqQxU4" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/9Oq6fLw.png" tvg-status="live" group-title="General",Minformo TV
+#EXTINF:-1 tvg-id="MinformoTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/9Oq6fLw.png" tvg-status="live" group-title="News",Minformo TV
 https://5db313b643fd8.streamlock.net/MinformoTV/MinformoTV/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-TJTh9T3GBOw5hs" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Mr. Bean Anime Italy
+#EXTINF:-1 tvg-id="famelack-TJTh9T3GBOw5hs" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="Animation",Mr. Bean Anime Italy
 https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
 #EXTINF:-1 tvg-id="MTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" tvg-status="down" group-title="Entertainment",MTV
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622
 #EXTINF:-1 tvg-id="NickJr.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/6p3eFgf.png" tvg-status="live" group-title="Kids",Nick Jr.
 http://102.129.186.182:81/nick/index.m3u8
+#FTALT:https://streamer-jv9.pages.dev/italy/nickjr.m3u
 #EXTINF:-1 tvg-id="Nickelodeon.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-status="down" group-title="Kids",Nickelodeon
 http://185.227.34.104/stream/117/index.m3u8
 #EXTINF:-1 tvg-id="famelack-x90xuovG7tI1UK" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/AW5fJwa.png" tvg-status="live" group-title="General",NTN
@@ -243,71 +277,72 @@ https://5f11919dca3bd.streamlock.net/odeonjump/_definst_/odeonjump/playlist.m3u8
 https://585b674743bbb.streamlock.net/9006/9006/master.m3u8
 #EXTINF:-1 tvg-id="famelack-UtzRJ2DWtCBmbh" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/9/99/Ondatv.jpg/512px-Ondatv.jpg" tvg-status="live" group-title="General",Onda TV
 https://5926fc9c7c5b2.streamlock.net/9040/9040/chunklist_w1373908906.m3u8
-#EXTINF:-1 tvg-id="famelack-T0s7Y4K2sYggX7" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/Ia7iULa.png" tvg-status="live" group-title="General",Orler TV
+#EXTINF:-1 tvg-id="famelack-T0s7Y4K2sYggX7" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/Ia7iULa.png" tvg-status="live" group-title="Culture",Orler TV
 https://w1.mediastreaming.it/orlertv/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="OttoChannel.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/zxdwM4f.png" tvg-status="down" group-title="General",Otto Channel
 https://ottop-live-meride.akamaized.net/hls/live/2039996/ch1/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-V3b7nvXml8zERG" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/RtOvD2M.png" tvg-status="live" group-title="General",Paci Contemporary Channel
+#EXTINF:-1 tvg-id="famelack-V3b7nvXml8zERG" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/RtOvD2M.png" tvg-status="live" group-title="Culture",Paci Contemporary Channel
 https://5f22d76e220e1.streamlock.net/pacicontemporarychannel/pacicontemporarychannel/playlist.m3u8
 #EXTINF:-1 tvg-id="PadrePioTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a4/Padre_Pio_TV.jpg" tvg-status="live" group-title="Religious",Padre Pio TV
 https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8
+#FTALT:http://80.79.6.221:25461/smash/public/8
 #EXTINF:-1 tvg-id="ParadiseTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/OKhpyWr.png" tvg-status="down" group-title="General",Paradise TV
 https://tsw.streamingwebtv24.it:1936/paradisetv/paradisetv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-rCWYXbGU5lesuk" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/vkFlXbR.png" tvg-status="live" group-title="General",Parole di Vita
+#EXTINF:-1 tvg-id="famelack-rCWYXbGU5lesuk" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/vkFlXbR.png" tvg-status="live" group-title="Religious",Parole di Vita
 https://stream.paroledivita.org/paroledivita.m3u8
 #EXTINF:-1 tvg-id="PassioneLotto.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/jYmy4G5.png" tvg-status="down" group-title="Entertainment",Passione Lotto
 http://185.63.52.103:8080/hls/passionelotto/1_2/index.m3u8
-#EXTINF:-1 tvg-id="famelack-XVHhDeQHjuS3Dt" tvg-country="IT" tvg-language="Italian" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-alto-adige.png" tvg-status="live" group-title="General",Peer TV Alto Adige
+#EXTINF:-1 tvg-id="famelack-XVHhDeQHjuS3Dt" tvg-country="IT" tvg-language="Italian" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-alto-adige.png" tvg-status="live" group-title="Travel",Peer TV Alto Adige
 https://iptv.peer.biz/live/peertv-it.m3u8
 #EXTINF:-1 tvg-id="PescaeCaccia.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/nW5dJBl.png" tvg-status="live" group-title="Outdoor",Pesca e Caccia
 http://102.129.186.182:81/pescacaccia/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAlbertoSordi.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/661f8f01801af800083d9d81/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Alberto Sordi
 https://jmp2.uk/plu-661f8f01801af800083d9d81.m3u8
-#EXTINF:-1 tvg-id="PlutoTVChristmastuttolanno.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/612e05b885183d0007958101/colorLogoSVG_1770018716998.svg" tvg-status="live" group-title="Movies",Pluto TV Christmas tutto l'anno
+#EXTINF:-1 tvg-id="PlutoTVChristmastuttolanno.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/612e05b885183d0007958101/colorLogoSVG_1770018716998.svg" tvg-status="down" group-title="Movies",Pluto TV Christmas tutto l'anno
 https://jmp2.uk/plu-612e05b885183d0007958101.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCinemaItaliano.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa7d8359b270007861489/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Cinema Italiano
+#EXTINF:-1 tvg-id="PlutoTVCinemaItaliano.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa7d8359b270007861489/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Cinema Italiano
 https://jmp2.uk/plu-608aa7d8359b270007861489.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCinemaOrientale.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/6786235bd648bf0008c2780a/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Cinema Orientale
+#EXTINF:-1 tvg-id="PlutoTVCinemaOrientale.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/6786235bd648bf0008c2780a/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Cinema Orientale
 https://jmp2.uk/plu-6786235bd648bf0008c2780a.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCucina.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa718a8ec810007d87fee/colorLogoSVG_1774519163545.svg" tvg-status="live" group-title="Cooking",Pluto TV Cucina
+#EXTINF:-1 tvg-id="PlutoTVCucina.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa718a8ec810007d87fee/colorLogoSVG_1774519163545.svg" tvg-status="down" group-title="Cooking",Pluto TV Cucina
 https://jmp2.uk/plu-608aa718a8ec810007d87fee.m3u8
-#EXTINF:-1 tvg-id="PlutoTVDocumentari.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa8a5709d6b0007b132fe/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Documentari
+#EXTINF:-1 tvg-id="PlutoTVDocumentari.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa8a5709d6b0007b132fe/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV Documentari
 https://jmp2.uk/plu-608aa8a5709d6b0007b132fe.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilm.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa17fb9f4490007e6419a/colorLogoSVG_1733013721866.svg" tvg-status="live" group-title="Movies",Pluto TV Film
+#EXTINF:-1 tvg-id="PlutoTVFilm.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa17fb9f4490007e6419a/colorLogoSVG_1733013721866.svg" tvg-status="down" group-title="Movies",Pluto TV Film
 https://jmp2.uk/plu-608aa17fb9f4490007e6419a.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilmAzione.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa20a2e7f270007c4878d/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Film Azione
+#EXTINF:-1 tvg-id="PlutoTVFilmAzione.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa20a2e7f270007c4878d/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Film Azione
 https://jmp2.uk/plu-608aa20a2e7f270007c4878d.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFilmCommedia.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa512d67fd900072323db/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Film Commedia
 https://jmp2.uk/plu-608aa512d67fd900072323db.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilmRomantici.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa4a4cc92820007b663af/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Film Romantici
+#EXTINF:-1 tvg-id="PlutoTVFilmRomantici.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa4a4cc92820007b663af/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Film Romantici
 https://jmp2.uk/plu-608aa4a4cc92820007b663af.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilmStorici.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/68750875759366af05a151ce/colorLogoSVG_1756144112902.svg" tvg-status="live" group-title="Movies",Pluto TV Film Storici
+#EXTINF:-1 tvg-id="PlutoTVFilmStorici.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/68750875759366af05a151ce/colorLogoSVG_1756144112902.svg" tvg-status="down" group-title="Movies",Pluto TV Film Storici
 https://jmp2.uk/plu-68750875759366af05a151ce.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilmThriller.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa5e995132a00075f7005/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Film Thriller
+#EXTINF:-1 tvg-id="PlutoTVFilmThriller.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa5e995132a00075f7005/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Film Thriller
 https://jmp2.uk/plu-608aa5e995132a00075f7005.m3u8
-#EXTINF:-1 tvg-id="PlutoTVLegamiLetali.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/64808a8c536e0c0008a276d1/colorLogoSVG_1747395858992.svg" tvg-status="live" group-title="Movies",Pluto TV Legami Letali
+#EXTINF:-1 tvg-id="PlutoTVLegamiLetali.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/64808a8c536e0c0008a276d1/colorLogoSVG_1747395858992.svg" tvg-status="down" group-title="Movies",Pluto TV Legami Letali
 https://jmp2.uk/plu-64808a8c536e0c0008a276d1.m3u8
-#EXTINF:-1 tvg-id="PlutoTVNatura.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/60802b37709d6b0007b0c549/colorLogoSVG_1773147389391.svg" tvg-status="live" group-title="Documentary",Pluto TV Natura
+#EXTINF:-1 tvg-id="PlutoTVNatura.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/60802b37709d6b0007b0c549/colorLogoSVG_1773147389391.svg" tvg-status="down" group-title="Documentary",Pluto TV Natura
 https://jmp2.uk/plu-60802b37709d6b0007b0c549.m3u8
-#EXTINF:-1 tvg-id="PlutoTVNottidiPassione.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/6911c9704316999535eb21cf/colorLogoSVG_1766041294522.svg" tvg-status="live" group-title="Movies",Pluto TV Notti di Passione
+#EXTINF:-1 tvg-id="PlutoTVNottidiPassione.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/6911c9704316999535eb21cf/colorLogoSVG_1766041294522.svg" tvg-status="down" group-title="Movies",Pluto TV Notti di Passione
 https://jmp2.uk/plu-6911c9704316999535eb21cf.m3u8
-#EXTINF:-1 tvg-id="PlutoTVRealLife.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/60801976f92a750007a0699c/colorLogoSVG_1775123848386.svg" tvg-status="live" group-title="Lifestyle",Pluto TV Real Life
+#EXTINF:-1 tvg-id="PlutoTVRealLife.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/60801976f92a750007a0699c/colorLogoSVG_1775123848386.svg" tvg-status="down" group-title="Lifestyle",Pluto TV Real Life
 https://jmp2.uk/plu-60801976f92a750007a0699c.m3u8
-#EXTINF:-1 tvg-id="PlutoTVScherzierisate.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/609404b0a8ec810007d8de9d/colorLogoSVG.svg" tvg-status="live" group-title="Comedy",Pluto TV Scherzi e risate
+#EXTINF:-1 tvg-id="PlutoTVScherzierisate.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/609404b0a8ec810007d8de9d/colorLogoSVG.svg" tvg-status="down" group-title="Comedy",Pluto TV Scherzi e risate
 https://jmp2.uk/plu-609404b0a8ec810007d8de9d.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSerieCrime.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa777b907770007e5d05d/colorLogoSVG_1750402183103.svg" tvg-status="live" group-title="Series",Pluto TV Serie Crime
+#EXTINF:-1 tvg-id="PlutoTVSerieCrime.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa777b907770007e5d05d/colorLogoSVG_1750402183103.svg" tvg-status="down" group-title="Series",Pluto TV Serie Crime
 https://jmp2.uk/plu-608aa777b907770007e5d05d.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSerieSciFi.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoSVG_1750259775614.svg" tvg-status="live" group-title="Movies",Pluto TV Serie Sci-Fi
+#EXTINF:-1 tvg-id="PlutoTVSerieSciFi.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoSVG_1750259775614.svg" tvg-status="down" group-title="Movies",Pluto TV Serie Sci-Fi
 https://jmp2.uk/plu-67ed14aaf7c5d70b9089c3bf.m3u8
-#EXTINF:-1 tvg-id="PlutoTVShore.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/67e3b0d2443f0671bc8a1297/colorLogoSVG_1747721158574.svg" tvg-status="live" group-title="Entertainment",Pluto TV Shore
+#EXTINF:-1 tvg-id="PlutoTVShore.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/67e3b0d2443f0671bc8a1297/colorLogoSVG_1747721158574.svg" tvg-status="down" group-title="Entertainment",Pluto TV Shore
 https://jmp2.uk/plu-67e3b0d2443f0671bc8a1297.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSport.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608030eff4b6f70007e1684c/colorLogoSVG_1746816937756.svg" tvg-status="live" group-title="Sports",Pluto TV Sport
+#EXTINF:-1 tvg-id="PlutoTVSport.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608030eff4b6f70007e1684c/colorLogoSVG_1746816937756.svg" tvg-status="down" group-title="Sports",Pluto TV Sport
 https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8
-#EXTINF:-1 tvg-id="PlutoTVStoria.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/65253fdf3fd33c00080214a3/colorLogoSVG_1773147329672.svg" tvg-status="live" group-title="Documentary",Pluto TV Storia
+#EXTINF:-1 tvg-id="PlutoTVStoria.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/65253fdf3fd33c00080214a3/colorLogoSVG_1773147329672.svg" tvg-status="down" group-title="Documentary",Pluto TV Storia
 https://jmp2.uk/plu-65253fdf3fd33c00080214a3.m3u8
-#EXTINF:-1 tvg-id="PlutoTVToto.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/65253f9881f942000833ccd5/colorLogoSVG_1774617972809.svg" tvg-status="live" group-title="Movies",Pluto TV Toto
+#EXTINF:-1 tvg-id="PlutoTVToto.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/65253f9881f942000833ccd5/colorLogoSVG_1774617972809.svg" tvg-status="down" group-title="Movies",Pluto TV Toto
 https://jmp2.uk/plu-65253f9881f942000833ccd5.m3u8
-#EXTINF:-1 tvg-id="PlutoTVViaggi.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/63c923944207be0007fd0887/colorLogoSVG_1774882201565.svg" tvg-status="live" group-title="Lifestyle",Pluto TV Viaggi
+#EXTINF:-1 tvg-id="PlutoTVViaggi.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/63c923944207be0007fd0887/colorLogoSVG_1774882201565.svg" tvg-status="down" group-title="Lifestyle",Pluto TV Viaggi
 https://jmp2.uk/plu-63c923944207be0007fd0887.m3u8
 #EXTINF:-1 tvg-id="famelack-Bf229RUVr1fA3u" tvg-country="IT" tvg-language="Italian" tvg-logo="https://irp.cdn-website.com/184bfd6a/MOBILE/jpg/477.jpg" tvg-status="live" group-title="General",Prima Free
 https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8
@@ -317,23 +352,23 @@ https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8
 https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-1OpgTeLymzHjIU" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/eunZ2Sa.png" tvg-status="live" group-title="General",Primocanale
 https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-QPHo9cwvhZBbgz" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/eKpS5Ck.png" tvg-status="live" group-title="General",Promovideo TV
+#EXTINF:-1 tvg-id="PromovideoTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/eKpS5Ck.png" tvg-status="live" group-title="General",Promovideo TV
 https://media2021.rtvweb.com/promovideo_web/promovideo/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-7TX9VjMY1i891b" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",QSVS: Top Calcio 24
+#EXTINF:-1 tvg-id="famelack-7TX9VjMY1i891b" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="Sports",QSVS: Top Calcio 24
 https://www.youtube-nocookie.com/embed/smcQvzsh5Qo
-#EXTINF:-1 tvg-id="QuartoCanaleFlegreo.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/XfNSWp0.png" tvg-status="live" group-title="General",Quarto Canale Flegreo
+#EXTINF:-1 tvg-id="famelack-o9AwmvAAtGm4TV" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/XfNSWp0.png" tvg-status="live" group-title="General",Quarto Canale Flegreo
 https://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-OriOEDLt7tp0cn" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/6TWUVrh.png" tvg-status="live" group-title="General",QVC
-https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
+#EXTINF:-1 tvg-id="famelack-OriOEDLt7tp0cn" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/6TWUVrh.png" tvg-status="live" group-title="Shop",QVC
+https://www.youtube-nocookie.com/embed/Bh9H_dD4XcI
 #EXTINF:-1 tvg-id="Radio51TV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/UupkBt6.png" tvg-status="live" group-title="General",Radio 51 TV
 http://178.32.140.155/canale51/canale51/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-lWiG0XwXki5OWo" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/CFAx6m5.png" tvg-status="live" group-title="General",Radio Birikina TV
 https://56b50ada2d659.streamlock.net/RadioBirikinaTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Yw2jgkqpA5uDvb" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/WBcwDb7.png" tvg-status="live" group-title="General",Radio Bruno TV
+#EXTINF:-1 tvg-id="famelack-Yw2jgkqpA5uDvb" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/WBcwDb7.png" tvg-status="live" group-title="Music",Radio Bruno TV
 https://stream7.xdevel.com/video0s975758-1051/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-0AeHu53Cy2m0HP" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/it/3/38/Radio_Capital_logo_%282020%29.svg" tvg-status="live" group-title="General",Radio Capital TiVu
+#EXTINF:-1 tvg-id="famelack-0AeHu53Cy2m0HP" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/it/3/38/Radio_Capital_logo_%282020%29.svg" tvg-status="live" group-title="Music",Radio Capital TiVu
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Xd3CFrHmzj9MdH" tvg-country="CH" tvg-language="Italian" tvg-logo="https://i.imgur.com/ScNYMmx.png" tvg-status="live" group-title="General",RADIO DISCOunt TV
+#EXTINF:-1 tvg-id="famelack-Xd3CFrHmzj9MdH" tvg-country="CH" tvg-language="Italian" tvg-logo="https://i.imgur.com/ScNYMmx.png" tvg-status="live" group-title="Music",RADIO DISCOunt TV
 https://585b674743bbb.streamlock.net/9030/9030/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-sF8X6IMP7gtNjw" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/KfFqYQi.png" tvg-status="live" group-title="General",Radio Ibiza TV
 https://5929b138b139d.streamlock.net/RadioIbizaTV/livestream/playlist.m3u8
@@ -341,7 +376,10 @@ https://5929b138b139d.streamlock.net/RadioIbizaTV/livestream/playlist.m3u8
 http://wms.shared.streamshow.it/visualradio/mp4:visualradio/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioIglesiasSardegna.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/KDtVpLl.png" tvg-status="down" group-title="General",Radio Iglesias Sardegna
 https://59d7d6f47d7fc.streamlock.net/visualradio/visualradio/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioItaliaTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/XqNhQp6.png" tvg-status="live" group-title="Music",Radio Italia TV
+#EXTINF:-1 tvg-id="famelack-DDTD9YdlPl6Ady" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/HNrKqGM.png" tvg-status="live" group-title="Music",Radio Italia Trend TV
+https://amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv/hls/amagi_hls_data_rakutenAA-radioitalia-rakuten/CDN/master.m3u8
+#FTALT:https://radioitalia-samsungitaly.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-DPAnfaUP0Mg9YU" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/XqNhQp6.png" tvg-status="live" group-title="Music",Radio Italia TV
 https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
 #EXTINF:-1 tvg-id="RadioMonteCarloTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/by9XvWF.png" tvg-status="down" group-title="General",Radio Monte Carlo TV
 http://95.141.36.9:8080/stream/180/index.m3u8
@@ -349,28 +387,37 @@ http://95.141.36.9:8080/stream/180/index.m3u8
 https://stream12.xdevel.com/video0s975885-2349/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="famelack-zzAlaihlwtZFpr" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/8cpuaG5.png" tvg-status="live" group-title="General",Radio Number One
 https://56b50ada2d659.streamlock.net/RN1TV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Qw8OveH5NJ4HC0" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/hbqVWV4.png" tvg-status="live" group-title="General",Radio Piter Pan TV
+#EXTINF:-1 tvg-id="famelack-Qw8OveH5NJ4HC0" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/hbqVWV4.png" tvg-status="live" group-title="Music",Radio Piter Pan TV
 https://58d921499d3d3.streamlock.net/RadioPiterpanTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioRadioTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/ZDHBfdI.png" tvg-status="live" group-title="General",Radio Radio TV
+#EXTINF:-1 tvg-id="famelack-DBx8ing8t75uh7" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/ZDHBfdI.png" tvg-status="live" group-title="General",Radio Radio TV
 https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_abeef7b0903711eeb7c62796fbf7de76/index.m3u8
 #EXTINF:-1 tvg-id="famelack-70aquUrXJYO7OT" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/xJqVOpn.png" tvg-status="live" group-title="General",Radio Studio Delta TV
 https://5ce9406b73c33.streamlock.net/RSD/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-OUsOGjUiOquYxg" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/SrhtocV.png" tvg-status="live" group-title="General",Radio Taormina Sicilia
 https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioTicinoChannel.ch" tvg-country="CH" tvg-language="Italian" tvg-logo="https://radioticino.com/logo2019/RFT_channel_logo_positivo.png" tvg-status="live" group-title="Music",Radio Ticino Channel
-https://radioticino.com/tv.m3u8
 #EXTINF:-1 tvg-id="RadioTVSerieA.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://www.legaseriea.it/assets/radiotv-logo.svg" tvg-status="live" group-title="Sports",Radio TV Serie A
 https://tinyurl.com/RadioTVSerieA
-#EXTINF:-1 tvg-id="famelack-9DDi3kD1NL1jD0" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/K2xLMin.png" tvg-status="live" group-title="General",Radio Zeta
+#EXTINF:-1 tvg-id="famelack-9DDi3kD1NL1jD0" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/K2xLMin.png" tvg-status="live" group-title="Music",Radio Zeta
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
-#EXTINF:-1 tvg-id="famelack-3tbbEhSNSIuttq" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/RxeRlar.png" tvg-status="live" group-title="General",Radiofreccia
+#FTALT:https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
+#EXTINF:-1 tvg-id="famelack-3tbbEhSNSIuttq" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/RxeRlar.png" tvg-status="live" group-title="Music",Radiofreccia
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
+#FTALT:https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
 #EXTINF:-1 tvg-id="Rai1.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png" tvg-status="live" group-title="General",Rai 1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
+#FTALT:http://stream.smashmalta.com:25461/smash/public/50
+#FTALT:http://team-tv.co:81/rai1/index.m3u8
+#FTALT:https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803
+#FTALT:https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=2606803
 #EXTINF:-1 tvg-id="famelack-pLY3FvdnGbSkPJ" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" tvg-status="live" group-title="General",Rai 2
 https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
+#FTALT:https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_due/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai3.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png" tvg-status="live" group-title="General",Rai 3
 https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8
+#FTALT:https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8
+#FTALT:http://team-tv.co:81/rai3/index.m3u8
+#FTALT:https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8
+#FTALT:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_tre/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-p3ZhE0kZ2jwWxY" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Rai 3 BIS FJK
 https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-Pj2PUst5YHcCyr" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Rai 3 Friuli Venezia Giulia
@@ -381,39 +428,40 @@ https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/pla
 https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai4.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/sEY21rg.png" tvg-status="live" group-title="General",Rai 4
 http://team-tv.co:81/rai4/index.m3u8
+#FTALT:https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=746966
 #EXTINF:-1 tvg-id="Rai5.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png" tvg-status="live" group-title="General",Rai 5
 http://team-tv.co:81/rai5/index.m3u8
 #EXTINF:-1 tvg-id="RaiGulp.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/irAhPJM.png" tvg-status="live" group-title="General",Rai Gulp
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953
+#FTALT:http://5.180.164.197:8080/RAIGULP/index.m3u8
 #EXTINF:-1 tvg-id="famelack-Hui54duTgxlhaP" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Rai Italia North Americas
 https://d3k8wzt41aflvx.cloudfront.net/RAIUSA/Live.m3u8
 #EXTINF:-1 tvg-id="famelack-2GgBtdEY2JnD3f" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Rai Italia South Americas
 https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8
 #EXTINF:-1 tvg-id="RaiMovie.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/0FjxXU9.png" tvg-status="live" group-title="Movies",Rai Movie
 http://team-tv.co:81/raimovie/index.m3u8
-#EXTINF:-1 tvg-id="famelack-kmweIGefiACArh" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/n2u57y3.png" tvg-status="live" group-title="General",Rai News 24
+#EXTINF:-1 tvg-id="famelack-kmweIGefiACArh" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/n2u57y3.png" tvg-status="live" group-title="News",Rai News 24
 https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
+#FTALT:https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_news_24/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="RaiPremium.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/40g5Urz.png" tvg-status="down" group-title="Entertainment",Rai Premium
 http://95.141.36.9:8080/stream/170/index.m3u8
 #EXTINF:-1 tvg-id="RaiStoria.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png" tvg-status="live" group-title="General",Rai Storia
 http://team-tv.co:81/raistoria/index.m3u8
+#FTALT:https://d3k8wzt41aflvx.cloudfront.net/RAIStoria/Live.m3u8
+#FTALT:https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990
 #EXTINF:-1 tvg-id="famelack-fupP8X3YpWBo3I" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/tDuKkh3.png" tvg-status="live" group-title="General",Rai World Premium
 https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
-#EXTINF:-1 tvg-id="RaiYoyo.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/9gCxiDy.png" tvg-status="live" group-title="Kids",Rai Yoyo
+#EXTINF:-1 tvg-id="famelack-XwfwM3hHZd68rJ" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/9gCxiDy.png" tvg-status="live" group-title="Kids",Rai Yoyo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-rW6tKgiQ7jM4rF" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Rakuten TV Comedy Movies Italy
-https://b8bc6c4b9be64bd6aeb3b92aa8521ed4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6184/master.m3u8
-#EXTINF:-1 tvg-id="famelack-7UK6GTwohWhEMF" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Rakuten TV Family Movies Italy
-https://3315fc3e7276420f895e19cf807dbee1.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6215/master.m3u8
 #EXTINF:-1 tvg-id="RDSSocialTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/bxGvE8C.png" tvg-status="live" group-title="General",RDS Social TV
 https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
 #EXTINF:-1 tvg-id="famelack-BiaE6FLHkK4W70" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/SPlk2Gx.png" tvg-status="live" group-title="General",Real Time
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="famelack-mwaE9Of5KjZvBf" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/cEwJkRV.png" tvg-status="live" group-title="General",ReggioTV
 https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
-#EXTINF:-1 tvg-id="ReiTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Rei TV
+#EXTINF:-1 tvg-id="famelack-ovRMPx83g3iuQp" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Rei TV
 https://64b16f23efbee.streamlock.net/reitv/reitv/playlist.m3u8
-#EXTINF:-1 tvg-id="Rete4.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Rete_4_-_Logo_2018.svg/500px-Rete_4_-_Logo_2018.svg.png" tvg-status="live" group-title="General",Rete 4
+#EXTINF:-1 tvg-id="famelack-eYwyGDu2uBi4Eo" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Rete_4_-_Logo_2018.svg/500px-Rete_4_-_Logo_2018.svg.png" tvg-status="live" group-title="General",Rete 4
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-uKcz1DD55WZ1MI" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/UtS9YLc.png" tvg-status="live" group-title="General",Rete 55
 https://live1.giocabet.tv/stream/6/index.m3u8
@@ -435,19 +483,19 @@ https://stream10.xdevel.com/video0s977363-1901/stream/playlist_dvr.m3u8
 https://5cbd3bc28341f.streamlock.net:444/rossinitv_live/944A-63A6-9EB8-4492/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-yr5JBg5lH2xLw3" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/NnFopuS.png" tvg-status="live" group-title="General",RTC Telecalabria
 https://w1.mediastreaming.it/calabriachannel/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-hWbm2rTjszNer8" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/9PNlbaq.png" tvg-status="live" group-title="General",RTL 102.5 Best
+#EXTINF:-1 tvg-id="famelack-hWbm2rTjszNer8" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/9PNlbaq.png" tvg-status="live" group-title="Music",RTL 102.5 Best
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/playlist_video.m3u8
-#EXTINF:-1 tvg-id="famelack-q13Nh0WAuMBUK5" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/EWbK4XZ.png" tvg-status="live" group-title="General",RTL 102.5 Bro&Sis
+#EXTINF:-1 tvg-id="famelack-q13Nh0WAuMBUK5" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/EWbK4XZ.png" tvg-status="live" group-title="Music",RTL 102.5 Bro&Sis
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S75007890/MUGHuxc9dQ3b/playlist_video.m3u8
-#EXTINF:-1 tvg-id="famelack-6wI8f9Izb7iu6Q" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/P0zsi6I.png" tvg-status="live" group-title="General",RTL 102.5 Caliente
+#EXTINF:-1 tvg-id="famelack-6wI8f9Izb7iu6Q" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/P0zsi6I.png" tvg-status="live" group-title="Music",RTL 102.5 Caliente
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S8448465/zTYa1Z5Op9ue/playlist_video.m3u8
-#EXTINF:-1 tvg-id="famelack-wffjenuKSRoKbC" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/JA1OPrz.png" tvg-status="live" group-title="General",RTL 102.5 Disco
+#EXTINF:-1 tvg-id="famelack-wffjenuKSRoKbC" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/JA1OPrz.png" tvg-status="live" group-title="Music",RTL 102.5 Disco
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0Fb4R3k82b5Z/playlist_video.m3u8
-#EXTINF:-1 tvg-id="famelack-yUKu0stbQA0AEl" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/HFPw1YW.png" tvg-status="live" group-title="General",RTL 102.5 Napule
+#EXTINF:-1 tvg-id="famelack-yUKu0stbQA0AEl" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/HFPw1YW.png" tvg-status="live" group-title="Music",RTL 102.5 Napule
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S27134503/0f9AhuwKlhnZ/playlist_video.m3u8
-#EXTINF:-1 tvg-id="famelack-9uExsMfMV1KdZ8" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/EBftMcB.png" tvg-status="live" group-title="General",RTL 102.5 Traffic
+#EXTINF:-1 tvg-id="famelack-9uExsMfMV1KdZ8" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/EBftMcB.png" tvg-status="live" group-title="Music",RTL 102.5 Traffic
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist_video.m3u8
-#EXTINF:-1 tvg-id="famelack-5TAuaLJFHkC7G5" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/75qUdR7.png" tvg-status="live" group-title="General",RTL 102.5 TV
+#EXTINF:-1 tvg-id="famelack-5TAuaLJFHkC7G5" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/75qUdR7.png" tvg-status="live" group-title="Music",RTL 102.5 TV
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_video.m3u8
 #EXTINF:-1 tvg-id="famelack-oqN5ACQhB7Jq82" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/w9Twxsi.png" tvg-status="live" group-title="General",RTM TV
 https://5f22d76e220e1.streamlock.net/rtm/rtm/playlist.m3u8
@@ -457,11 +505,12 @@ https://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8
 https://5f204aff97bee.streamlock.net/RTTRlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-K9gk1bVjNH2IeM" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/YOlwudm.png" tvg-status="live" group-title="General",RTV38
 https://845d8509d2cb4f249dd0b2ae5755b6c2.msvdn.net/rtv38/rtv38_live_main/mainabr/rtv38_live_main/main_576/chunks_dvr.m3u8
+#FTALT:https://streamcdne1-845d8509d2cb4f249dd0b2ae5755b6c2.msvdn.net/rtv38/rtv38_live_main/mainabr/rtv38_live_main/main_576/chunks_dvr.m3u8
 #EXTINF:-1 tvg-id="SanMarinoRTV.sm" tvg-country="SM" tvg-language="Italian" tvg-logo="https://i.imgur.com/ZJSWusT.png" tvg-status="live" group-title="General",San Marino RTV
 https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch01/smil:ch-01.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="SanMarinoRTVSport.sm" tvg-country="SM" tvg-language="Italian" tvg-logo="https://i.imgur.com/PGm944g.png" tvg-status="live" group-title="Sports",San Marino RTV Sport
 https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8
-#EXTINF:-1 tvg-id="famelack-ZLv6M8x6GdOHFN" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/h4NyN5d.png" tvg-status="live" group-title="General",Senato TV
+#EXTINF:-1 tvg-id="famelack-ZLv6M8x6GdOHFN" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/h4NyN5d.png" tvg-status="live" group-title="Legislative",Senato TV
 https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
 #EXTINF:-1 tvg-id="SkyCinemaAction.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png" tvg-status="down" group-title="Movies",Sky Cinema Action
 http://109.169.87.42:8080/stream/26/index.m3u8
@@ -477,25 +526,33 @@ http://109.169.87.42:8080/stream/30/index.m3u8
 http://109.169.87.42:8080/stream/2/index.m3u8
 #EXTINF:-1 tvg-id="famelack-hLgIEQAqf1wcoc" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/RPXusvS.png" tvg-status="live" group-title="General",Sophia TV
 https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Sportitalia.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/0CJGGgd.png" tvg-status="live" group-title="Sports",Sportitalia
-https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-e4huLQp9M80Lrf" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/0CJGGgd.png" tvg-status="live" group-title="Sports",Sportitalia
+https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8
+#FTALT:https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
+#FTALT:https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SportitaliaMotori.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-status="down" group-title="Sports",Sportitalia Motori
 https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SportitaliaSolocalcio.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-status="live" group-title="Sports",Sportitalia Solocalcio
 https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
+#FTALT:https://edge-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8
+#FTALT:https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
+#FTALT:https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-RR6jlIVs0NTuWf" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/sCDcYFW.png" tvg-status="live" group-title="General",Stereo 5 TV
 https://stream1.aswifi.it/stereo5/live/index.m3u8
-#EXTINF:-1 tvg-id="StorieCriminali.es" tvg-country="ES" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/66177d18c8311c0008d077d0/colorLogoPNG.png" tvg-status="live" group-title="Documentary",Storie Criminali
+#EXTINF:-1 tvg-id="famelack-ptxvnMl5xYixJn" tvg-country="CA" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Stingray Italo Disco
+https://lotus.stingray.com/manifest/ose-311ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StorieCriminali.es" tvg-country="ES" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/66177d18c8311c0008d077d0/colorLogoPNG.png" tvg-status="down" group-title="Documentary",Storie Criminali
 https://jmp2.uk/plu-66177d18c8311c0008d077d0.m3u8
 #EXTINF:-1 tvg-id="SuperJTVTeramo.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/H3uItqg.png" tvg-status="down" group-title="General",Super J TV Teramo
 https://54627d4fc5996.streamlock.net/SuperJtv/SuperJtv/playlist.m3u8
+#FTALT:http://uk4.streamingpulse.com:1935/SuperJtv/SuperJtv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-1Ej97eV6LTSzZm" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0a/SuperSix_TV_Logo.png" tvg-status="live" group-title="General",Super Six
 https://5db313b643fd8.streamlock.net/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-3WLQIvLWgJCx9b" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/hxF3yhw.png" tvg-status="live" group-title="General",Super TV
+#EXTINF:-1 tvg-id="famelack-3WLQIvLWgJCx9b" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/hxF3yhw.png" tvg-status="live" group-title="Series",Super TV
 https://59d7d6f47d7fc.streamlock.net/supertv/supertv/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperTVOristano.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/it/2/22/Logosupertvoristano.png" tvg-status="down" group-title="General",Super TV Oristano
 http://193.70.81.40:1935/supertvoristano/supertvoristano/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-7mx54EPiDrr5mW" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Super%21_logo_2021.svg/960px-Super%21_logo_2021.svg.png" tvg-status="live" group-title="General",Super!
+#EXTINF:-1 tvg-id="famelack-7mx54EPiDrr5mW" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Super%21_logo_2021.svg/960px-Super%21_logo_2021.svg.png" tvg-status="live" group-title="Kids",Super!
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperiCarly.us" tvg-country="US" tvg-language="Italian" tvg-logo="https://i.imgur.com/IWcQfF2.png" tvg-status="live" group-title="Kids",Super! iCarly
 https://jmp2.uk/plu-609401db8cf51c00084b592e.m3u8
@@ -503,7 +560,7 @@ https://jmp2.uk/plu-609401db8cf51c00084b592e.m3u8
 https://jmp2.uk/plu-6093f7b5bb49b90007cecaad.m3u8
 #EXTINF:-1 tvg-id="SuperSpongeBob.us" tvg-country="US" tvg-language="Italian" tvg-logo="https://i.imgur.com/65wxNn4.png" tvg-status="live" group-title="Kids",Super! SpongeBob
 https://jmp2.uk/plu-6093f9281db477000759fce0.m3u8
-#EXTINF:-1 tvg-id="famelack-FKwCdU6RG0k0cZ" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/6/6a/SuperTennis_-_Logo_2016.svg/960px-SuperTennis_-_Logo_2016.svg.png" tvg-status="live" group-title="General",SuperTennis
+#EXTINF:-1 tvg-id="famelack-FKwCdU6RG0k0cZ" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/6/6a/SuperTennis_-_Logo_2016.svg/960px-SuperTennis_-_Logo_2016.svg.png" tvg-status="live" group-title="Sports",SuperTennis
 https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
 #EXTINF:-1 tvg-id="T9.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/kQKzpYj.png" tvg-status="down" group-title="General",T9
 https://streaming.softwarecreation.it/tnove/tnove/playlist.m3u8
@@ -525,6 +582,7 @@ https://648026e87a75e.streamlock.net/teleone/teleone/playlist.m3u8
 https://flash2.xdevel.com/telepegasocanale812/telepegasocanale812/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleQuattro.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://telequattro.medianordest.it/wp-content/uploads/2020/10/T4Logo120.png" tvg-status="down" group-title="General",Tele Quattro
 https://59d7d6f47d7fc.streamlock.net/telequattro/telequattro/playlist.m3u8
+#FTALT:http://wms.shared.streamshow.it/telequattro/telequattro/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleRadioSciacca.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/uyNOVUW.png" tvg-status="down" group-title="General",Tele Radio Sciacca
 http://5cbd3bc28341f.streamlock.net:1935/trs_live/teleradiosciacca-tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Teleacras.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/c3Kw2XT.png" tvg-status="down" group-title="General",Teleacras
@@ -539,7 +597,7 @@ https://1aadf145546f475282c5b4e658c0ac4b.msvdn.net/live/324149/hlbAWtl/playlist.
 https://59d7d6f47d7fc.streamlock.net/telefoggia/telefoggia/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-4aSfJLSmTOWMF1" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/He3uCs6.png" tvg-status="live" group-title="General",Telefriuli
 https://5757bf2aa08e42248fb9b9d620f5d900.msvdn.net/live/S11646715/pE3ax0lT0rBd/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-B0q402GKTLgF9q" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/ppkX45f.png" tvg-status="live" group-title="General",Telegela 647
+#EXTINF:-1 tvg-id="famelack-B0q402GKTLgF9q" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/ppkX45f.png" tvg-status="live" group-title="News",Telegela 647
 https://64b16f23efbee.streamlock.net/telegela/telegela/playlist.m3u8
 #EXTINF:-1 tvg-id="Telegranda.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/j3r0URO.png" tvg-status="down" group-title="General",Telegranda
 http://live.sloode.com:1935/telegranda_live/C2AD-0664-DC75-4744/playlist.m3u8
@@ -567,24 +625,27 @@ http://wms.shared.streamshow.it:1935/telemonteneve/telemonteneve/live.m3u8
 https://5db313b643fd8.streamlock.net/Telenord/Telenord/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-GkcwPCezd4sFP5" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/lo9OiWg.png" tvg-status="live" group-title="General",Telenova
 https://64b16f23efbee.streamlock.net/telenova/telenova/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-8KYV4nFejvysEX" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/TpdsPWG.png" tvg-status="live" group-title="General",Telepace 1
+#EXTINF:-1 tvg-id="famelack-8KYV4nFejvysEX" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/TpdsPWG.png" tvg-status="live" group-title="Religious",Telepace 1
 https://jk3lz2bwlw79-hls-live.mariatvcdn.it/teleradiopace1/efcc8fc46cab26315ce3f5845d76008f.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-wG03qaF80rSneK" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/hE4i2ft.png" tvg-status="live" group-title="General",Telepace 3
+#EXTINF:-1 tvg-id="famelack-wG03qaF80rSneK" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/hE4i2ft.png" tvg-status="live" group-title="Religious",Telepace 3
 https://932y4273djv8-hls-live.mariatvcdn.it/teleradiopace3/d2274c22e9ee09eb2eda01ed0496f8f5.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-3gcHSvUcu5lNpv" tvg-country="IT" tvg-language="Italian" tvg-logo="https://tvtvtv.ru/icons/telepace_trento.png" tvg-status="live" group-title="General",Telepace Trento
+#EXTINF:-1 tvg-id="famelack-3gcHSvUcu5lNpv" tvg-country="IT" tvg-language="Italian" tvg-logo="https://tvtvtv.ru/icons/telepace_trento.png" tvg-status="live" group-title="Religious",Telepace Trento
 https://5a1178b42cc03.streamlock.net/telepacetrento/telepacetrento/playlist.m3u8
 #EXTINF:-1 tvg-id="Telepavia.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/LOGO_telePAVIA.png" tvg-status="down" group-title="General",Telepavia
 http://wms.shared.streamshow.it/telepavia/telepavia/playlist.m3u8
+#FTALT:http://wms.shared.streamshow.it/telepavia/mp4:telepavia/playlist.m3u8
+#FTALT:http://wms.shared.streamshow.it:1935/telepavia/telepavia/live.m3u8
 #EXTINF:-1 tvg-id="famelack-Dvtgx9aryU0YG9" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/0YTYXB9.png" tvg-status="live" group-title="General",TeleRama
 https://58d921499d3d3.streamlock.net/TeleRama/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-J7sB9N56vSaJtA" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/GGPtHX3.png" tvg-status="live" group-title="General",Teleromagna
 https://livetr.teleromagna.it/teleromagna/live/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Dl9U0IgvARdklB" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/l52v9uv.png" tvg-status="live" group-title="General",TeleSanDomenico
+#EXTINF:-1 tvg-id="famelack-Dl9U0IgvARdklB" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/l52v9uv.png" tvg-status="live" group-title="Religious",TeleSanDomenico
 https://stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Telestense.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/E3ZVcJ3.png" tvg-status="down" group-title="General",Telestense
 https://5e73cf528f404.streamlock.net/TeleEstense/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="TelesudTrapani.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/JNohS1G.png" tvg-status="down" group-title="General",Telesud Trapani
 http://5cbd3bc28341f.streamlock.net:1935/telesud/live/playlist.m3u8
+#FTALT:https://5cbd3bc28341f.streamlock.net:444/telesud/live/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-OeC5ZVzNRndtBe" tvg-country="CH" tvg-language="Italian" tvg-logo="https://i.imgur.com/u6dLKa9.png" tvg-status="live" group-title="General",TeleTicino
 https://vstream-cdn.ch/hls/teleticino.m3u8
 #EXTINF:-1 tvg-id="famelack-a1ZGoySJOsRm65" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/GajzIN6.png" tvg-status="live" group-title="General",Teletricolore
@@ -595,16 +656,19 @@ http://ts2000tv.streaming.nextware.it:8081/ts2000tv/ts2000tv/playlist.m3u8
 https://5cbd3bc28341f.streamlock.net:444/televallo/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TGCom24.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/fPmvbGH.png" tvg-status="live" group-title="News",TGCom24
 https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8
+#FTALT:https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/tgcom24/live.livx/playlist.m3u8
+#FTALT:https://live2-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(kf)/index.m3u8
 #EXTINF:-1 tvg-id="famelack-s5u1P4o8oZzOs2" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/4G8fqtn.png" tvg-status="live" group-title="General",TLT Molise
 https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
 #EXTINF:-1 tvg-id="TopCrime.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Top_Crime_-_Logo_2013.svg/960px-Top_Crime_-_Logo_2013.svg.png" tvg-status="down" group-title="Series",Top Crime
 https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="famelack-PoFjoPeTQSvrgP" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/ELXmaqg.png" tvg-status="live" group-title="General",TR Sport
+#EXTINF:-1 tvg-id="famelack-PoFjoPeTQSvrgP" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/ELXmaqg.png" tvg-status="live" group-title="Sports",TR Sport
 https://livetr.teleromagna.it/mia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TrentinoTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/Xcw3TRB.png" tvg-status="down" group-title="General",Trentino TV
 https://5e73cf528f404.streamlock.net/TrentinoTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="TSNTeleSondrioNews.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/eE37h7Q.png" tvg-status="down" group-title="News",TSN TeleSondrio News
 https://59d8c0cee6f3d.streamlock.net/tsn/tsn_mobile/playlist.m3u8
+#FTALT:http://wms.shared.streamshow.it/tsn/tsn_mobile/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-4lRmmKh0IB2m5u" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/GsdVpll.png" tvg-status="live" group-title="General",TV Campane 1
 https://eu1.servers10.com:8081/8032/index.m3u8
 #EXTINF:-1 tvg-id="famelack-ZRUGfZkdI2SKM1" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/72mAJtf.png" tvg-status="live" group-title="General",TV Prato
@@ -615,7 +679,7 @@ https://59d7d6f47d7fc.streamlock.net/tvqui/tvqui/playlist.m3u8
 http://185.202.128.1:1935/Tv6Stream/tv6TV.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-kVRqkfw56FIDW8" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/3CDxatu.png" tvg-status="live" group-title="General",TV Yes Italia
 https://stream1.aswifi.it/radioyes/live/index.m3u8
-#EXTINF:-1 tvg-id="famelack-zDb7qG6O2nQx0A" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0d/Logo_tv2000_2015.svg/960px-Logo_tv2000_2015.svg.png" tvg-status="live" group-title="General",TV2000
+#EXTINF:-1 tvg-id="famelack-zDb7qG6O2nQx0A" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0d/Logo_tv2000_2015.svg/960px-Logo_tv2000_2015.svg.png" tvg-status="live" group-title="Religious",TV2000
 https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
 #EXTINF:-1 tvg-id="TV7Benevento.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/VBhVaKB.png" tvg-status="live" group-title="General",TV7 Benevento
 http://streaming.senecadot.com/live/flv:tv7.sdp/playlist.m3u8
@@ -635,15 +699,14 @@ http://wms.shared.streamshow.it:1935/tvrs/tvrs/live.m3u8
 https://live03-col.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/manifest.mpd
 #EXTINF:-1 tvg-id="famelack-fsNNUTc8HGEMyV" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/olJIJ7c.png" tvg-status="live" group-title="General",Umbria TV
 https://umbriatv.stream.rubidia.it:8083/live/umbriatv/playlist.m3u8
-#EXTINF:-1 tvg-id="UniNettunoUniversityTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/c9So8nf.png" tvg-status="live" group-title="General",UniNettuno University TV
+#EXTINF:-1 tvg-id="famelack-XnhU7QdcHXrzep" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/c9So8nf.png" tvg-status="live" group-title="General",UniNettuno University TV
 https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-k9r9pRcgF9xLip" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/FdEyI96.png" tvg-status="live" group-title="General",Value 24 TV
 https://5f22d76e220e1.streamlock.net/canale1/canale1/playlist.m3u8
-#EXTINF:-1 tvg-id="VaticanMedia.va" tvg-country="VA" tvg-language="Italian" tvg-logo="https://i.imgur.com/9cUUx8H.png" tvg-status="live" group-title="General",Vatican Media
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="VeraTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/7o1bq3p.png" tvg-status="down" group-title="General",Vera TV
 http://wms.shared.streamshow.it/veratv/mp4:veratv/playlist.m3u8
-#EXTINF:-1 tvg-id="VideoMediterraneo.it" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Video Mediterraneo
+#FTALT:http://wms.shared.streamshow.it/veratv/veratv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-KMmNwEYFDUbNSW" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Video Mediterraneo
 https://vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8
 #EXTINF:-1 tvg-id="VideoRola.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/9w54eVy.png" tvg-status="down" group-title="Music",Video Rola
 https://d3b2epqdk0p7vd.cloudfront.net/out/v1/8a448b5e16384af4a3c8146a7b049c32/index.m3u8
@@ -653,3 +716,5 @@ http://livestreaming.videolina.it/live/Videolina/playlist.m3u8
 http://wms.shared.streamshow.it:1935/visualradio/visualradio/live.m3u8
 #EXTINF:-1 tvg-id="WeddingTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/dFCrfbk.png" tvg-status="down" group-title="Culture",Wedding TV
 https://stream.cp.ets-sistemi.it:1936/profservtv/profservtv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-tIHFUPVxmttiSC" tvg-country="IT" tvg-language="Italian" tvg-logo="" tvg-status="live" group-title="General",Yu-Gi-Oh! Italy
+https://amg01796-amg01796c17-rakuten-it-7492.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh3it-rakutenit/playlist.m3u8

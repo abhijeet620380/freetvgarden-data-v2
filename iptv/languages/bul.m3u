@@ -3,26 +3,29 @@
 http://100automoto.tv:1935/bgtv1/autotv/playlist.m3u8
 #EXTINF:-1 tvg-id="78TV.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Seven-Eight-TV.png/960px-Seven-Eight-TV.png" tvg-status="live" group-title="Entertainment",7/8 TV
 http://213.91.179.28:8000/play/a0cn
-#EXTINF:-1 tvg-id="famelack-aYAhxfge3884Ci" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/tPMNDtD.png" tvg-status="live" group-title="General",Agro TV
+#EXTINF:-1 tvg-id="famelack-aYAhxfge3884Ci" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/tPMNDtD.png" tvg-status="live" group-title="Outdoor",Agro TV
 https://restr2.bgtv.bg/agro/hls/agro.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.postimg.cc/pd0kmDgK/Animal-Planet-Logo-PNG12.png" tvg-status="live" group-title="General",Animal Planet
 http://213.91.179.28:8000/play/a05r
 #EXTINF:-1 tvg-id="AXNBlack.us" tvg-country="US" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/Peo1QiZ.png" tvg-status="live" group-title="Movies",AXN Black
 http://88.212.15.50/live/test_black/playlist.m3u8
+#FTALT:http://185.227.34.179:8080/axn-black/index.m3u8
 #EXTINF:-1 tvg-id="BloombergTVBulgaria.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/cHwOVqk.png" tvg-status="live" group-title="Business",Bloomberg TV Bulgaria
 http://213.91.179.28:8000/play/a04m
 #EXTINF:-1 tvg-id="famelack-x1QSBWiLafiReX" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/7JU9b5j.png" tvg-status="live" group-title="General",BNT 1
 https://shift03.isp.bg/BNT1_HD/index.m3u8
 #EXTINF:-1 tvg-id="BNT2.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/FyTUr9Q.png" tvg-status="live" group-title="General",BNT 2
 https://shift03.isp.bg/BNT2_HD/index.m3u8
-#EXTINF:-1 tvg-id="BNT3.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/pPpSJ4u.png" tvg-status="live" group-title="General",BNT 3
+#FTALT:http://213.91.179.28:8000/play/a049
+#EXTINF:-1 tvg-id="famelack-9DXR1nIbzrHUb9" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/pPpSJ4u.png" tvg-status="live" group-title="General",BNT 3
 https://shift03.isp.bg/BNT3_HD/index.m3u8
-#EXTINF:-1 tvg-id="BNT4.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/Lw8b3yu.png" tvg-status="live" group-title="General",BNT 4
+#EXTINF:-1 tvg-id="famelack-YeiuDAKOIv93Jj" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/Lw8b3yu.png" tvg-status="live" group-title="General",BNT 4
 https://shift03.isp.bg/BNT4_HD/index.m3u8
 #EXTINF:-1 tvg-id="BOXTV.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/swFzesA.png" tvg-status="live" group-title="Music",BOX TV
 http://213.91.179.28:8000/play/a0an
 #EXTINF:-1 tvg-id="bTV.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/l47z7gw.png" tvg-status="live" group-title="General",bTV
 http://85.11.189.178:8080/bTV/index.m3u8
+#FTALT:http://213.91.179.28:8000/play/a03w
 #EXTINF:-1 tvg-id="bTVAction.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/hGUXHuT.png" tvg-status="live" group-title="Movies",bTV Action
 http://213.91.179.28:8000/play/a04n
 #EXTINF:-1 tvg-id="bTVCinema.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/uV81rS4.png" tvg-status="live" group-title="Movies",bTV Cinema
@@ -33,7 +36,7 @@ http://213.91.179.28:8000/play/a04k
 http://213.91.179.28:8000/play/a05i
 #EXTINF:-1 tvg-id="BulgariaOnAir.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/mvShl7F.png" tvg-status="live" group-title="News",Bulgaria On Air
 http://213.91.179.28:8000/play/a05x
-#EXTINF:-1 tvg-id="ChassePeche.fr" tvg-country="FR" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/ZIS2ZQ1.png" tvg-status="live" group-title="Outdoor",Chasse & Peche
+#EXTINF:-1 tvg-id="famelack-SyDvJ95qRIEQ4K" tvg-country="FR" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/ZIS2ZQ1.png" tvg-status="live" group-title="Outdoor",Chasse & Peche
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="cinebox.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="" tvg-status="live" group-title="Movies",cine.box
 http://212.70.131.37:8000/play/a08b
@@ -41,11 +44,11 @@ http://212.70.131.37:8000/play/a08b
 http://213.91.179.28:8000/play/a05h
 #EXTINF:-1 tvg-id="CineStarActionBulgaria.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/bTf7A9J.png" tvg-status="live" group-title="Movies",CineStar Action Bulgaria
 http://213.91.179.28:8000/play/a06b
-#EXTINF:-1 tvg-id="famelack-S1ZYN7hADGka8A" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/mFL452f.png" tvg-status="live" group-title="General",City TV
+#EXTINF:-1 tvg-id="famelack-S1ZYN7hADGka8A" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/mFL452f.png" tvg-status="live" group-title="Music",City TV
 https://tv.city.bg/play/tshls/citytv/index.m3u8
-#EXTINF:-1 tvg-id="CodeFashionTV.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/mVc2g64.png" tvg-status="live" group-title="Lifestyle",Code Fashion TV
+#EXTINF:-1 tvg-id="famelack-Fom4DDGu8VmzCJ" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/mVc2g64.png" tvg-status="live" group-title="Lifestyle",Code Fashion TV
 https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
-#EXTINF:-1 tvg-id="CodeHealthTV.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/NXBMzGV.png" tvg-status="live" group-title="Lifestyle",Code Health TV
+#EXTINF:-1 tvg-id="famelack-k1LyAwShA4pUGs" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/NXBMzGV.png" tvg-status="live" group-title="Lifestyle",Code Health TV
 https://cdn2.invivo.bg/codehealth_test/index.m3u8
 #EXTINF:-1 tvg-id="Diema.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b2/Diema.png/revision/latest?cb=20170315162656" tvg-status="live" group-title="Movies",Diema
 http://213.91.179.28:8000/play/a045
@@ -57,9 +60,10 @@ https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 http://213.91.179.28:8000/play/a044
 #EXTINF:-1 tvg-id="DisneyChannel.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/UxrAiAe.png" tvg-status="live" group-title="Kids",Disney Channel
 http://87.120.179.187:8000/play/a010
+#FTALT:http://213.91.179.28:8000/play/a059
 #EXTINF:-1 tvg-id="DSTV.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/YMgzzkf.png" tvg-status="live" group-title="Music",DSTV
 http://46.249.95.140:8081/hls/data.m3u8
-#EXTINF:-1 tvg-id="famelack-xdokYBHmV0ZqHz" tvg-country="BE" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-status="live" group-title="General",EbS
+#EXTINF:-1 tvg-id="famelack-xdokYBHmV0ZqHz" tvg-country="BE" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-status="live" group-title="Legislative",EbS
 https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 #EXTINF:-1 tvg-id="EKids.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="" tvg-status="down" group-title="Kids",EKids
 http://78.108.244.134:8899/ekids
@@ -71,19 +75,20 @@ http://213.91.179.28:8000/play/a05e
 http://213.91.179.28:8000/play/a0c1
 #EXTINF:-1 tvg-id="HitMixMusic.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/Gbaxq6P.png" tvg-status="live" group-title="Music",Hit Mix Music
 http://213.91.179.28:8000/play/a0cl
-#EXTINF:-1 tvg-id="famelack-xb56fwuwQyeFpw" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/bxzeEML.png" tvg-status="live" group-title="General",Hope Channel Bulgaria
+#EXTINF:-1 tvg-id="famelack-xb56fwuwQyeFpw" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/bxzeEML.png" tvg-status="live" group-title="Religious",Hope Channel Bulgaria
 https://hc1.hopetv.bg/live/hopetv_all.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ID.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/21/Investigation_Discovery_%28No_Excuse_For_Abuse%29.svg/revision/latest?cb=20261123012003" tvg-status="live" group-title="Documentary",ID
 http://213.91.179.28:8000/play/a0c0
+#FTALT:http://213.91.179.28:8000/play/a0cf
 #EXTINF:-1 tvg-id="Kanal0.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/mycxET5.jpg" tvg-status="down" group-title="General",Kanal 0
 https://old.rn-tv.com/k0/stream.m3u8
 #EXTINF:-1 tvg-id="KinoNova.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/hMqEY0J.png" tvg-status="live" group-title="Movies",Kino Nova
 http://213.91.179.28:8000/play/a041
-#EXTINF:-1 tvg-id="famelack-baxC7ZNvKlaeR7" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/S3Fbf8T.png" tvg-status="live" group-title="General",Light Channel
+#EXTINF:-1 tvg-id="famelack-baxC7ZNvKlaeR7" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/S3Fbf8T.png" tvg-status="live" group-title="Religious",Light Channel
 https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8
 #EXTINF:-1 tvg-id="Live7TV.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/1VIWMNy.png" tvg-status="live" group-title="Culture",Live 7 TV
 https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8
-#EXTINF:-1 tvg-id="famelack-rq3OJITyKdZXB9" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/n7bcrrp.png" tvg-status="live" group-title="General",Magic TV
+#EXTINF:-1 tvg-id="famelack-rq3OJITyKdZXB9" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/n7bcrrp.png" tvg-status="live" group-title="Music",Magic TV
 https://bss1.neterra.tv/magictv/magictv.m3u8
 #EXTINF:-1 tvg-id="MaxOne.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/74/Logo_of_MAXOne.png" tvg-status="live" group-title="General",Max One
 http://92.247.25.42:11175
@@ -95,14 +100,17 @@ http://213.91.179.28:8000/play/a0at
 http://213.91.179.28:8000/play/a0ar
 #EXTINF:-1 tvg-id="MaxSport4.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/7IxXX6f.png" tvg-status="live" group-title="Sports",Max Sport 4
 http://213.91.179.28:8000/play/a05n
-#EXTINF:-1 tvg-id="MovieStar.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/DdZH49P.png" tvg-status="live" group-title="Movies",Movie Star
+#EXTINF:-1 tvg-id="famelack-4JeYX90lm5Sxdq" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/DdZH49P.png" tvg-status="live" group-title="Movies",Movie Star
 https://shift03.isp.bg/MovieStar/index.m3u8
+#EXTINF:-1 tvg-id="famelack-hDKihfnR1gIzAi" tvg-country="FR" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/fIi8o0C.png" tvg-status="live" group-title="Relax",MyZen TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" tvg-status="live" group-title="Documentary",National Geographic
 http://213.91.179.28:8000/play/a0ct
 #EXTINF:-1 tvg-id="NationalGeographicWild.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-status="live" group-title="Documentary",National Geographic Wild
 http://213.91.179.28:8000/play/a0cu
 #EXTINF:-1 tvg-id="Nickelodeon.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-status="live" group-title="Kids",Nickelodeon
 http://87.120.179.187:8000/play/a00x
+#FTALT:http://213.91.179.28:8000/play/a056
 #EXTINF:-1 tvg-id="Nostalgia.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/JU1dFfK.png" tvg-status="live" group-title="Classic",Nostalgia
 http://213.91.179.28:8000/play/a03q
 #EXTINF:-1 tvg-id="Nova.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4d/Nova_logo_re.svg" tvg-status="live" group-title="General",Nova
@@ -115,23 +123,25 @@ http://78.130.149.196:1935/live/pptv.stream/playlist.m3u8
 http://213.91.179.28:8000/play/a06e
 #EXTINF:-1 tvg-id="RMTV.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://rmtv.bg/img/logo.png" tvg-status="live" group-title="General",RMTV
 https://transcoder1.bitcare.eu/streaming/rimextv/rmtv.m3u8
+#EXTINF:-1 tvg-id="famelack-ZdIRSKAffdWiUt" tvg-country="TR" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/fdZpGDj.png" tvg-status="live" group-title="General",Show Turk
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
 #EXTINF:-1 tvg-id="StarChannel.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-status="live" group-title="Movies",Star Channel
 http://213.91.179.28:8000/play/a0c9
 #EXTINF:-1 tvg-id="StarCrime.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Star_Crime_2023.svg/960px-Star_Crime_2023.svg.png" tvg-status="live" group-title="Series",Star Crime
 http://213.91.179.28:8000/play/a0cs
 #EXTINF:-1 tvg-id="StarLife.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Star_Life_2021.svg/960px-Star_Life_2021.svg.png" tvg-status="live" group-title="Series",Star Life
 http://213.91.179.28:8000/play/a0cr
-#EXTINF:-1 tvg-id="famelack-ZHxSM66gbId495" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/02/SuperToons.png" tvg-status="live" group-title="General",Super Toons
+#EXTINF:-1 tvg-id="famelack-ZHxSM66gbId495" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/02/SuperToons.png" tvg-status="live" group-title="Kids",Super Toons
 https://d3bxvshzgfq6in.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8a0c583l9gryw/feed/samsung/streams/SUPERTOONS_EN/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f
-#EXTINF:-1 tvg-id="famelack-rCOmwF4pnlWlvg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/OoJSmoj.png" tvg-status="live" group-title="General",The Voice
+#EXTINF:-1 tvg-id="famelack-rCOmwF4pnlWlvg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/OoJSmoj.png" tvg-status="live" group-title="Music",The Voice
 https://bss1.neterra.tv/thevoice/thevoice.m3u8
-#EXTINF:-1 tvg-id="famelack-GEk43COrT9omtb" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/062jkXw.png" tvg-status="live" group-title="General",This is Bulgaria HD
+#EXTINF:-1 tvg-id="famelack-GEk43COrT9omtb" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/062jkXw.png" tvg-status="live" group-title="Entertainment",This is Bulgaria HD
 https://streamer103.neterra.tv/thisisbulgaria/live.m3u8
-#EXTINF:-1 tvg-id="famelack-XlXPtDjBoCbxvd" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/VKY4q64.png" tvg-status="live" group-title="General",Tiankov Folk
+#EXTINF:-1 tvg-id="famelack-XlXPtDjBoCbxvd" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/VKY4q64.png" tvg-status="live" group-title="Music",Tiankov Folk
 https://streamer103.neterra.tv/tiankov-folk/live.m3u8
-#EXTINF:-1 tvg-id="famelack-SByzYuSnvckWM0" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/33LexyP.png" tvg-status="live" group-title="General",Tiankov Orient Folk
+#EXTINF:-1 tvg-id="famelack-SByzYuSnvckWM0" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/33LexyP.png" tvg-status="live" group-title="Music",Tiankov Orient Folk
 https://streamer103.neterra.tv/tiankov-orient/live.m3u8
-#EXTINF:-1 tvg-id="famelack-fwm1YJJu2dW30c" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/5xllfed.png" tvg-status="live" group-title="General",Travel TV
+#EXTINF:-1 tvg-id="famelack-fwm1YJJu2dW30c" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/5xllfed.png" tvg-status="live" group-title="Travel",Travel TV
 https://streamer103.neterra.tv/travel/live.m3u8
 #EXTINF:-1 tvg-id="TV1.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/YLDp5u3.png" tvg-status="live" group-title="General",TV 1
 https://tv1.cloudcdn.bg/temp/livestream.m3u8
@@ -143,11 +153,12 @@ http://109.104.223.124/hls/stream1.m3u8
 https://tv.tvsb.bg/112.m3u8
 #EXTINF:-1 tvg-id="TVZagora.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/DvBboqe.png" tvg-status="live" group-title="General",TV Zagora
 http://zagoratv.ddns.net:8080/tvzagora.m3u8
-#EXTINF:-1 tvg-id="famelack-ELDNWWv9rjJl60" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" tvg-status="live" group-title="General",Viasat Explore
+#FTALT:https://zagoratv.ddns.net/tvzagora.m3u8
+#EXTINF:-1 tvg-id="famelack-ELDNWWv9rjJl60" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" tvg-status="live" group-title="Documentary",Viasat Explore
 https://shift03.isp.bg/ViasatExplorer_HD/index.m3u8
-#EXTINF:-1 tvg-id="famelack-9qxiwyypjNrlXI" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg" tvg-status="live" group-title="General",Viasat History
+#EXTINF:-1 tvg-id="famelack-9qxiwyypjNrlXI" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg" tvg-status="live" group-title="Documentary",Viasat History
 https://shift03.isp.bg/ViasatHistory_HD/index.m3u8
-#EXTINF:-1 tvg-id="famelack-grL6LmvbHNpgqD" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" tvg-status="live" group-title="General",Viasat Nature
+#EXTINF:-1 tvg-id="famelack-grL6LmvbHNpgqD" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" tvg-status="live" group-title="Documentary",Viasat Nature
 https://shift03.isp.bg/ViasatNature_HD/index.m3u8
 #EXTINF:-1 tvg-id="VivacomArena.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/M7QKnH3.png" tvg-status="live" group-title="General",Vivacom Arena
 http://213.91.179.28:8000/play/a053

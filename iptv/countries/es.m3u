@@ -9,65 +9,83 @@ https://liveingesta318.cdnmedia.tv/101televisionlive/smil:malagaott.smil/playlis
 https://liveingesta318.cdnmedia.tv/101televisionlive/smil:sevillaott.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="12tvAlicante.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/VSTgXsh.png" tvg-status="live" group-title="General",12tv Alicante
 https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8
-#EXTINF:-1 tvg-id="24Horas.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" tvg-status="live" group-title="News",24 Horas
+#FTALT:https://cloud.fastchannel.es/mic/manifiest/hls/12tv/12tv.m3u8
+#EXTINF:-1 tvg-id="famelack-xk5yIuyyO46fZW" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" tvg-status="live" group-title="News",24 Horas
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="24HorasCanarias.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" tvg-status="live" group-title="News",24 Horas Canarias
 https://rtvelivestream.rtve.es/rtvesec/can/24h_can_main_dvr.m3u8
+#FTALT:http://185.47.212.25:8080/24h_HD/index.m3u8
+#FTALT:https://ztnr.rtve.es/ztnr/5473142.m3u8
 #EXTINF:-1 tvg-id="24HorasCatalunya.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" tvg-status="live" group-title="News",24 Horas Catalunya
 https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
+#FTALT:https://ztnr.rtve.es/ztnr/4952053.m3u8
 #EXTINF:-1 tvg-id="famelack-0ql8ScPnCzsSJo" tvg-country="ES" tvg-language="Basque" tvg-logo="" tvg-status="live" group-title="General",28 kanala
 https://streaming.28kanala.eus/hls/z.m3u8
 #EXTINF:-1 tvg-id="28KanalaTolosa.es" tvg-country="ES" tvg-language="Basque" tvg-logo="https://i.imgur.com/DyvK28q.png" tvg-status="live" group-title="General",28 Kanala Tolosa
 https://streaming.28kanala.eus/hls/z.m3u8
-#EXTINF:-1 tvg-id="famelack-JVUe7nnKCNgESR" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/zXy2kbe.png" tvg-status="live" group-title="General",3Cat Cameres del temps
+#EXTINF:-1 tvg-id="famelack-JVUe7nnKCNgESR" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/zXy2kbe.png" tvg-status="live" group-title="Weather",3Cat Cameres del temps
 https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
 #EXTINF:-1 tvg-id="3CatExclusiu1.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/YQvLPT1.png" tvg-status="down" group-title="News",3Cat Exclusiu 1
 https://directes-tv-cat.3catdirectes.cat/live-content/oca1-hls/master.m3u8
+#FTALT:https://directes-tv-cat.3catdirectes.cat/live-origin/oca1-hls/master.m3u8
 #EXTINF:-1 tvg-id="3CatExclusiu2.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/YQvLPT1.png" tvg-status="down" group-title="News",3Cat Exclusiu 2
 https://directes-tv-cat.3catdirectes.cat/live-content/oca2-hls/master.m3u8
+#FTALT:https://directes-tv-cat.3catdirectes.cat/live-origin/oca2-hls/master.m3u8
 #EXTINF:-1 tvg-id="3CatExclusiu3.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/YQvLPT1.png" tvg-status="down" group-title="News",3Cat Exclusiu 3
 https://directes-tv-cat.3catdirectes.cat/live-content/oca3-hls/master.m3u8
-#EXTINF:-1 tvg-id="famelack-MsBPAtiznwuBpL" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/49ZENis.png" tvg-status="live" group-title="General",3Cat Plats bruts
+#FTALT:https://directes-tv-cat.3catdirectes.cat/live-origin/oca3-hls/master.m3u8
+#EXTINF:-1 tvg-id="famelack-MsBPAtiznwuBpL" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/49ZENis.png" tvg-status="live" group-title="Comedy",3Cat Plats bruts
 https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
-#EXTINF:-1 tvg-id="famelack-SbKSg1Uc6JQCXF" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/3CatInfo_logo.svg/960px-3CatInfo_logo.svg.png" tvg-status="live" group-title="General",3CatInfo
-https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/3CatInfo_logo.svg/960px-3CatInfo_logo.svg.png" tvg-status="live" group-title="News",3CatInfo
+https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8
+#FTALT:https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+#FTALT:https://directes-tv-cat.3catdirectes.cat/live-content/canal324-hls/master.m3u8
+#FTALT:https://directes-tv-cat.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+#FTALT:https://directes-tv-es.3catdirectes.cat/live-content/canal324-hls/master.m3u8
 #EXTINF:-1 tvg-id="7TV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/rnzMR9R.png" tvg-status="live" group-title="General",7TV
 https://especial7tv.gestec-video.com/hls/regional.m3u8
-#EXTINF:-1 tvg-id="famelack-WIJGRCAI2VVlhv" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",7TV Andalucia
-https://especial7tv.gestec-video.com/hls/regional.m3u8
+#FTALT:https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8
+#FTALT:https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8
+#FTALT:https://streaming004.gestec-video.com/hls/7TVROTA.m3u8
+#FTALT:https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8
+#EXTINF:-1 tvg-id="famelack-yi1CmBGBE1ucEf" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",7TV Bahia
+https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8
 #EXTINF:-1 tvg-id="famelack-JKKC8Wh4l5z0L3" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",7TV Cordoba
 https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8
+#EXTINF:-1 tvg-id="famelack-L4gkVKDrVX7gfH" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",7TV Costa Noroeste
+https://streaming004.gestec-video.com/hls/7TVROTA.m3u8
 #EXTINF:-1 tvg-id="famelack-kdcr3o0yQs5skH" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",7TV Jaen
 https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8
-#EXTINF:-1 tvg-id="famelack-OiHd0SnILeG5dg" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",7TV Jerez
-https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8
-#EXTINF:-1 tvg-id="famelack-AkK6ookuKfaomo" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",7TV Malaga
-https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8
 #EXTINF:-1 tvg-id="famelack-NPTVBXvsr3mmLB" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",7TV Sevilla
 https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8
+#EXTINF:-1 tvg-id="famelack-Q9BQtaKfLb1h9d" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",7TV Sierra
+https://streaming004.gestec-video.com/hls/7TVARCOS.m3u8
 #EXTINF:-1 tvg-id="8LaMarinaTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/BTJvvBK.png" tvg-status="live" group-title="General",8 La Marina TV
 https://streaming005.gestec-video.com/hls/canal24.m3u8
 #EXTINF:-1 tvg-id="8TVCadiz.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/WGh5ULv.png" tvg-status="live" group-title="General",8 TV Cadiz
 https://s.emisoras.tv:8081/sierradecadiz/index.m3u8
 #EXTINF:-1 tvg-id="9laLomaTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/WQP3el2.png" tvg-status="down" group-title="General",9 la Loma TV
 https://9laloma.tv/live.m3u8
-#EXTINF:-1 tvg-id="ANoveTV.es" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.ibb.co/JKpTCwP/LOGO-TV-SOMBRA.png" tvg-status="live" group-title="General",A Nove TV
+#EXTINF:-1 tvg-id="famelack-1vQSwHW47Ux17P" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.ibb.co/JKpTCwP/LOGO-TV-SOMBRA.png" tvg-status="live" group-title="General",A Nove TV
 https://cloud.streamingconnect.tv/hls/anove/anove.m3u8
 #EXTINF:-1 tvg-id="famelack-OR5Sc38TWBS2JN" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Logotip_d%27%C3%80_Punt_%282017-%29.svg/960px-Logotip_d%27%C3%80_Punt_%282017-%29.svg.png" tvg-status="live" group-title="General",A Punt
 https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8
-#EXTINF:-1 tvg-id="famelack-h2QQauoc9yd3VL" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/VCUZKiw.png" tvg-status="live" group-title="General",Activa TV
+#EXTINF:-1 tvg-id="famelack-h2QQauoc9yd3VL" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/VCUZKiw.png" tvg-status="live" group-title="Music",Activa TV
 https://streamtv.mediasector.es/hls/activatv/index.m3u8
 #EXTINF:-1 tvg-id="Actualidad360.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/3YeTu0n.png" tvg-status="live" group-title="News",Actualidad 360
 https://amg01821-lovetv-amg01821c27-lg-es-6726.playouts.now.amagi.tv/playlist/amg01821-lovetvfast-lovenews-lges/playlist.m3u8
-#EXTINF:-1 tvg-id="AfortunadasTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/geVZYUA.png" tvg-status="live" group-title="General",Afortunadas TV
+#FTALT:https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8
+#EXTINF:-1 tvg-id="famelack-udHp0013pGVKCV" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/geVZYUA.png" tvg-status="live" group-title="General",Afortunadas TV
 https://cloudvideo.servers10.com:8081/8108/index.m3u8
+#EXTINF:-1 tvg-id="famelack-FSOpVVmL5AHG2e" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Ahora TV
+https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8
 #EXTINF:-1 tvg-id="AhoraTVTenerife.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/pJjzVb2.png" tvg-status="live" group-title="General",Ahora TV Tenerife
 https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8
 #EXTINF:-1 tvg-id="AlacantiTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/pcWU6e1.png" tvg-status="live" group-title="General",Alacanti TV
 https://streaming01.gestec-video.com/hls/artequatreAlacanti.m3u8
 #EXTINF:-1 tvg-id="famelack-UPwxwqMsILNzE5" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/pzJAYan.png" tvg-status="live" group-title="General",Alcarria TV
 https://cls.alcarria.tv/alcarriatv/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="Almeria24hTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/GFjWtrV.png" tvg-status="live" group-title="News",Almeria 24h TV
+#EXTINF:-1 tvg-id="famelack-y58vPKrCXif3W4" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/GFjWtrV.png" tvg-status="live" group-title="News",Almeria 24h TV
 https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8
 #EXTINF:-1 tvg-id="AnimeVision.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Q3fguYh.png" tvg-status="down" group-title="Animation",Anime Vision
 https://d1ujfw1zyymzyd.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-a6fukwkbxmex8/live/fast-channel-animevision-64527ec0/fast-channel-animevision-64527ec0.m3u8
@@ -75,47 +93,59 @@ https://d1ujfw1zyymzyd.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://d82pyvmcw2kdc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-swfivzrzwamaq/live/fast-channel-animevisionclassics-efc8dc6d/fast-channel-animevisionclassics-efc8dc6d.m3u8
 #EXTINF:-1 tvg-id="Antena3Internacional.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/Antena3Internacional2025.png" tvg-status="live" group-title="General",Antena 3 Internacional
 http://138.59.177.78:9999/play/a08q/index.m3u8
+#FTALT:http://200.115.120.1:8000/play/ca018/index.m3u8
+#FTALT:http://181.78.16.156:18000/play/a0db
+#FTALT:http://200.115.96.61:9090/play/a0ie/index.m3u8
+#FTALT:http://45.130.161.15:8000/play/a00c/index.m3u8
 #EXTINF:-1 tvg-id="famelack-Saku7wzcVfuEzv" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Arabi TV
 https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
 #EXTINF:-1 tvg-id="ArabiTVYecla.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.ibb.co/9Vp9Ghg/LOGO-WEB-ARABI-TV-3.png" tvg-status="live" group-title="General",Arabi TV Yecla
 https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
-#EXTINF:-1 tvg-id="AtlanticoTelevision.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/JB5QkAw.png" tvg-status="live" group-title="News",Atlantico Television
+#EXTINF:-1 tvg-id="famelack-JsizxBVeKNwb2p" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/JB5QkAw.png" tvg-status="live" group-title="News",Atlantico Television
 https://live.atlanticotelevision.com/hls/hi/index.m3u8
 #EXTINF:-1 tvg-id="Atrescine.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Atrescine_logo.svg/960px-Atrescine_logo.svg.png" tvg-status="live" group-title="Movies",Atrescine
 http://138.59.177.78:9999/play/a0fv/index.m3u8
+#FTALT:http://45.130.161.15:8000/play/a00u/index.m3u8
 #EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png" tvg-status="live" group-title="Series",Atreseries Internacional
 http://45.5.117.57:8999/play/a0gk/index.m3u8
+#FTALT:http://168.228.44.241:9997/play/a071/index.m3u8
+#FTALT:http://200.115.96.61:9090/play/a0jw/index.m3u8
+#FTALT:http://200.115.120.1:8000/play/ca0101/index.m3u8
+#FTALT:http://45.130.161.15:8000/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="AXNCEE.es" tvg-country="ES" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-status="live" group-title="Movies",AXN CEE
 http://88.212.15.50/live/test_axn/playlist.m3u8
+#FTALT:http://85.11.144.9:4222/AXN
+#FTALT:http://88.212.15.50/live/axn_hun/index.m3u8
+#FTALT:https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
+#FTALT:http://92.83.151.161:8808/play/a049/index.m3u8
 #EXTINF:-1 tvg-id="BailenTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/a64hwzq.png" tvg-status="down" group-title="General",Bailen TV
 http://cpd.bailen.tv:8080/Playlist_CANAL_24H/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-ByVhPHhbBMgsJX" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",BBC Drama Spain
+#EXTINF:-1 tvg-id="famelack-ByVhPHhbBMgsJX" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="Series",BBC Drama Spain
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-gNHieigy6r2l2U" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/ZKAnehs.png" tvg-status="live" group-title="General",BCN Gospel TV
 https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u8
 #EXTINF:-1 tvg-id="BDNBadalona.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/ktasO33.png" tvg-status="live" group-title="News",BDN Badalona
 https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Beteve.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Logotip_betev%C3%A9.svg/960px-Logotip_betev%C3%A9.svg.png" tvg-status="live" group-title="General",Beteve
+#EXTINF:-1 tvg-id="famelack-MUk8kyL8xba3ct" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Logotip_betev%C3%A9.svg/960px-Logotip_betev%C3%A9.svg.png" tvg-status="live" group-title="General",Beteve
 https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
 #EXTINF:-1 tvg-id="BetisTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/OI7kQzs.png" tvg-status="down" group-title="Sports",Betis TV
 https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-MBJMQo3ahq3SeU" tvg-country="ES" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Beyblade en Español
+#EXTINF:-1 tvg-id="famelack-MBJMQo3ahq3SeU" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Beyblade en Español
 https://amg01796-amg01796c8-rakuten-es-5333.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladees-rakutenes/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-zoPSzEEh7Sh5vx" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Bluey - Español Canal Oficial
+#EXTINF:-1 tvg-id="famelack-zoPSzEEh7Sh5vx" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="Kids",Bluey - Español Canal Oficial
 https://www.youtube-nocookie.com/embed/a0I5Ug69HIE
-#EXTINF:-1 tvg-id="BomCine.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png" tvg-status="live" group-title="Movies",Bom Cine
+#EXTINF:-1 tvg-id="famelack-enzlbWUJPkIQyG" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png" tvg-status="live" group-title="Movies",Bom Cine
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 tvg-id="famelack-MkDG8x514T8qvl" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/VgRCu2U.png" tvg-status="live" group-title="General",Bon Dia TV
 https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
-#EXTINF:-1 tvg-id="BurrianaTeVe.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/G3nIGHh.png" tvg-status="live" group-title="General",BurrianaTeVe
+#FTALT:https://directes-tv-int.3catdirectes.cat/live-origin/bondia-hls/master.m3u8
+#EXTINF:-1 tvg-id="famelack-wu33oFTPu8v2L3" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/G3nIGHh.png" tvg-status="live" group-title="General",BurrianaTeVe
 https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8
-#EXTINF:-1 tvg-id="famelack-nZxdZLBQ6KuYOb" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Cadena Elite
+#EXTINF:-1 tvg-id="famelack-nZxdZLBQ6KuYOb" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="Music",Cadena Elite
 https://cloudvideo.servers10.com:8081/8004/index.m3u8
 #EXTINF:-1 tvg-id="CadenaEliteGranada.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/3yeGDTP.png" tvg-status="live" group-title="Music",Cadena Elite Granada
 https://cloudvideo.servers10.com:8081/8004/index.m3u8
-#EXTINF:-1 tvg-id="famelack-YKXcBcU301g5xd" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/MQOwCdZ.png" tvg-status="live" group-title="General",Canal 1 Mar Menor Torre Pacheco
-https://directo.tuwebtv.es/canal1.m3u8
-#EXTINF:-1 tvg-id="famelack-CnfcZWHdpy1vl5" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/ojQ6wzX.png" tvg-status="live" group-title="General",Canal 10 Emporda
+#EXTINF:-1 tvg-id="Canal10Emporda.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/ojQ6wzX.png" tvg-status="live" group-title="General",Canal 10 Emporda
 https://ventdelnord.tv:8080/escala/directe.m3u8
 #EXTINF:-1 tvg-id="Canal2000.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/9RoBASf.png" tvg-status="down" group-title="General",Canal 2000
 http://canal2000.berkano-systems.net/streaming/streams/canal2000.m3u8
@@ -123,9 +153,9 @@ http://canal2000.berkano-systems.net/streaming/streams/canal2000.m3u8
 https://avantstreaming.es/hls/canal3.m3u8
 #EXTINF:-1 tvg-id="famelack-RXOTRvJYcdYU7o" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Logo_Canal_33_Madrid_2025.jpg/960px-Logo_Canal_33_Madrid_2025.jpg" tvg-status="live" group-title="General",Canal 33 Madrid
 https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal4Catalunya.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/tQh8C3s.png" tvg-status="live" group-title="General",Canal 4 Catalunya
+#EXTINF:-1 tvg-id="famelack-Mt0TACHbEjByce" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/tQh8C3s.png" tvg-status="live" group-title="General",Canal 4 Catalunya
 https://5caf24a595d94.streamlock.net:1937/8014/8014/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal4Mallorca.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/tQh8C3s.png" tvg-status="live" group-title="General",Canal 4 Mallorca
+#EXTINF:-1 tvg-id="famelack-DRIs3vMPMRpCgB" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/tQh8C3s.png" tvg-status="live" group-title="General",Canal 4 Mallorca
 https://5caf24a595d94.streamlock.net:1937/8110/8110/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4ManchaCentro.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/t3O3O9M.png" tvg-status="live" group-title="General",Canal 4 Mancha Centro
 https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8
@@ -139,17 +169,17 @@ https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
 https://videos.canal56.com/directe/stream/index.m3u8
 #EXTINF:-1 tvg-id="famelack-TXUgKR5bcyBflc" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/ILfXDRs.png" tvg-status="live" group-title="General",Canal 7 TeleValencia
 https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalCoinTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/3QPJIpa.png" tvg-status="live" group-title="General",Canal Coin TV
+#EXTINF:-1 tvg-id="famelack-LtD5RiPuecwLxV" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/3QPJIpa.png" tvg-status="live" group-title="General",Canal Coin TV
 https://canalcoin.garjim.es/hls/directo.m3u8
-#EXTINF:-1 tvg-id="famelack-OW9bAVyqxJwlzp" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/uWhVKL3.png" tvg-status="live" group-title="General",Canal Diocesano
+#EXTINF:-1 tvg-id="famelack-OW9bAVyqxJwlzp" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/uWhVKL3.png" tvg-status="live" group-title="Religious",Canal Diocesano
 https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8
 #EXTINF:-1 tvg-id="famelack-miKfZBDz4Ia286" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/0WrKIxm.png" tvg-status="live" group-title="General",Canal Donana
 https://secure5.todostreaming.es/live/division-alm.m3u8
-#EXTINF:-1 tvg-id="CanalExtremadura.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/CEXMA_new.png/500px-CEXMA_new.png" tvg-status="live" group-title="General",Canal Extremadura
+#EXTINF:-1 tvg-id="famelack-ssj6Y1xaMtH9BH" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/CEXMA_new.png/500px-CEXMA_new.png" tvg-status="live" group-title="General",Canal Extremadura
 https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
 #EXTINF:-1 tvg-id="famelack-CTZYBRtAYF88Ky" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/QSUOxtM.png" tvg-status="live" group-title="General",Canal Malaga RTV
 https://canalmalaga-tv-live.flumotion.com/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalParlamento.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/BUO0wH6.png" tvg-status="live" group-title="Legislative",Canal Parlamento
+#EXTINF:-1 tvg-id="famelack-rNsPk0ZuXHne3A" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/BUO0wH6.png" tvg-status="live" group-title="Legislative",Canal Parlamento
 https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
 #EXTINF:-1 tvg-id="famelack-CjjJWwnxdtJ1Na" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/SN9kFKh.png" tvg-status="live" group-title="General",Canal San Roque
 https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8
@@ -159,9 +189,10 @@ https://s.emisoras.tv:8081/sierradecadiz/index.m3u8
 https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-WsnjAbyAewcp2y" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/lznnA4v.png" tvg-status="live" group-title="General",Canal Sur Andalucia
 https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
-#EXTINF:-1 tvg-id="famelack-Pf3Zsb1GIIiXjl" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/BuQPiJb.png" tvg-status="live" group-title="General",Canal Sur Noticias
+#FTALT:https://www.youtube-nocookie.com/embed/_zSE_krSHIY
+#EXTINF:-1 tvg-id="famelack-Pf3Zsb1GIIiXjl" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/BuQPiJb.png" tvg-status="live" group-title="News",Canal Sur Noticias
 https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalTaronjaAnoia.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/RP8VcqZ.png" tvg-status="live" group-title="General",Canal Taronja Anoia
+#EXTINF:-1 tvg-id="famelack-q7z5PWqV4TL3pH" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/RP8VcqZ.png" tvg-status="live" group-title="General",Canal Taronja Anoia
 https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-WVUXozdnskZ8q5" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/RP8VcqZ.png" tvg-status="live" group-title="General",Canal Taronja Comarques Centrals
 https://ingest1-video.streaming-pro.com/canaltaronja/central/playlist.m3u8
@@ -169,25 +200,32 @@ https://ingest1-video.streaming-pro.com/canaltaronja/central/playlist.m3u8
 https://ingest1-video.streaming-pro.com/canaltaronja/osona/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-vdzTQ3ekXElPjK" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/5fc5ZyI.png" tvg-status="live" group-title="General",Canal Terrassa
 https://ingest2-video.streaming-pro.com/canalterrassa/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-7yPla76rkecuvj" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",CanalCosta
+https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalCostaHuelva.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/ap4FmYb.png" tvg-status="live" group-title="General",CanalCosta Huelva
 https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="CancioneroTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/tbboALa.png" tvg-status="down" group-title="General",Cancionero TV
 http://89.140.229.5/hls1/cancionero.m3u8
 #EXTINF:-1 tvg-id="CetelmonTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/GGn7itj.png" tvg-status="live" group-title="Religious",Cetelmon TV
 http://player.cetelmon.tv/protecteddfd43c2f3a8b41f3f28582bf8993aca6/992_high.m3u8
-#EXTINF:-1 tvg-id="famelack-5al69Q4bUrZoo4" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/b3Ospym.png" tvg-status="live" group-title="General",Cine Friki
+#EXTINF:-1 tvg-id="famelack-5al69Q4bUrZoo4" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/b3Ospym.png" tvg-status="live" group-title="Movies",Cine Friki
 https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
+#FTALT:https://zylo-cinefriki-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CineWestern.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/2UROzSc.png" tvg-status="live" group-title="Movies",Cine Western
 https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
-#EXTINF:-1 tvg-id="famelack-Pckvfd0U1p60iP" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/CTQgqsM.png" tvg-status="live" group-title="General",Ciudades del Ocio TV
+#FTALT:https://amg00711-zylo-amg00711c9-rakuten-es-5783.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewesternes-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-Pckvfd0U1p60iP" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/CTQgqsM.png" tvg-status="live" group-title="Entertainment",Ciudades del Ocio TV
 https://cloudvideo.servers10.com:8081/8024/index.m3u8
 #EXTINF:-1 tvg-id="Clan.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Clan_2026.svg/960px-Clan_2026.svg.png" tvg-status="live" group-title="Kids",Clan
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
+#FTALT:https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620
+#FTALT:https://rtvelivestream.rtve.es/rtvesec/clan/clan_main.m3u8
+#FTALT:https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8
+#FTALT:https://ztnr.rtve.es/ztnr/5466990.m3u8
 #EXTINF:-1 tvg-id="ClanInternacional.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Clan_2026.svg/960px-Clan_2026.svg.png" tvg-status="live" group-title="Kids",Clan Internacional
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
-#EXTINF:-1 tvg-id="famelack-HMkADRVzF88Xlb" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/CMMedia.svg/960px-CMMedia.svg.png" tvg-status="live" group-title="General",CMM TV
-https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/flavorIds/1_a9gxgxzy,1_v71ryg4b,1_vbfvtjw6,1_obo1bqsx,1_3shk3s5d/a.m3u8
-#EXTINF:-1 tvg-id="Condavision.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/dlrazec.png" tvg-status="live" group-title="Culture",Condavision
+#FTALT:http://168.228.44.241:9999/play/a04j/index.m3u8
+#EXTINF:-1 tvg-id="famelack-uP8JHhgeuz8jLi" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/dlrazec.png" tvg-status="live" group-title="Culture",Condavision
 https://5f71743aa95e4.streamlock.net:1936/Condavision/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="CongresodelosDiputados1.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/3Qxpe72.png" tvg-status="live" group-title="Legislative",Congreso de los Diputados 1
 https://congresodirecto.akamaized.net/hls/live/2038274/canal1/master.m3u8
@@ -205,9 +243,9 @@ https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8
 https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8
 #EXTINF:-1 tvg-id="CrimenHistoria.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/64ddcbb14c5ed80008fad416/colorLogoPNG.png" tvg-status="live" group-title="Documentary",Crimen & Historia
 https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8
-#EXTINF:-1 tvg-id="famelack-cXG1ys411JhMWW" tvg-country="ES" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Crímenes Reales
+#EXTINF:-1 tvg-id="famelack-cXG1ys411JhMWW" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Crímenes Reales
 https://amg01796-amg01796c13-rakuten-gb-6739.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="DejatedeHistoriasTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Vortgm7.png" tvg-status="live" group-title="Entertainment",Dejate de Historias TV
+#EXTINF:-1 tvg-id="famelack-5jFcHwLsd4lnGZ" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Vortgm7.png" tvg-status="live" group-title="Entertainment",Dejate de Historias TV
 https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8
 #EXTINF:-1 tvg-id="famelack-cYGWjqo31Nlvlm" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/QTA40lP.png" tvg-status="live" group-title="General",Diez TV Las Villas
 https://streaming.cloud.innovasur.es/mmj2/index.m3u8
@@ -221,26 +259,36 @@ http://90.163.85.113:8093/stream/51/index.m3u8
 https://nlb2-live.emitstream.com/hls/5f9asjsehd7gmyxsdpzu/master.m3u8
 #EXTINF:-1 tvg-id="El33.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/frKCBTN.png" tvg-status="live" group-title="Culture",El 33
 https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8
-#EXTINF:-1 tvg-id="famelack-pILTgjKOONeKEW" tvg-country="ES" tvg-language="Catalan" tvg-logo="" tvg-status="live" group-title="General",El 33 Originals
+#FTALT:https://directes-tv-int.3catdirectes.cat/live-origin/c33-super3-hls/master.m3u8
+#FTALT:https://directes-tv-cat.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8
+#FTALT:https://directes-tv-cat.3catdirectes.cat/live-origin/c33-super3-hls/master.m3u8
+#EXTINF:-1 tvg-id="famelack-pILTgjKOONeKEW" tvg-country="ES" tvg-language="Catalan" tvg-logo="" tvg-status="live" group-title="Culture",El 33 Originals
 https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8
-#EXTINF:-1 tvg-id="ElConfidencialTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/W2Qqz2F.png" tvg-status="live" group-title="News",El Confidencial TV
+#FTALT:https://directes-tv-int.3catdirectes.cat/live-origin/c33-super3-hls/master.m3u8
+#EXTINF:-1 tvg-id="famelack-Pc6O3fNsES1lLz" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/W2Qqz2F.png" tvg-status="live" group-title="News",El Confidencial TV
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-bmo0niz694whx.m3u8
-#EXTINF:-1 tvg-id="famelack-IgIhtSlDnhWcsL" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/wkxMhxL.png" tvg-status="live" group-title="General",El Futuro En tu Mano
-https://www.youtube-nocookie.com/embed/kLPT0Y1zi4o
+#EXTINF:-1 tvg-id="famelack-IgIhtSlDnhWcsL" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/wkxMhxL.png" tvg-status="live" group-title="Lifestyle",El Futuro En tu Mano
+https://www.youtube-nocookie.com/embed/TwWsVWjzK34
 #EXTINF:-1 tvg-id="ElMueble.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d64983e2-55b1-410b-9599-98a28f7b94ba/Logo_ElMueble_1500x1000_AllWhite_-_Belen_Bruno.png" tvg-status="live" group-title="Lifestyle",El Mueble
 https://jmp2.uk/plu-690dd10a37b131228d76d5b1.m3u8
-#EXTINF:-1 tvg-id="ElPaisTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/JzAzsft.png" tvg-status="live" group-title="News",El Pais TV
+#EXTINF:-1 tvg-id="famelack-CX7ZrXOAokhP7M" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/JzAzsft.png" tvg-status="live" group-title="News",El Pais TV
 https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8
 #EXTINF:-1 tvg-id="famelack-hH4CoV8wpIpgVv" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/93/Eltorotv.png" tvg-status="live" group-title="General",El Toro TV
-https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
+https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8
+#FTALT:https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
+#FTALT:https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8
 #EXTINF:-1 tvg-id="Elche7TV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/tjI0dLx.png" tvg-status="live" group-title="General",Elche 7 TV
 https://elche7tv.gestec-video.com/hls/canal2.m3u8
 #EXTINF:-1 tvg-id="famelack-zUcAH8PhyR9Rfb" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/jc0lUbX.png" tvg-status="live" group-title="General",Emporda TV
 https://video3.lhdserver.es/empordatv2/live.m3u8
 #EXTINF:-1 tvg-id="Esport3.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png" tvg-status="live" group-title="Public",Esport3
 https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
-#EXTINF:-1 tvg-id="famelack-CuPJ7DXi3sDSGh" tvg-country="ES" tvg-language="Catalan" tvg-logo="" tvg-status="live" group-title="General",Esport3 Originals
+#FTALT:https://directes-tv-int.3catdirectes.cat/live-origin/esport3-hls/master.m3u8
+#FTALT:https://directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+#FTALT:https://directes-tv-cat.3catdirectes.cat/live-origin/esport3-hls/master.m3u8
+#EXTINF:-1 tvg-id="famelack-CuPJ7DXi3sDSGh" tvg-country="ES" tvg-language="Catalan" tvg-logo="" tvg-status="live" group-title="Sports",Esport3 Originals
 https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+#FTALT:https://directes-tv-int.3catdirectes.cat/live-origin/esport3-hls/master.m3u8
 #EXTINF:-1 tvg-id="EsteCanalTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/jDT5XFs.jpg" tvg-status="down" group-title="General",Este Canal TV
 http://synclosdragos1.syncsolutions.es:8008/live3/emision/index.m3u8
 #EXTINF:-1 tvg-id="famelack-vBQYI4XuRuNh2P" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/rMAB720.png" tvg-status="live" group-title="General",Estepona Television
@@ -255,17 +303,17 @@ https://cdn1.etbon.eus/etb1/index.m3u8
 https://cdn1.etbon.eus/etb2/index.m3u8
 #EXTINF:-1 tvg-id="famelack-ry2G3plOdgjsxG" tvg-country="ES" tvg-language="Basque" tvg-logo="https://i.imgur.com/bVUEmx9.png" tvg-status="live" group-title="General",ETB Events 1
 https://cdn1.etbon.eus/oc1/index.m3u8
-#EXTINF:-1 tvg-id="famelack-FoK0YKKb6b6lKd" tvg-country="ES" tvg-language="Basque" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Logo_ETB1_On_2026.svg" tvg-status="live" group-title="General",ETB1 On
+#EXTINF:-1 tvg-id="famelack-FoK0YKKb6b6lKd" tvg-country="ES" tvg-language="Basque" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Logo_ETB1_On_2026.svg" tvg-status="live" group-title="Public",ETB1 On
 https://cdn1.etbon.eus/etb1on/index.m3u8
-#EXTINF:-1 tvg-id="famelack-22nYVwA35owdcg" tvg-country="ES" tvg-language="Basque" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Logo_ETB2_On_2026.svg" tvg-status="live" group-title="General",ETB2 On
+#EXTINF:-1 tvg-id="famelack-22nYVwA35owdcg" tvg-country="ES" tvg-language="Basque" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Logo_ETB2_On_2026.svg" tvg-status="live" group-title="Entertainment",ETB2 On
 https://cdn1.etbon.eus/etb2on/index.m3u8
 #EXTINF:-1 tvg-id="etv.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/Waf1SOq.png" tvg-status="live" group-title="General",etv
 https://liveingesta318.cdnmedia.tv/tvetvlive/smil:rtmp01.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-3guFEOaTVKQVbo" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/KvpMbkd.png" tvg-status="live" group-title="General",EWTN Espana
-https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/q6xkg9py/480/chunklist.m3u8
-#EXTINF:-1 tvg-id="FuengirolaTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.ibb.co/D9LGcNf/Patalla-streaming.png" tvg-status="live" group-title="General",Fuengirola TV
+#EXTINF:-1 tvg-id="famelack-3guFEOaTVKQVbo" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/KvpMbkd.png" tvg-status="live" group-title="Religious",EWTN Espana
+https://1211313014.rsc.cdn77.org/1211313014/index.m3u8
+#EXTINF:-1 tvg-id="famelack-cnTtADqcQyOJ0b" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.ibb.co/D9LGcNf/Patalla-streaming.png" tvg-status="live" group-title="General",Fuengirola TV
 https://streaming004.gestec-video.com/hls/FTV.m3u8
-#EXTINF:-1 tvg-id="famelack-Eo1vulLgYuXlO9" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.ibb.co/MpvjCzC/Fuerteventura-tv-service-webtv-488969d1-1.png" tvg-status="live" group-title="General",Fuerteventura TV
+#EXTINF:-1 tvg-id="FuerteventuraTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.ibb.co/MpvjCzC/Fuerteventura-tv-service-webtv-488969d1-1.png" tvg-status="live" group-title="General",Fuerteventura TV
 https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8
 #EXTINF:-1 tvg-id="GaliciaTVAmerica.es" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.imgur.com/s59AaqG.png" tvg-status="live" group-title="General",Galicia TV America
 http://200.59.191.177:8000/play/a0p7/index.m3u8
@@ -273,19 +321,19 @@ http://200.59.191.177:8000/play/a0p7/index.m3u8
 https://crtvg-europa.flumotion.cloud/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-pVAUDpY02IzoVj" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/eaLIJzK.png" tvg-status="live" group-title="General",Goiena Eus
 https://zuzenean.goienamedia.eus/goiena-telebista.m3u8
-#EXTINF:-1 tvg-id="GoierriIrratiTelebista.es" tvg-country="ES" tvg-language="Basque" tvg-logo="https://i.imgur.com/AHOYcAq.png" tvg-status="live" group-title="General",Goierri Irrati Telebista
+#EXTINF:-1 tvg-id="famelack-5zbSFJvaNy5J8A" tvg-country="ES" tvg-language="Basque" tvg-logo="https://i.imgur.com/AHOYcAq.png" tvg-status="live" group-title="General",Goierri Irrati Telebista
 https://streaming.gitb.eus/hls/z.m3u8
 #EXTINF:-1 tvg-id="GuadaTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/YaDNsYN.png" tvg-status="live" group-title="General",Guada TV
 https://cloud.streamingconnect.tv/hls/guadatv/guadatv.m3u8
-#EXTINF:-1 tvg-id="famelack-waVMWHYlkj0xMU" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/HR3G3Ie.png" tvg-status="live" group-title="General",Hamaika Telebista
+#EXTINF:-1 tvg-id="HamaikaTelebista.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/HR3G3Ie.png" tvg-status="live" group-title="Culture",Hamaika Telebista
 https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-RjKOHS1V7q1DJZ" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/VUy8xIG.png" tvg-status="live" group-title="General",Historia
+#EXTINF:-1 tvg-id="famelack-RjKOHS1V7q1DJZ" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/VUy8xIG.png" tvg-status="live" group-title="Entertainment",Historia
 https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 #EXTINF:-1 tvg-id="HistoriaYVida.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/56ZtCA1.png" tvg-status="live" group-title="Documentary",Historia Y Vida
 https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8
-#EXTINF:-1 tvg-id="HuelvaTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/hEnpvKj.png" tvg-status="live" group-title="General",Huelva TV
+#EXTINF:-1 tvg-id="famelack-WGsNHie9IWrVFN" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/hEnpvKj.png" tvg-status="live" group-title="General",Huelva TV
 https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8
-#EXTINF:-1 tvg-id="famelack-c53RhFBvJqM5zG" tvg-country="ES" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Ideas en 5 minutos
+#EXTINF:-1 tvg-id="famelack-c53RhFBvJqM5zG" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Ideas en 5 minutos
 https://soul-5mincraftspa-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ImasTVCiudadReal.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/a9hgTmM.png" tvg-status="live" group-title="General",Imas TV Ciudad Real
 https://secure3.todostreaming.es/live/imastv-livestream.m3u8
@@ -295,35 +343,42 @@ https://interalmeria.tv/directo/live.m3u8
 https://streamingtvi.gestec-video.com/hls/tvixa.m3u8
 #EXTINF:-1 tvg-id="La1.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/La_1_UHD_Logo_2026.svg/960px-La_1_UHD_Logo_2026.svg.png" tvg-status="live" group-title="General",La 1
 https://stream.ads.ottera.tv/playlist.m3u8?app_bundle=[APP_BUNDLE]&avod=1&coppa=0&did=[DEVICE_ID]&dnt=[DNS]&ifa_type=[IFA_TYPE]&ip=[IP]&is_lat=[LMT]&network_id=15619&td=6&ua=[UA]&us_privacy=[US_PRIVACY]
+#FTALT:https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+#FTALT:https://rtvelivestream.rtve.es/rtvesec/la1/la1_main.m3u8
 #EXTINF:-1 tvg-id="La1Canarias.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/La_1_2026.svg/500px-La_1_2026.svg.png" tvg-status="live" group-title="General",La 1 Canarias
 https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main.m3u8
+#FTALT:https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main_dvr.m3u8
 #EXTINF:-1 tvg-id="La1Catalunya.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/La_1_2026.svg/500px-La_1_2026.svg.png" tvg-status="live" group-title="General",La 1 Catalunya
 https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main.m3u8
+#FTALT:https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8
 #EXTINF:-1 tvg-id="La2.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/La_2_2026.svg/500px-La_2_2026.svg.png" tvg-status="live" group-title="General",La 2
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8
+#FTALT:https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
 #EXTINF:-1 tvg-id="La2Canarias.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Logo_La_2_Canarias.png/960px-Logo_La_2_Canarias.png" tvg-status="live" group-title="General",La 2 Canarias
 https://ztnr.rtve.es/ztnr/5468585.m3u8
 #EXTINF:-1 tvg-id="La2Catalunya.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/La_2_Catalunya_2026.svg/960px-La_2_Catalunya_2026.svg.png" tvg-status="live" group-title="General",La 2 Catalunya
 https://ztnr.rtve.es/ztnr/3987218.m3u8
 #EXTINF:-1 tvg-id="famelack-0PUyDm92WwiPWX" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://tbsfibra.es/wp-content/uploads/2022/07/17-8-MEDITERRANEO.png" tvg-status="live" group-title="General",La 8 Mediterraneo
 https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
-#EXTINF:-1 tvg-id="LaSeptima.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8d/La_S%C3%A9ptima_2026_II.svg/revision/latest?cb=20261106050649" tvg-status="live" group-title="General",La Septima
-https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
-#EXTINF:-1 tvg-id="famelack-GHi6V9VFxBsZxp" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Lancelot TV
-https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8
+#EXTINF:-1 tvg-id="famelack-YJGPCExvn226Cg" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8d/La_S%C3%A9ptima_2026_II.svg/revision/latest?cb=20261106050649" tvg-status="live" group-title="General",La Septima
+https://www.youtube-nocookie.com/embed/ErraEILevPE
 #EXTINF:-1 tvg-id="LancelotTVLanzarote.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/RlzVIJP.png" tvg-status="down" group-title="General",Lancelot TV Lanzarote
 https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8
-#EXTINF:-1 tvg-id="famelack-b0E5tyyObiYQ6m" tvg-country="ES" tvg-language="Romanian" tvg-logo="https://i.imgur.com/hBswXYZ.png" tvg-status="live" group-title="General",LiraTV
+#EXTINF:-1 tvg-id="famelack-b0E5tyyObiYQ6m" tvg-country="ES" tvg-language="Romanian" tvg-logo="https://i.imgur.com/hBswXYZ.png" tvg-status="live" group-title="Music",LiraTV
 https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
 #EXTINF:-1 tvg-id="LleidaTelevisio.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/xWY2568.png" tvg-status="live" group-title="General",Lleida Televisio
 https://liveingesta318.cdnmedia.tv/lleidatvlive/smil:live.smil/playlist.m3u8?DVR=
-#EXTINF:-1 tvg-id="famelack-5pxYqZCZE4DObg" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Kr3U3Ub.png" tvg-status="live" group-title="General",Logos TV
+#EXTINF:-1 tvg-id="famelack-5pxYqZCZE4DObg" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Kr3U3Ub.png" tvg-status="live" group-title="Religious",Logos TV
 https://streamer1.streamhost.org/salive/logosH/master.m3u8
-#EXTINF:-1 tvg-id="famelack-aWUdvngHDj9fCb" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Kr3U3Ub.png" tvg-status="live" group-title="General",Logos TV Kids
+#EXTINF:-1 tvg-id="LogosTVKids.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Kr3U3Ub.png" tvg-status="live" group-title="Religious",Logos TV Kids
 https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8
 #EXTINF:-1 tvg-id="LoveThePlanet.es" tvg-country="ES" tvg-language="English" tvg-logo="https://i.imgur.com/RBcD49X.png" tvg-status="live" group-title="Documentary",Love The Planet
 https://amg01821-lovetv-amg01821c8-xumo-us-3443.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-tTaC1IoTJHes6h" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/RzAkP1V.png" tvg-status="live" group-title="General",M95 Television Marbella
+#FTALT:https://amg01821-amg01821c12-rlaxx-gb-10461.playouts.now.amagi.tv/playlist.m3u8
+#FTALT:https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
+#FTALT:https://amg01821-lovetv-amg01821c9-rlaxx-gb-10458.playouts.now.amagi.tv/playlist.m3u8
+#FTALT:https://amg01821-amg01821c11-rlaxx-gb-10459.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-tTaC1IoTJHes6h" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/RzAkP1V.png" tvg-status="live" group-title="News",M95 Television Marbella
 https://limited2.todostreaming.es/live/m95-livestream.m3u8
 #EXTINF:-1 tvg-id="famelack-mLqk6X9SKEkaE7" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/9gOS1ts.png" tvg-status="live" group-title="General",Maestrat TV
 https://stream.maestrat.tv/hls/stream.m3u8
@@ -331,65 +386,65 @@ https://stream.maestrat.tv/hls/stream.m3u8
 https://liveingesta318.cdnmedia.tv/m1tvlive/smil:live.smil/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="famelack-LAxDhZqtmdM26R" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/RH1zLLs.png" tvg-status="live" group-title="General",Mijas 3.40TV
 https://streaming004.gestec-video.com/hls/MIJAS.m3u8
-#EXTINF:-1 tvg-id="MirameTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/LK4pLgT.png" tvg-status="live" group-title="News",Mirame TV
+#EXTINF:-1 tvg-id="famelack-sIYppZgNzekKMh" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/LK4pLgT.png" tvg-status="live" group-title="News",Mirame TV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?live=1&network_id=13696
-#EXTINF:-1 tvg-id="MIXIATV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://www.mixiatv.com/_cdn/brand/mixiatv-app-icon-1024.png" tvg-status="live" group-title="Entertainment",MIXIA TV
+#EXTINF:-1 tvg-id="famelack-JvW52v1uQFfYcr" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://www.mixiatv.com/_cdn/brand/mixiatv-app-icon-1024.png" tvg-status="live" group-title="Entertainment",MIXIA TV
 https://51-170-59-73.sslip.io/tv/mixiatv.m3u8
-#EXTINF:-1 tvg-id="famelack-lMIWUh9FjBPLOx" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/FYcLtqT.png" tvg-status="live" group-title="General",Molahits TV
+#EXTINF:-1 tvg-id="famelack-lMIWUh9FjBPLOx" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/FYcLtqT.png" tvg-status="live" group-title="Music",Molahits TV
 https://ventdelnord.tv:8080/mola/directe.m3u8
-#EXTINF:-1 tvg-id="famelack-lRMrIEjwRowfq6" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Mr. Bean Anime Spain
+#EXTINF:-1 tvg-id="famelack-lRMrIEjwRowfq6" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="Animation",Mr. Bean Anime Spain
 https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Wrgjk0eyRotOl3" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.ibb.co/Swd9NP7n/music-tv-granada.png" tvg-status="live" group-title="General",Music TV Granada
+#EXTINF:-1 tvg-id="famelack-Wrgjk0eyRotOl3" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.ibb.co/Swd9NP7n/music-tv-granada.png" tvg-status="live" group-title="Music",Music TV Granada
 https://cloudvideo.servers10.com:8081/8032/index.m3u8
-#EXTINF:-1 tvg-id="famelack-t7yU2xMXa6gSC9" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/pw4NZK1.png" tvg-status="live" group-title="General",MyTime Movie Network
+#EXTINF:-1 tvg-id="famelack-t7yU2xMXa6gSC9" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/pw4NZK1.png" tvg-status="live" group-title="Movies",MyTime Movie Network
 https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-AbcJxYxf3cyf3H" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Nature Time
+#EXTINF:-1 tvg-id="famelack-AbcJxYxf3cyf3H" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="Documentary",Nature Time
 https://amg00090-amgnaturetimeemea-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-846V8NIrMo8bSl" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",NatureTime
-https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-rW8dm4MTBacJXv" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669895cbac4421ebc5336b4/images/logo_20240130_181524_70.png" tvg-status="live" group-title="General",Negocios TV
-https://streaming013.gestec-video.com/hls/negociostv.m3u8
+#EXTINF:-1 tvg-id="famelack-rW8dm4MTBacJXv" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669895cbac4421ebc5336b4/images/logo_20240130_181524_70.png" tvg-status="live" group-title="Business",Negocios TV
+https://negociostv-negociostv-samsunges.amagi.tv/hls/amagi_hls_data_negociost-negociostv-samsunges/CDN/playlist.m3u8
+#FTALT:https://streaming013.gestec-video.com/hls/negociostv.m3u8
 #EXTINF:-1 tvg-id="Nortevision.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/C5SYw7B.png" tvg-status="down" group-title="News",Nortevision
 http://amaru.dyndns.org:8870/1.m3u8
-#EXTINF:-1 tvg-id="OcioNewsTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://tv.ocionews.com/core/modules/ocionews-tv-platform/assets/channel-logos-cwv/OcioNews-TV-150i.webp?v=20261022" tvg-status="live" group-title="General",OcioNews TV
+#FTALT:http://amaru.dyndns.org:8870/0.m3u8
+#EXTINF:-1 tvg-id="famelack-Xm3k5eMHdl4MnE" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://tv.ocionews.com/core/modules/ocionews-tv-platform/assets/channel-logos-cwv/OcioNews-TV-150i.webp?v=20261022" tvg-status="live" group-title="News",OcioNews TV
 https://stream.ocionews.com/ocionews/index.m3u8
-#EXTINF:-1 tvg-id="OizmendiTelebista.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/qEJsVal.png" tvg-status="live" group-title="Culture",Oizmendi Telebista
+#EXTINF:-1 tvg-id="famelack-ncjLrHya3asM8h" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/qEJsVal.png" tvg-status="live" group-title="Culture",Oizmendi Telebista
 https://zuzenean.oizmendi.eus/hls/z.m3u8
 #EXTINF:-1 tvg-id="OlympicChannel.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/wPQVVtj.png" tvg-status="down" group-title="Sports",Olympic Channel
 https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_32.m3u8
-#EXTINF:-1 tvg-id="famelack-q7nooMvVTTe0YZ" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/mUrZz9O.png" tvg-status="live" group-title="General",Onda 15 TV
-https://cloudvideo.servers10.com:8081/8034/index.m3u8
+#FTALT:https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_1.m3u8
+#FTALT:https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_2.m3u8
 #EXTINF:-1 tvg-id="famelack-9dhga7gK9KijdY" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/kUhFkVF.png" tvg-status="live" group-title="General",Onda Algeciras
 https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8
-#EXTINF:-1 tvg-id="famelack-zLbwRa4421PyhS" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/sOBMnby.png" tvg-status="live" group-title="General",Onda Cadiz
+#EXTINF:-1 tvg-id="OndaCadiz.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/sOBMnby.png" tvg-status="live" group-title="General",Onda Cadiz
 https://ondacadiztv.es:30443/octv/24h/playlist.m3u8
-#EXTINF:-1 tvg-id="OndaMadrid.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Q1YwYsR.png" tvg-status="live" group-title="General",Onda Madrid
+#EXTINF:-1 tvg-id="famelack-toUdA8PtmQx7ve" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Q1YwYsR.png" tvg-status="live" group-title="General",Onda Madrid
 https://live.telemadrid.cross-media.es/6389769037112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzY5MDM3MTEyIn0.mSEPQICNIKBAWWzolDpDk6cERGe7k93rkqQunSc6cG4/playlist-hls.m3u8
-#EXTINF:-1 tvg-id="famelack-w0BuuYkb1LM5NS" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/6HxLUQd.png" tvg-status="live" group-title="General",Onda Valencia TV
+#EXTINF:-1 tvg-id="famelack-w0BuuYkb1LM5NS" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/6HxLUQd.png" tvg-status="live" group-title="Music",Onda Valencia TV
 https://cloudvideo.servers10.com:8081/8116/index.m3u8
 #EXTINF:-1 tvg-id="PenedesTelevisio.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/mNuv3OL.png" tvg-status="live" group-title="General",Penedes Televisio
 https://liveingesta318.cdnmedia.tv/rtvvilafrancalive/smil:live.smil/playlist.m3u8?DVR=
-#EXTINF:-1 tvg-id="Pequeradio.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/BNqZwxS.png" tvg-status="live" group-title="Music",Pequeradio
+#EXTINF:-1 tvg-id="famelack-r4O5xUGbFguCQr" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/BNqZwxS.png" tvg-status="live" group-title="Music",Pequeradio
 https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8
 #EXTINF:-1 tvg-id="PieraTV.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/R4BzwqR.png" tvg-status="down" group-title="General",Piera TV
 http://51.254.47.72:1935/piera/smil:piera.smil/master.m3u8
-#EXTINF:-1 tvg-id="famelack-I0DVGAmN7OWX0l" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/vEzeqHP.png" tvg-status="live" group-title="General",Platzi TV
+#EXTINF:-1 tvg-id="famelack-I0DVGAmN7OWX0l" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/vEzeqHP.png" tvg-status="live" group-title="Education",Platzi TV
 https://mdstrm.com/live-stream-playlist/629a63ae8df27c082901f78b.m3u8
-#EXTINF:-1 tvg-id="famelack-MBXc78WctcBqtJ" tvg-country="ES" tvg-language="English" tvg-logo="https://i.imgur.com/LQB6G3s.jpg" tvg-status="live" group-title="General",POP World TV
+#EXTINF:-1 tvg-id="famelack-MBXc78WctcBqtJ" tvg-country="ES" tvg-language="English" tvg-logo="https://i.imgur.com/LQB6G3s.jpg" tvg-status="live" group-title="Music",POP World TV
 https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
-#EXTINF:-1 tvg-id="PopularTVCantabria.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/amgBFmH.png" tvg-status="live" group-title="General",Popular TV Cantabria
+#EXTINF:-1 tvg-id="famelack-e87Mggpp6aMGnf" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/amgBFmH.png" tvg-status="live" group-title="General",Popular TV Cantabria
 https://limited12.todostreaming.es/live/ptvcantabria-livestream.m3u8
 #EXTINF:-1 tvg-id="PopularTVMurcia.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/jFg9dGO.png" tvg-status="live" group-title="General",Popular TV Murcia
 https://cloud.fastchannel.es/mic/manifiest/populartvrm.m3u8
-#EXTINF:-1 tvg-id="PTVCordoba.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/X3eIdVf.png" tvg-status="down" group-title="General",PTV Cordoba
+#EXTINF:-1 tvg-id="famelack-L0dEIQTJzvEZO6" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/X3eIdVf.png" tvg-status="live" group-title="General",PTV Cordoba
 https://streamer.zapitv.com/PTV_CORDOBA/index.m3u8
-#EXTINF:-1 tvg-id="PTVGranada.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/eOcAakM.png" tvg-status="down" group-title="General",PTV Granada
+#EXTINF:-1 tvg-id="famelack-wyi6TV1fm0mxaX" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/eOcAakM.png" tvg-status="live" group-title="General",PTV Granada
 https://streamer.zapitv.com/PTV-granada/index.m3u8
-#EXTINF:-1 tvg-id="PTVLinares.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/IqChsLQ.png" tvg-status="down" group-title="General",PTV Linares
+#EXTINF:-1 tvg-id="famelack-6Cliy0YRCsxozG" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/IqChsLQ.png" tvg-status="live" group-title="General",PTV Linares
 https://streamer.zapitv.com/ptv-linarez/index.m3u8
-#EXTINF:-1 tvg-id="PTVMalaga.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/4eZYIX1.png" tvg-status="down" group-title="General",PTV Malaga
+#EXTINF:-1 tvg-id="famelack-awdi4zyBaZyzdT" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/4eZYIX1.png" tvg-status="live" group-title="General",PTV Malaga
 https://streamer.zapitv.com/PTV-malaga/index.m3u8
-#EXTINF:-1 tvg-id="PTVSevilla.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/EcinFGu.png" tvg-status="down" group-title="General",PTV Sevilla
+#EXTINF:-1 tvg-id="famelack-dZdJcGwwUlFFBA" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/EcinFGu.png" tvg-status="live" group-title="General",PTV Sevilla
 https://streamer.zapitv.com/PTV_sevilla/index.m3u8
 #EXTINF:-1 tvg-id="famelack-MUGH45wnKxFBS7" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/i9tsnhD.png" tvg-status="live" group-title="General",Punt 3
 https://bit.controlstreams.com:5443/LiveApp/streams/punt3.m3u8
@@ -397,61 +452,65 @@ https://bit.controlstreams.com:5443/LiveApp/streams/punt3.m3u8
 https://rtvelivestream.rtve.es/rtvesec/rne/rne3_main.m3u8
 #EXTINF:-1 tvg-id="RadioBocairentTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/MzUQtrl.png" tvg-status="live" group-title="General",Radio Bocairent TV
 http://185.81.77.4/BocairentTV/index.m3u8
-#EXTINF:-1 tvg-id="famelack-79RGODupZW3p8n" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/cdpbkSo.png" tvg-status="live" group-title="General",Radio Carnaval TV
+#EXTINF:-1 tvg-id="famelack-79RGODupZW3p8n" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/cdpbkSo.png" tvg-status="live" group-title="Entertainment",Radio Carnaval TV
 https://eu1.servers10.com:8081/8116/index.m3u8
 #EXTINF:-1 tvg-id="famelack-5yu8uNtNIpaTKc" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/o9Ro8TR.png" tvg-status="live" group-title="General",Radio Television Marbella
 https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8
-#EXTINF:-1 tvg-id="famelack-cWeIWfx3JTfA50" tvg-country="ES" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Rakuten TV Crime Series Spain
-https://4ac0fe739f05408abf89ce151aced344.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6220/master.m3u8
-#EXTINF:-1 tvg-id="famelack-duHgjkhG7rfbm4" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Rakuten TV Family Movies Spain
-https://b0d59c8c98974e708e5ccb9a27cdfdfc.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6205/master.m3u8
-#EXTINF:-1 tvg-id="famelack-6Fk85FNF4cdSWr" tvg-country="ES" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Rakuten TV Sci-Fi Spain
-https://sci-fi-rakuten-tv-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6740/master.m3u8
-#EXTINF:-1 tvg-id="famelack-yoWnDlFSJLbaIM" tvg-country="ES" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Rakuten TV Thrillers Spain
-https://thriller-rakuten-tv-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6480/master.m3u8
-#EXTINF:-1 tvg-id="famelack-0LyDCyOi0Q8ryz" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/5pMo7dL.png" tvg-status="live" group-title="General",Real Madrid TV
-https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+#EXTINF:-1 tvg-id="RealMadridTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/5pMo7dL.png" tvg-status="live" group-title="Sports",Real Madrid TV
+http://90.163.85.113:8093/stream/26/index.m3u8
+#FTALT:https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 #EXTINF:-1 tvg-id="RealMadridTVEnglish.es" tvg-country="ES" tvg-language="English" tvg-logo="https://i.imgur.com/5pMo7dL.png" tvg-status="live" group-title="Sports",Real Madrid TV English
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
-#EXTINF:-1 tvg-id="famelack-MGZU6AQGCifgRA" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Red Bull TV ES
+#FTALT:http://88.212.15.50/live/real_madrid_tv/index.m3u8
+#FTALT:https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
+#EXTINF:-1 tvg-id="famelack-MGZU6AQGCifgRA" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="Outdoor",Red Bull TV ES
 https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-42SWFNRsXHqWLV" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/mPvSubP.png" tvg-status="live" group-title="General",Ribera TV
 https://common01.todostreaming.es/live/ribera-livestream.m3u8
 #EXTINF:-1 tvg-id="RNEparatodos.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.ibb.co/dsgrWTP8/fast-rneaudioparatodos-nac.png" tvg-status="live" group-title="General",RNE para todos
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
-#EXTINF:-1 tvg-id="famelack-yMTjCVwIgtqXb8" tvg-country="ES" tvg-language="Romanian" tvg-logo="https://i.imgur.com/0TDnVQ4.png" tvg-status="live" group-title="General",ROTV Valencia
+#EXTINF:-1 tvg-id="famelack-yMTjCVwIgtqXb8" tvg-country="ES" tvg-language="Romanian" tvg-logo="https://i.imgur.com/0TDnVQ4.png" tvg-status="live" group-title="Entertainment",ROTV Valencia
 https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
 #EXTINF:-1 tvg-id="RTVManilva.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/zKgrnXx.png" tvg-status="live" group-title="General",RTV Manilva
 https://stream.castr.com/627a72d21914543be01c1720/live_e2ae1780dc2a11eca660b7b17b7952a5/index.m3u8
-#EXTINF:-1 tvg-id="famelack-69wABBZ5acLQs0" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/EqUfEAh.png" tvg-status="live" group-title="General",RTV Vida
+#EXTINF:-1 tvg-id="famelack-69wABBZ5acLQs0" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/EqUfEAh.png" tvg-status="live" group-title="Music",RTV Vida
 https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8
 #EXTINF:-1 tvg-id="RTVCCardedeu.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/rrCJyza.png" tvg-status="live" group-title="General",RTVC Cardedeu
 https://liveingesta118.cdnmedia.tv/cardedeutvlive/smil:live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-yXziQZQWkEuojb" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",RTVE Noticias 24H
+#EXTINF:-1 tvg-id="famelack-yXziQZQWkEuojb" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="News",RTVE Noticias 24H
 https://www.youtube-nocookie.com/embed/b4tE5aKhtlg
+#EXTINF:-1 tvg-id="famelack-pt5nUvn7BmOA8L" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Sal Television
+https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SalTelevisionCadiz.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/7ewYJ4Y.jpg" tvg-status="live" group-title="General",Sal Television Cadiz
 https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-a0iZb4tYbH9r9K" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/rbJrmPw.png" tvg-status="live" group-title="General",Sol Musica
+#EXTINF:-1 tvg-id="famelack-a0iZb4tYbH9r9K" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/rbJrmPw.png" tvg-status="live" group-title="Music",Sol Musica
 https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
-#EXTINF:-1 tvg-id="famelack-TAur6WI03rCzWr" tvg-country="ES" tvg-language="English" tvg-logo="https://lh3.googleusercontent.com/p/AF1QipNaX6JUYdDuKJ1A8HJqNGG5w0xtct-K_2h5X_3C=s680-w680-h510-rw" tvg-status="live" group-title="General",SpektraTV
+#EXTINF:-1 tvg-id="famelack-TAur6WI03rCzWr" tvg-country="ES" tvg-language="English" tvg-logo="https://lh3.googleusercontent.com/p/AF1QipNaX6JUYdDuKJ1A8HJqNGG5w0xtct-K_2h5X_3C=s680-w680-h510-rw" tvg-status="live" group-title="Music",SpektraTV
 https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
-#EXTINF:-1 tvg-id="Squirrel.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Squirrel_TV_logo.svg/960px-Squirrel_TV_logo.svg.png" tvg-status="live" group-title="Movies",Squirrel
+#EXTINF:-1 tvg-id="famelack-xcwWLcxQLXFJjD" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Squirrel_TV_logo.svg/960px-Squirrel_TV_logo.svg.png" tvg-status="live" group-title="Series",Squirrel
 https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
-#EXTINF:-1 tvg-id="Squirrel2.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Nuevo_Logo_de_Squirrel_2_en_2026.svg/960px-Nuevo_Logo_de_Squirrel_2_en_2026.svg.png" tvg-status="live" group-title="Series",Squirrel 2
+#EXTINF:-1 tvg-id="famelack-yQz2doBLXa1RUy" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Nuevo_Logo_de_Squirrel_2_en_2026.svg/960px-Nuevo_Logo_de_Squirrel_2_en_2026.svg.png" tvg-status="live" group-title="Series",Squirrel 2
 https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
-#EXTINF:-1 tvg-id="StorieCriminali.es" tvg-country="ES" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/66177d18c8311c0008d077d0/colorLogoPNG.png" tvg-status="live" group-title="Documentary",Storie Criminali
+#EXTINF:-1 tvg-id="StorieCriminali.es" tvg-country="ES" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/66177d18c8311c0008d077d0/colorLogoPNG.png" tvg-status="down" group-title="Documentary",Storie Criminali
 https://jmp2.uk/plu-66177d18c8311c0008d077d0.m3u8
 #EXTINF:-1 tvg-id="SX3.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SX3_logo.svg/960px-SX3_logo.svg.png" tvg-status="down" group-title="Animation",SX3
 https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8
+#FTALT:https://directes-tv-cat.3catdirectes.cat/live-origin/super3-hls/master.m3u8
+#FTALT:https://directes-tv-es.3catdirectes.cat/live-content/super3-hls/master.m3u8
+#FTALT:https://directes-tv-es.3catdirectes.cat/live-origin/super3-hls/master.m3u8
+#EXTINF:-1 tvg-id="famelack-vDun3PAY1zC641" tvg-country="ES" tvg-language="Catalan" tvg-logo="" tvg-status="live" group-title="General",Tac12
+https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Tac12CampdeTarragona.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/XHOVbSu.png" tvg-status="live" group-title="General",Tac12 Camp de Tarragona
 https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Gwo0Rl1MzhMfE6" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Taroteame
+#EXTINF:-1 tvg-id="Taroteame.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="Religious",Taroteame
 https://5d2733224ac48.streamlock.net/taroteame/tarot_web/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-whwil7KthXJUyX" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/oGvsUH9.png" tvg-status="live" group-title="General",TBN Espana
+#EXTINF:-1 tvg-id="famelack-whwil7KthXJUyX" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/oGvsUH9.png" tvg-status="live" group-title="Religious",TBN Espana
 https://edge.xn--tbnespaa-j3a.es/LiveApp/streams/tbnlive.m3u8
+#EXTINF:-1 tvg-id="famelack-b24A1jV7k128FA" tvg-country="ES" tvg-language="Catalan" tvg-logo="" tvg-status="live" group-title="General",TEF
+https://tef.servertv.online:3268/live/teflive.m3u8
 #EXTINF:-1 tvg-id="TEFEivissaiFormentera.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/WVVIDoA.png" tvg-status="live" group-title="General",TEF Eivissa i Formentera
 https://tef.servertv.online:3268/live/teflive.m3u8
-#EXTINF:-1 tvg-id="famelack-npuSZcJKB3d3IY" tvg-country="ES" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Tele 7
+#EXTINF:-1 tvg-id="famelack-npuSZcJKB3d3IY" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Tele 7
 https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Tele7Bizkaia.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/JcuV9ZE.png" tvg-status="live" group-title="General",Tele 7 Bizkaia
 https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8
@@ -467,13 +526,14 @@ https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
 https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
 #EXTINF:-1 tvg-id="famelack-OCqHc7o6n9rjm2" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/960px-TeleMadrid.svg.png" tvg-status="live" group-title="General",Telemadrid
 https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8
+#FTALT:https://www.youtube-nocookie.com/embed/bgS8UpM92HI
 #EXTINF:-1 tvg-id="TelemadridINT.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/TeleMadrid_INT_Logo.jpg/960px-TeleMadrid_INT_Logo.jpg" tvg-status="down" group-title="General",Telemadrid INT
 https://live.telemadrid.cross-media.es/6389768804112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzY4ODA0MTEyIn0.BFiWvnDeEhA-nK2xb_GTgSA9SW3E72vcdXuGHYkLx2U/playlist-hls.m3u8
-#EXTINF:-1 tvg-id="Telemino.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/8hWehAQ.png" tvg-status="live" group-title="General",Telemino
+#EXTINF:-1 tvg-id="famelack-1oh5FmsQbcK3tI" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.imgur.com/8hWehAQ.png" tvg-status="live" group-title="General",Telemino
 https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Telemotril.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/4nspLHb.png" tvg-status="live" group-title="General",Telemotril
+#EXTINF:-1 tvg-id="famelack-1nQKxr4bzoAoiY" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/4nspLHb.png" tvg-status="live" group-title="General",Telemotril
 https://video.telemotril.com/telemotril-channel-1/index.m3u8
-#EXTINF:-1 tvg-id="Teleonuba.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/cHMfmO7.png" tvg-status="live" group-title="General",Teleonuba
+#EXTINF:-1 tvg-id="famelack-mmHCqriRs6IHwz" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/cHMfmO7.png" tvg-status="live" group-title="General",Teleonuba
 https://5f71743aa95e4.streamlock.net:1936/Teleonuba/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleRibera.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://pbs.twimg.com/profile_images/780539549239902208/g2MfVVuY_400x400.jpg" tvg-status="down" group-title="General",TeleRibera
 https://video1.lhdserver.es/teleribera/live.m3u8
@@ -483,29 +543,34 @@ https://cloud.fastchannel.es/mic/manifiest/hls/televigo/televigo.m3u8
 https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8
 #EXTINF:-1 tvg-id="famelack-TTsAtcrhqlVNNS" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://rtvc.es/archivos/2020/03/logo-mobilretina.png" tvg-status="live" group-title="General",Television Canaria
 https://d1oyt3v08gcy18.cloudfront.net/index-events.m3u8
+#FTALT:https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-RlnmDgh5EEksVR" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://rtvc.es/archivos/2020/03/logo-mobilretina.png" tvg-status="live" group-title="General",TELEVISIÓN Canaria
 https://www.youtube-nocookie.com/embed/DByMAYdYEmc
-#EXTINF:-1 tvg-id="famelack-bscWJz6fIdnFNN" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/6QVHKPw.png" tvg-status="live" group-title="General",Television Consciente
+#EXTINF:-1 tvg-id="famelack-bscWJz6fIdnFNN" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/6QVHKPw.png" tvg-status="live" group-title="Religious",Television Consciente
 https://cdn318.fractalmedia.es/318/live/hls/tvc/master.m3u8
 #EXTINF:-1 tvg-id="TelevisiondeSanVicente.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/oLnrf0d.png" tvg-status="down" group-title="General",Television de San Vicente
 https://emision.arpamedia.es:4343/hls/tvsanvicenteweb.m3u8
-#EXTINF:-1 tvg-id="TenerifePlusTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://www.tenerifeplus.tv/assets/logo/tfplus.svg" tvg-status="live" group-title="General",Tenerife Plus TV
+#EXTINF:-1 tvg-id="famelack-OegVU3F3pAwMNh" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://www.tenerifeplus.tv/assets/logo/tfplus.svg" tvg-status="live" group-title="General",Tenerife Plus TV
 https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
-#EXTINF:-1 tvg-id="famelack-KtWdn3QueOpj9h" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://tvomix.com/Logos/Titotv.png" tvg-status="live" group-title="General",Tito TV
+#EXTINF:-1 tvg-id="famelack-KtWdn3QueOpj9h" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://tvomix.com/Logos/Titotv.png" tvg-status="live" group-title="Music",Tito TV
 https://cloud.tvomix.com/TITOTV/index.m3u8
 #EXTINF:-1 tvg-id="TodoNovelas.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/NuYwGok.png" tvg-status="live" group-title="Series",Todo Novelas
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
-#EXTINF:-1 tvg-id="famelack-QsRWuP3lWImATu" tvg-country="ES" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",TOP Barça Spain
+#FTALT:https://amg00711-zylo-amg00711c3-rakuten-es-5794.playouts.now.amagi.tv/playlist/amg00711-zylofast-frecuencianovelas-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-QsRWuP3lWImATu" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",TOP Barça Spain
 https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-JpdLc3sAhI1IUC" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",Torrevision
+https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TorrevisionAlhaurindelaTorre.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/3Kb01OO.png" tvg-status="live" group-title="General",Torrevision Alhaurin de la Torre
 https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Trailers.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/RwZ1hCN.png" tvg-status="live" group-title="News",Trailers
 https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-tAsFFtQNNY2ssU" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Trece.svg/960px-Trece.svg.png" tvg-status="live" group-title="General",Trece
-https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TuyaLaJandaTelevision.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://tuyatv.com/wp-content/uploads/2023/11/Tuya-TV-La-Janda-en-directo-Online-1-400x225.png" tvg-status="live" group-title="General",Tuya La Janda Television
+#EXTINF:-1 tvg-id="famelack-tAsFFtQNNY2ssU" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Trece.svg/960px-Trece.svg.png" tvg-status="live" group-title="Religious",Trece
+https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
+#FTALT:https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-TuiPLEkyzPeFgD" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://tuyatv.com/wp-content/uploads/2023/11/Tuya-TV-La-Janda-en-directo-Online-1-400x225.png" tvg-status="live" group-title="General",Tuya La Janda Television
 https://nimble.tuyapro.es/app/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TVAlmassora.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/syeJXGh.png" tvg-status="live" group-title="General",TV Almassora
+#EXTINF:-1 tvg-id="famelack-tJnnR1sDEnmxAh" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/syeJXGh.png" tvg-status="live" group-title="General",TV Almassora
 https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8
 #EXTINF:-1 tvg-id="famelack-eHijSwcOOuzyYg" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/vLpm8tN.png" tvg-status="live" group-title="General",TV BRICS Spanish
 https://espbrics.mediacdn.ru/cdn/brics/spanish/playlist.m3u8
@@ -517,37 +582,46 @@ https://liveingesta318.cdnmedia.tv/tvhospitaletlive/smil:tvhospitalet.smil/playl
 https://ingest1-video.streaming-pro.com/canaltaronja/sabadell/playlist.m3u8
 #EXTINF:-1 tvg-id="TV3.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/TV3.svg/960px-TV3.svg.png" tvg-status="down" group-title="General",TV3
 https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8
+#FTALT:https://directes-tv-cat.3catdirectes.cat/live-origin/tv3-hls/master.m3u8
 #EXTINF:-1 tvg-id="TV3CAT.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/TV3CAT.svg/960px-TV3CAT.svg.png" tvg-status="down" group-title="General",TV3CAT
 https://directes3-tv-es.3catdirectes.cat/live-content/tvc-hls/master.m3u8
+#FTALT:https://directes-tv-es.3catdirectes.cat/live-origin/tvc-hls/master.m3u8
 #EXTINF:-1 tvg-id="TV4LaVall.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/NqjFVHp.png" tvg-status="live" group-title="General",TV4 La Vall
 https://valldeuxo.gestec-video.com/hls/lavall.m3u8
 #EXTINF:-1 tvg-id="TVA.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/aobkgrS.png" tvg-status="live" group-title="General",TVA
 https://streaming007.gestec-video.com/hls/artequatreTVA.m3u8
 #EXTINF:-1 tvg-id="TVEInternacionalAmerica.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/TVE.svg/960px-TVE.svg.png" tvg-status="live" group-title="General",TVE Internacional America
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
+#FTALT:http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a
+#FTALT:https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8
 #EXTINF:-1 tvg-id="TVEInternacionalAsiaOceania.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/TVE.svg/960px-TVE.svg.png" tvg-status="live" group-title="General",TVE Internacional Asia-Oceania
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_1080.m3u8
+#FTALT:https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_576.m3u8
 #EXTINF:-1 tvg-id="TVEInternacionalEurope.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/TVE.svg/960px-TVE.svg.png" tvg-status="live" group-title="General",TVE Internacional Europe
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8
-#EXTINF:-1 tvg-id="famelack-41ap4CgxZB4KsE" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Star_TVE_2026.svg/960px-Star_TVE_2026.svg.png" tvg-status="live" group-title="General",TVE Star
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
-#EXTINF:-1 tvg-id="TVGCativos.es" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.imgur.com/rS9i9RL.png" tvg-status="live" group-title="Kids",TVG Cativos
+#FTALT:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8
+#FTALT:https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_576.m3u8
+#EXTINF:-1 tvg-id="famelack-41ap4CgxZB4KsE" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Star_TVE_2026.svg/960px-Star_TVE_2026.svg.png" tvg-status="live" group-title="Series",TVE Star
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8
+#FTALT:https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
+#FTALT:https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
+#EXTINF:-1 tvg-id="famelack-2D3mvKU83H0BcS" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.imgur.com/rS9i9RL.png" tvg-status="live" group-title="Kids",TVG Cativos
 https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVGInfantil.es" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.imgur.com/brsE5Ow.png" tvg-status="live" group-title="Kids",TVG Infantil
+#EXTINF:-1 tvg-id="famelack-f005yhH6B7BU9h" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.imgur.com/brsE5Ow.png" tvg-status="live" group-title="Kids",TVG Infantil
 https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVGMiraRadioGalega.es" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.imgur.com/dvkzH8n.png" tvg-status="live" group-title="General",TVG Mira Radio Galega
+#EXTINF:-1 tvg-id="famelack-VeYlG30XlIsnoQ" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.imgur.com/dvkzH8n.png" tvg-status="live" group-title="General",TVG Mira Radio Galega
 https://crtvg-mirarg-schlive.flumotion.cloud/crtvglive/smil:channel1PRG.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVGMocinos.es" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.imgur.com/rS9i9RL.png" tvg-status="live" group-title="Kids",TVG Mocinos
+#EXTINF:-1 tvg-id="famelack-I3jUy3oDUIauWJ" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.imgur.com/rS9i9RL.png" tvg-status="live" group-title="Kids",TVG Mocinos
 https://crtvg-xabarinr3-schlive.flumotion.cloud/crtvglive/smil:channel8PRG.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVGPequerrechos.es" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.imgur.com/rS9i9RL.png" tvg-status="live" group-title="Kids",TVG Pequerrechos
+#EXTINF:-1 tvg-id="famelack-bOTfsbySIujWPT" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.imgur.com/rS9i9RL.png" tvg-status="live" group-title="Kids",TVG Pequerrechos
 https://crtvg-xabarinr1-schlive.flumotion.cloud/crtvglive/smil:channel6PRG.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVG2.es" tvg-country="ES" tvg-language="Galician" tvg-logo="https://i.imgur.com/yFy6gxg.png" tvg-status="live" group-title="General",TVG2
 https://crtvg-tvg2.flumotion.cloud/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMCordoba.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/jN5k8Ob.png" tvg-status="down" group-title="General",TVM Cordoba
 http://teledifusion.tv/cordoba/cordobalive/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-ofMevJFkJJi256" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://tvomix.com/Logos/Tvojesus.png" tvg-status="live" group-title="General",TVO Jesus
+#EXTINF:-1 tvg-id="famelack-ofMevJFkJJi256" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://tvomix.com/Logos/Tvojesus.png" tvg-status="live" group-title="Religious",TVO Jesus
 https://cloud.tvomix.com/TVOJESUS/index.m3u8
-#EXTINF:-1 tvg-id="famelack-gyVcJ1bLnu4kuk" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://ugc.production.linktr.ee/7ef61237-c46d-456b-afe3-a42ef49a979e_Mejorado2.png" tvg-status="live" group-title="General",TVOMIX
+#EXTINF:-1 tvg-id="TVOMIX.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://ugc.production.linktr.ee/7ef61237-c46d-456b-afe3-a42ef49a979e_Mejorado2.png" tvg-status="live" group-title="Music",TVOMIX
 https://cloud.tvomix.com/TVOMIX/index.m3u8
 #EXTINF:-1 tvg-id="TVRLaRioja.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png" tvg-status="live" group-title="General",TVR La Rioja
 https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8
@@ -555,15 +629,15 @@ https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8
 https://eu1.servers10.com:8081/8166/index.m3u8
 #EXTINF:-1 tvg-id="UneVinalopo.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/WpGR7RQ.png" tvg-status="live" group-title="General",Une Vinalopo
 https://streamingtvi.gestec-video.com/hls/unesd.m3u8
-#EXTINF:-1 tvg-id="UniversTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/EW2bfix.png" tvg-status="live" group-title="Entertainment",Univers TV
+#EXTINF:-1 tvg-id="famelack-2uGXU96QMW7Acl" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/EW2bfix.png" tvg-status="live" group-title="Entertainment",Univers TV
 https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-6lhNwfN4k1Lr3T" tvg-country="ES" tvg-language="Basque" tvg-logo="https://i.imgur.com/V23bltn.png" tvg-status="live" group-title="General",Urola Telebista
 https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-IKMYFInzhM8nN6" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/6sUkVOd.png" tvg-status="live" group-title="General",Ventdelnord TV
 https://ventdelnord.tv:8080/hls/directe.m3u8
-#EXTINF:-1 tvg-id="famelack-Hw4gcMWFqlE6Dv" tvg-country="ES" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Vevo Pop Spain
+#EXTINF:-1 tvg-id="famelack-Hw4gcMWFqlE6Dv" tvg-country="ES" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Vevo Pop Spain
 https://amg00056-amg00056c10-rakuten-es-3242.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="VinxTV.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/6EGV2eo.png" tvg-status="live" group-title="Sports",Vinx TV
+#EXTINF:-1 tvg-id="famelack-soL3KkiQkZCz10" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/6EGV2eo.png" tvg-status="live" group-title="Sports",Vinx TV
 https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
 #EXTINF:-1 tvg-id="famelack-RcONvYz7opBaln" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/TB1wMQ7.jpg" tvg-status="live" group-title="General",Vision 6 TV
 https://streaming.proceso.info:8888/vision6-web/stream.m3u8
@@ -573,11 +647,11 @@ https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8
 https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8
 #EXTINF:-1 tvg-id="VoyagesSaveurs.es" tvg-country="ES" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_1749650211442.png" tvg-status="live" group-title="Travel",Voyages & Saveurs
 https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
-#EXTINF:-1 tvg-id="XaloaTelebista.es" tvg-country="ES" tvg-language="Basque" tvg-logo="https://i.imgur.com/buitZQD.png" tvg-status="live" group-title="General",Xaloa Telebista
+#EXTINF:-1 tvg-id="famelack-svQH6mZLcft5Hd" tvg-country="ES" tvg-language="Basque" tvg-logo="https://i.imgur.com/buitZQD.png" tvg-status="live" group-title="General",Xaloa Telebista
 https://streaming.mediacast.pro/live/xaloa/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-IQrnnNNldjOCl4" tvg-country="ES" tvg-language="English" tvg-logo="https://i.imgur.com/1m7kDmc.png" tvg-status="live" group-title="General",XPTV US
+#EXTINF:-1 tvg-id="famelack-IQrnnNNldjOCl4" tvg-country="ES" tvg-language="English" tvg-logo="https://i.imgur.com/1m7kDmc.png" tvg-status="live" group-title="Series",XPTV US
 https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
-#EXTINF:-1 tvg-id="famelack-OyFemiSp7sx4JI" tvg-country="ES" tvg-language="English" tvg-logo="https://i.imgur.com/Ty7GkoN.png" tvg-status="live" group-title="General",XPTV1
+#EXTINF:-1 tvg-id="famelack-OyFemiSp7sx4JI" tvg-country="ES" tvg-language="English" tvg-logo="https://i.imgur.com/Ty7GkoN.png" tvg-status="live" group-title="Music",XPTV1
 https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
-#EXTINF:-1 tvg-id="famelack-XhN7WumhsQidL3" tvg-country="ES" tvg-language="English" tvg-logo="https://i.imgur.com/74Z8ATB.png" tvg-status="live" group-title="General",XPTV2
+#EXTINF:-1 tvg-id="famelack-XhN7WumhsQidL3" tvg-country="ES" tvg-language="English" tvg-logo="https://i.imgur.com/74Z8ATB.png" tvg-status="live" group-title="Entertainment",XPTV2
 https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8

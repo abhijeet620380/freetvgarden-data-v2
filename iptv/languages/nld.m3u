@@ -17,19 +17,22 @@ https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protoc
 https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8
 #EXTINF:-1 tvg-id="BalchiTV.aw" tvg-country="AW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/XlCaZvF.png" tvg-status="live" group-title="Culture",Balchi TV
 https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-gxLdnwNNr7kDXq" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/egK33Dj.png" tvg-status="live" group-title="General",BEATTV
+#FTALT:https://rtmpcontrol.com:1936/balchitv/balchitv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-gxLdnwNNr7kDXq" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/egK33Dj.png" tvg-status="live" group-title="Entertainment",BEATTV
 https://tv.beatfm.nl/live.m3u8
 #EXTINF:-1 tvg-id="BNRNieuwsradio.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/d0KLwkj.png" tvg-status="live" group-title="General",BNR Nieuwsradio
 https://bnr-cache-cdp.triple-it.nl/studio/index.m3u8
-#EXTINF:-1 tvg-id="famelack-bYTvtLA2rlhnbu" tvg-country="BQ" tvg-language="Dutch" tvg-logo="https://i.ibb.co/rG8pHh9/bonaire-tv-logo-596x150.png" tvg-status="live" group-title="General",Bonaire.tv
+#EXTINF:-1 tvg-id="famelack-bYTvtLA2rlhnbu" tvg-country="BQ" tvg-language="Dutch" tvg-logo="https://i.ibb.co/rG8pHh9/bonaire-tv-logo-596x150.png" tvg-status="live" group-title="Culture",Bonaire.tv
 https://media.streambrothers.com:1936/8506/8506/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-82MILM604jQBn0" tvg-country="CW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/7cVkllH.png" tvg-status="live" group-title="General",Bonce TV
+#FTALT:https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8
+#EXTINF:-1 tvg-id="BonceTV.cw" tvg-country="CW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/7cVkllH.png" tvg-status="live" group-title="Entertainment",Bonce TV
 https://seswa.bonce.tv/hls/bonceswa.m3u8
 #EXTINF:-1 tvg-id="BR6TV.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/NKtAiXu.png" tvg-status="down" group-title="General",BR6 TV
 https://58c04fb1d143f.streamlock.net/slob/slob/playlist.m3u8
 #EXTINF:-1 tvg-id="BVN.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/BVN_logo.svg/960px-BVN_logo.svg.png" tvg-status="live" group-title="General",BVN
 http://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L2/c0620faf/27ea2088.isml/.mpd
-#EXTINF:-1 tvg-id="famelack-0GurOYtRVIgtSZ" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://pbs.twimg.com/profile_images/1268129322730127364/OJlQBZpS_400x400.jpg" tvg-status="live" group-title="General",Dance Television
+#FTALT:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bvn/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-0GurOYtRVIgtSZ" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://pbs.twimg.com/profile_images/1268129322730127364/OJlQBZpS_400x400.jpg" tvg-status="live" group-title="Music",Dance Television
 https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
 #EXTINF:-1 tvg-id="DeepHouseDistrict.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/IV2Qvc0.png" tvg-status="down" group-title="Music",Deep House District
 https://eu-nl-012.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
@@ -37,11 +40,12 @@ https://eu-nl-012.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
 http://wowza5.video-streams.nl:1935/denhaag/denhaag/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-uOcj7SNsYLGnvO" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/fGAaBAs.png" tvg-status="live" group-title="General",Dit is Helmond
 https://ms2.mx-cd.net/tv/228-1864150/Omroep_Helmond.smil/playlist.m3u8
+#FTALT:https://ms2.mx-cd.net/tv/Omroep_Helmond.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="FeelGoodTV.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/qvs1BKr.png" tvg-status="down" group-title="General",Feel Good TV
 https://58c04fb1d143f.streamlock.net/feel_good_radio_1/feel_good_radio_1/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-qCNy2ojifNspg9" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/7SLYEMG.png" tvg-status="live" group-title="General",FomixTV
+#EXTINF:-1 tvg-id="famelack-qCNy2ojifNspg9" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/7SLYEMG.png" tvg-status="live" group-title="Music",FomixTV
 https://stream.fomixmedia.nl/FomixTV/video.m3u8
-#EXTINF:-1 tvg-id="famelack-A3vCuoFXBOegkR" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/LwEHfjD.png" tvg-status="live" group-title="General",Gigant FM
+#EXTINF:-1 tvg-id="famelack-A3vCuoFXBOegkR" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/LwEHfjD.png" tvg-status="live" group-title="Music",Gigant FM
 https://video.uitzending.tv:19360/gigantfm/gigantfm.m3u8
 #EXTINF:-1 tvg-id="famelack-UX0UsvdjEFFpay" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/xyOVVZ0.png" tvg-status="live" group-title="General",Haarlem105 TV
 https://d2qm50imcbcfqx.cloudfront.net/nlpo/clr-nlpo/haarlem105/index.m3u8
@@ -49,13 +53,16 @@ https://d2qm50imcbcfqx.cloudfront.net/nlpo/clr-nlpo/haarlem105/index.m3u8
 https://dpg-eventstreams.akamaized.net/hlnlivesrt-xmr/streamx/hlnlivesrt_720p.m3u8
 #EXTINF:-1 tvg-id="HTRTV.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/IlwVHX0.png" tvg-status="down" group-title="General",HTR TV
 https://ms7.mx-cd.net/tv/286-3043214/HTR_Media_TV.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="HypeVisualRadio.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://cdn.onlineradiobox.com/img/fblogo/1/97371.v21.png" tvg-status="live" group-title="Music",Hype Visual Radio
+https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8
 #EXTINF:-1 tvg-id="IdeaalTV.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/JLYQFoX.png" tvg-status="down" group-title="General",Ideaal TV
 https://ms2.mx-cd.net/dtv-09/236-2051366/Ideaal_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="KanaalZ.be" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.imgur.com/YzgYJxM.png" tvg-status="down" group-title="Business",Kanaal Z
 https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8
 #EXTINF:-1 tvg-id="famelack-LaumigPirXIG5i" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/ZiPL9ar.png" tvg-status="live" group-title="General",KempenTV
 https://ms2.mx-cd.net/tv/242-2079866/Omroep_de_Kempen.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-yvHz6nCixzmZ76" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.ibb.co/YdDkSJW/VRT-Klara-2020-svg.png" tvg-status="live" group-title="General",Klara
+#FTALT:https://ms7.mx-cd.net/tv/Omroep_de_Kempen.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-yvHz6nCixzmZ76" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.ibb.co/YdDkSJW/VRT-Klara-2020-svg.png" tvg-status="live" group-title="Music",Klara
 https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8
 #EXTINF:-1 tvg-id="famelack-pKE0ZgARlvt46E" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/SDD5KS5.png" tvg-status="live" group-title="General",L1 TV
 https://d34pj260kw1xmk.cloudfront.net/live/l1/tv/index.m3u8
@@ -73,9 +80,9 @@ https://58c04fb1d143f.streamlock.net/loemedia/loemedia/playlist.m3u8
 https://5e2b3e3114872.streamlock.net:1443/lozlive/smil:lozlive/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-qUy0NOK2hQdQ38" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/bH4XSGw.png" tvg-status="live" group-title="General",LON TV
 https://streamingserver02.omroepnuenen.nl/lon/lonweb/chunklist_w1463772894.m3u8
-#EXTINF:-1 tvg-id="famelack-nnzZPCLnvZFXmg" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/sWcwIte.png" tvg-status="live" group-title="General",Magic PowerRadio
+#EXTINF:-1 tvg-id="famelack-nnzZPCLnvZFXmg" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/sWcwIte.png" tvg-status="live" group-title="Entertainment",Magic PowerRadio
 https://server-23.stream-server.nl:1936/Magic-PowerRadio/Magic-PowerRadio/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-GNlR02NgwiOglp" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/0Vzg2OR.png" tvg-status="live" group-title="General",MaLive
+#EXTINF:-1 tvg-id="famelack-GNlR02NgwiOglp" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/0Vzg2OR.png" tvg-status="live" group-title="Entertainment",MaLive
 https://live.salto.nl/hls/malive_high.m3u8
 #EXTINF:-1 tvg-id="MeerTV.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/p4TXVkE.png" tvg-status="down" group-title="General",Meer TV
 https://593aed234297b.streamlock.net/meervandaag/meervandaag/playlist.m3u8
@@ -83,7 +90,8 @@ https://593aed234297b.streamlock.net/meervandaag/meervandaag/playlist.m3u8
 https://d2ycaxub5x98iw.cloudfront.net/nlpo/clr-nlpo/merwetv/index.m3u8
 #EXTINF:-1 tvg-id="ML5TV.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/knjHdei.png" tvg-status="down" group-title="General",ML5 TV
 https://ms7.mx-cd.net/dtv-02/204-1147034/3ML_TV.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-T3lFd2TRO2UgTl" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.imgur.com/L4cD18H.png" tvg-status="live" group-title="General",MNM
+#FTALT:https://ms2.mx-cd.net/dtv-02/204-1147034/3ML_TV.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-T3lFd2TRO2UgTl" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.imgur.com/L4cD18H.png" tvg-status="live" group-title="Music",MNM
 https://live.vrtcdn.be/groupa/live/1718328a-5c53-410d-87ec-d8db68124cfc/live.isml/.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" tvg-status="down" group-title="Documentary",National Geographic
 http://46.32.176.50/NationalGeographicHD/index.m3u8
@@ -93,7 +101,7 @@ https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&prot
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
 #EXTINF:-1 tvg-id="famelack-cz0NSemk409jgG" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X8xLcpT.png" tvg-status="live" group-title="General",NOOS TV
 https://ms2.mx-cd.net/tv/276-2860564/Omroep_NOOS.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-T58f95dx4sdCvQ" tvg-country="AW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/sH7ZkPx.png" tvg-status="live" group-title="General",Nos Isla TV
+#EXTINF:-1 tvg-id="famelack-T58f95dx4sdCvQ" tvg-country="AW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/sH7ZkPx.png" tvg-status="live" group-title="Entertainment",Nos Isla TV
 https://cdn01.setar.aw/Canal23/canal23/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-Vsj5CIWVGIzJcs" tvg-country="BQ" tvg-language="Dutch" tvg-logo="https://i.imgur.com/9pQdGw1.png" tvg-status="live" group-title="General",NosTV Bonaire 2
 https://stream2.nostvbonaire.com/hls/0/stream.m3u8
@@ -135,6 +143,7 @@ https://ms7.mx-cd.net/dtv-11/208-1258878/Omroep_Peelrand_TV.smil/playlist.m3u8
 https://d2ecwd3cgy6wo0.cloudfront.net/nlpo/clr-nlpo/omroepsudwest/index.m3u8
 #EXTINF:-1 tvg-id="famelack-aoSCyrpFifrtBu" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/rhazkU7.png" tvg-status="live" group-title="General",Omroep Tilburg
 https://ms2.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.smil/playlist.m3u8
+#FTALT:https://ms7.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-bdau2PmcqBuaNs" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/zjDZdmM.png" tvg-status="live" group-title="General",Omroep Venlo
 https://d2pqcu7r58rgg1.cloudfront.net/nlpo/clr-nlpo/omroepvenlo/index.m3u8
 #EXTINF:-1 tvg-id="famelack-XobH5L3xI9jFsc" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/uVqTbi2.png" tvg-status="live" group-title="General",Omroep Venray
@@ -159,7 +168,7 @@ https://rrr.sz.xlcdn.com/?account=ndc_mediagroep&file=NDC2&output=playlist.m3u8&
 https://rrr.sz.xlcdn.com/?account=ndc_mediagroep&file=NDC3&output=playlist.m3u8&service=wowza&type=live
 #EXTINF:-1 tvg-id="QMusic.be" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.imgur.com/VX5e9Xt.png" tvg-status="down" group-title="Music",Q-Music
 https://live-video.dpgmedia.net/e087512ad0c32643/out/v1/82d59bbe343b4d0896f829c59da82dc0/index.m3u8
-#EXTINF:-1 tvg-id="famelack-aXKbWdoNA0k5zr" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/fMTuqDu.png" tvg-status="live" group-title="General",Qmusic
+#EXTINF:-1 tvg-id="famelack-aXKbWdoNA0k5zr" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/fMTuqDu.png" tvg-status="live" group-title="Music",Qmusic
 https://stream.qmusic.nl/qmusic/videohls.m3u8
 #EXTINF:-1 tvg-id="famelack-JNyT4TtrF2sWvu" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.ibb.co/pwCs0YY/512px-VRT-Radio-1-logo-svg.png" tvg-status="live" group-title="General",Radio 1
 https://live.vrtcdn.be/groupa/live/3c3a12b5-093d-4a19-ae1f-3e775433286e/live.isml/.m3u8
@@ -173,22 +182,24 @@ https://stream.radio350.nl/hls/radio350.m3u8
 https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index.m3u8
 #EXTINF:-1 tvg-id="famelack-Nzy2YinkZn96O1" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/SYzjLlI.png" tvg-status="live" group-title="General",Radio Aalsmeer TV
 https://radioaalsmeer.nl:4443/live/tv.m3u8
-#EXTINF:-1 tvg-id="famelack-Yy1gqgg3H5Fb73" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/nyVlZeL.png" tvg-status="live" group-title="General",Radio JND
+#EXTINF:-1 tvg-id="famelack-Yy1gqgg3H5Fb73" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/nyVlZeL.png" tvg-status="live" group-title="Music",Radio JND
 https://radiojnd.cdn.hostin.cc/radiojnd/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioStaddenHaag.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/ANK36EQ.png" tvg-status="down" group-title="Music",Radio Stad den Haag
 https://rsdh.cloud-streams.com/rsdh/rsdh/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioNLTV.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/TVaMJYB.png" tvg-status="live" group-title="Music",RadioNL TV
 https://stream.radionl.tv/radionltv/radionltv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-rqGLoNY5jXVQAV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/9OMsUd7.png" tvg-status="live" group-title="General",RadioToppers
+#EXTINF:-1 tvg-id="famelack-rqGLoNY5jXVQAV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/9OMsUd7.png" tvg-status="live" group-title="Entertainment",RadioToppers
 https://server-67.stream-server.nl:1936/RadioToppers/RadioToppers/playlist.m3u8
 #EXTINF:-1 tvg-id="Rararadio.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/vTpfxUG.png" tvg-status="down" group-title="Music",Rararadio
 https://58c04fb1d143f.streamlock.net/rararadio/rararadio/playlist.m3u8
 #EXTINF:-1 tvg-id="RegioTVNieuws.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/BG7zrsC.png" tvg-status="down" group-title="General",Regio TV Nieuws
 http://highvolume04.streampartner.nl/regiomedia/regiomedia/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-BpeFMfOm7AkYwU" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/UGnm1jd.png" tvg-status="live" group-title="General",Regio90 TV
+#EXTINF:-1 tvg-id="Regio90TV.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/UGnm1jd.png" tvg-status="live" group-title="General",Regio90 TV
 https://ms2.mx-cd.net/dtv-02/260-2403096/Regio90TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-HILD48iLzHhprA" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/dYBTrLc.png" tvg-status="live" group-title="General",RN7
 https://streams.rn7.nl/memfs/49823eea-a17d-4e39-a435-75b6d60df96e.m3u8
+#EXTINF:-1 tvg-id="famelack-bzhuoIIHDSQpOH" tvg-country="NL" tvg-language="Dutch" tvg-logo="" tvg-status="live" group-title="General",Rotterdam Podium TV
+https://ms10.mx-cd.net/tv/141-573565/Podium_Rotterdam.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-eSTJvBK9DVqXxp" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/UdYMXWQ.png" tvg-status="live" group-title="General",RPL Woerden
 https://d1893oi5c6e5u0.cloudfront.net/nlpo/clr-nlpo/rpltvwoerden/index.m3u8
 #EXTINF:-1 tvg-id="famelack-r36IA6x0M46ZqU" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/lRCsPWT.png" tvg-status="live" group-title="General",RTV 1
@@ -215,6 +226,7 @@ https://media.rtvnoord.nl/live/rtvnoord/tv/index.m3u8
 https://media.rtvnoord.nl/live/rtvnoord/extra/index.m3u8
 #EXTINF:-1 tvg-id="RTVNoordoostFriesland.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/CpQIedo.png" tvg-status="down" group-title="General",RTV Noordoost Friesland
 https://593aed234297b.streamlock.net/rtvnof2/live/playlist.m3u8
+#FTALT:https://5ebd833552d56.streamlock.net/rtvnof3/rtvnof3/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-LpQFuIp1jHcUHG" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/nTR6q9H.png" tvg-status="live" group-title="General",RTV Oost
 https://d34cg2bnc08ruf.cloudfront.net/live/rtvoost/tv/index.m3u8
 #EXTINF:-1 tvg-id="RTVParkstad.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/zsTuF9y.png" tvg-status="down" group-title="General",RTV Parkstad
@@ -223,12 +235,8 @@ https://live.streamteam.eu:8443/parkstad/parkstad/tv/playlist.m3u8
 https://ms2.mx-cd.net/dtv-10/268-2641474/RTV_Purmerend_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-MogQ1Ef8ioQtA5" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/fJTs9xH.png" tvg-status="live" group-title="General",RTV Rijnmond
 https://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv/index.m3u8
-#EXTINF:-1 tvg-id="famelack-CZnHYlnJ5o4fmb" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/mlrd5ia.png" tvg-status="live" group-title="General",RTV Rijnmond Extra
-https://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv-extra/index.m3u8
 #EXTINF:-1 tvg-id="RTVRijnstreekTV.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/uM5sJJs.png" tvg-status="live" group-title="General",RTV Rijnstreek TV
 https://ms7.mx-cd.net/tv/290-3222276/RTV_Rijnstreek.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Y3tRl2FeGVTyQz" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/xdzrT9A.png" tvg-status="live" group-title="General",RTV SLOS
-https://d3b6teev8t7bb2.cloudfront.net/nlpo/clr-nlpo/rtvslos/index.m3u8
 #EXTINF:-1 tvg-id="famelack-SgwTXtRwTwkQgJ" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/nrvs30l.png" tvg-status="live" group-title="General",RTV Utrecht
 https://d18rwjdhpr8dcw.cloudfront.net/live/rtvutrecht/rtvutrecht/index.m3u8
 #EXTINF:-1 tvg-id="famelack-SX4ijZgGZSePxA" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/KeHbJTM.png" tvg-status="live" group-title="General",RTV Veluwezoom TV
@@ -237,9 +245,9 @@ https://dt4pogjgi3q8s.cloudfront.net/nlpo/clr-nlpo/rtvveluwezoom/index.m3u8
 https://media.rtvwesterwolde.nl/hls/live/index.m3u8
 #EXTINF:-1 tvg-id="famelack-MG8m0vh6HIQQvq" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/Z3zUUsJ.png" tvg-status="live" group-title="General",RTV Zulthe
 https://ms7.mx-cd.net/tv/212-1299944/RTV-Zulthe.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-FkkIWUuTuiIidf" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/hyubvS5.png" tvg-status="live" group-title="General",Salto 1
+#EXTINF:-1 tvg-id="famelack-FkkIWUuTuiIidf" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/hyubvS5.png" tvg-status="live" group-title="Entertainment",Salto 1
 https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/2103d417/index.m3u8
-#EXTINF:-1 tvg-id="famelack-lvPUiyBGTf9h6a" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/6H3ycdL.png" tvg-status="live" group-title="General",Salto 2
+#EXTINF:-1 tvg-id="famelack-lvPUiyBGTf9h6a" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/6H3ycdL.png" tvg-status="live" group-title="Culture",Salto 2
 https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/bad78523/index.m3u8
 #EXTINF:-1 tvg-id="Salto4.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.vimeocdn.com/portrait/31947989_640x640" tvg-status="down" group-title="General",Salto 4
 https://salto-streams.nl/hls/sotv2.m3u8
@@ -251,12 +259,12 @@ https://salto-streams.nl/hls/sotv1.m3u8
 https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8
 #EXTINF:-1 tvg-id="famelack-4qAiXmvkgXlKqP" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/kt4Aqvq.png" tvg-status="live" group-title="General",Schie TV
 https://d2n2i1jp4j20kw.cloudfront.net/nlpo/clr-nlpo/schietv/index.m3u8
-#EXTINF:-1 tvg-id="famelack-pHriSuinPSVWI4" tvg-country="SR" tvg-language="Dutch" tvg-logo="https://i.imgur.com/lJ4MLHn.png" tvg-status="live" group-title="General",Shalom TV
+#EXTINF:-1 tvg-id="famelack-pHriSuinPSVWI4" tvg-country="SR" tvg-language="Dutch" tvg-logo="https://i.imgur.com/lJ4MLHn.png" tvg-status="live" group-title="Religious",Shalom TV
 https://media.streambrothers.com:1936/8400/8400/playlist.m3u8
 #EXTINF:-1 tvg-id="SirisTV.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/4qKe18X.png" tvg-status="down" group-title="General",Siris TV
 https://cdn.streammy.events/siris/playout/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-N4Ek6KWXUdPOHS" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/ljVGMWV.png" tvg-status="live" group-title="General",Sleutelstad TV
-https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8
+#EXTINF:-1 tvg-id="famelack-N4Ek6KWXUdPOHS" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/ljVGMWV.png" tvg-status="live" group-title="Music",Sleutelstad TV
+https://tv.sleutelstad.nl/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SOL2.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/VEbhJRA.png" tvg-status="down" group-title="General",SOL2
 https://live.streamteam.eu:8443/sol2playout/sol2/live/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-O0kpowmkTJLDCA" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/VSSbjrM.png" tvg-status="live" group-title="General",SRC TV
@@ -265,58 +273,59 @@ https://highvolume155.streampartner.nl/adminsrc/adminsrc/playlist.m3u8
 https://videostreams.streekstadcentraal.nl/hls/streekstad_alkmaar/streekstad_alkmaar.m3u8
 #EXTINF:-1 tvg-id="famelack-dAXeuFzPs6OaT0" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/48lkh57.png" tvg-status="live" group-title="General",StreekTV
 https://cdn22.streampartner.nl/streektv/streektv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-DyMJivaAXMvjos" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.ibb.co/y0TcsXw/512px-VRT-Stu-Bru-logo-svg.png" tvg-status="live" group-title="General",StuBru
+#EXTINF:-1 tvg-id="famelack-DyMJivaAXMvjos" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.ibb.co/y0TcsXw/512px-VRT-Stu-Bru-logo-svg.png" tvg-status="live" group-title="Music",StuBru
 https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8
 #EXTINF:-1 tvg-id="famelack-vO7ItMw9qBUGew" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/swfxaac.png" tvg-status="live" group-title="General",Studio Rheden
 https://stream.studiorhedenlive.nl/hlstv/stream.m3u8
 #EXTINF:-1 tvg-id="famelack-sFINVSL7tug2sB" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/NBludRL.png" tvg-status="live" group-title="General",Studio040 TV
 https://d591ovpa48r6h.cloudfront.net/nlpo/clr-nlpo/studio040tv/index.m3u8
-#EXTINF:-1 tvg-id="TMF.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://www.maxx-xs.nl/images/assets/3/c/3c123778ef66464786705dc4138303ec/COV/cover_l_01.png" tvg-status="live" group-title="Classic",TMF
+#EXTINF:-1 tvg-id="famelack-8C51NnX0GtN4iN" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://www.maxx-xs.nl/images/assets/3/c/3c123778ef66464786705dc4138303ec/COV/cover_l_01.png" tvg-status="live" group-title="Classic",TMF
 https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8
-#EXTINF:-1 tvg-id="famelack-8C51NnX0GtN4iN" tvg-country="NL" tvg-language="Dutch" tvg-logo="" tvg-status="live" group-title="General",TMF HD FAST
-https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8
-#EXTINF:-1 tvg-id="famelack-5yCz2cpTabs54O" tvg-country="CW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/T2IbQqv.png" tvg-status="live" group-title="General",TV Direct 13
+#EXTINF:-1 tvg-id="TVDirect13.cw" tvg-country="CW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/T2IbQqv.png" tvg-status="live" group-title="General",TV Direct 13
 https://oqgdrog4d4rm-hls-live.5centscdn.com/tvdirect/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-80Bzo5gghASeEz" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/FaCd2QY.png" tvg-status="live" group-title="General",TV Ellef
 https://cdn22.streampartner.nl/tvellef/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="TweedeKamerActualiteitenkanaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Actualiteitenkanaal
+#EXTINF:-1 tvg-id="famelack-yaYUxFsan9hbOE" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Actualiteitenkanaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/evenementenkanaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="TweedeKamerAlettaJacobszaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Aletta Jacobszaal
+#EXTINF:-1 tvg-id="famelack-6OQOS7AT6Gma3n" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Aletta Jacobszaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/alettajacobszaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="TweedeKamerEnquetezaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Enquetezaal
+#EXTINF:-1 tvg-id="famelack-5hB4P9nJujh5eA" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Enquetezaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/enquetezaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="TweedeKamerGroenvanPrinstererzaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Groen van Prinstererzaal
+#EXTINF:-1 tvg-id="famelack-PL16C9OHm1Jw0b" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Groen van Prinstererzaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/groenvanprinstererzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="TweedeKamerKlompezaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="General",Tweede Kamer: Klompezaal
+#EXTINF:-1 tvg-id="famelack-Ae17iGLPc7Gwuz" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="General",Tweede Kamer: Klompezaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/klompezaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="TweedeKamerMaxvanderStoelzaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Max van der Stoelzaal
+#EXTINF:-1 tvg-id="famelack-BJ3SYF7xMwSu2u" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Max van der Stoelzaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/maxvanderstoelzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="TweedeKamerPlenairezaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Plenaire zaal
+#EXTINF:-1 tvg-id="famelack-MOoTHhVYsb8MlG" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Plenaire zaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/plenairezaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="TweedeKamerSuzeGroenewegzaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Suze Groenewegzaal
+#EXTINF:-1 tvg-id="famelack-rB1O4Lh7x5fa2y" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Suze Groenewegzaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/suzegroenewegzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="TweedeKamerThorbeckezaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Thorbeckezaal
+#EXTINF:-1 tvg-id="famelack-qHNjpcf1s4YBcD" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Thorbeckezaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/thorbeckezaal/index.m3u8?hd=1&keyframes=1&subtitles=live
 #EXTINF:-1 tvg-id="TweedeKamerTilanuskamer.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="down" group-title="Legislative",Tweede Kamer: Tilanuskamer
 https://livestream.tweedekamer.nl/live/tilanuskamer/73/prog_index.m3u8
-#EXTINF:-1 tvg-id="TweedeKamerTroelstrazaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Troelstrazaal
+#FTALT:https://livestream.tweedekamer.nl/live/tilanuskamer/index.m3u8?hd=1&sourcetimestamps=1&subtitles=live
+#EXTINF:-1 tvg-id="famelack-9j3l55qDqhq9x4" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Troelstrazaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/troelstrazaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="TweedeKamerWttewaallvanStoetwegenzaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Wttewaall van Stoetwegenzaal
+#EXTINF:-1 tvg-id="famelack-xk5ybVwggmYe7A" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Wttewaall van Stoetwegenzaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/wttewaallvanstoetwegenzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
 #EXTINF:-1 tvg-id="famelack-kFgkTaYcE0JGsc" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/9F8ieEz.png" tvg-status="live" group-title="General",UStad
 https://d18rwjdhpr8dcw.cloudfront.net/live/rtvutrecht/ustad/index.m3u8
+#FTALT:https://media.rtvutrecht.nl/live/rtvutrecht/ustad/index.m3u8
 #EXTINF:-1 tvg-id="famelack-i2GpEeoaXxzJ13" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/MhcKEwr.png" tvg-status="live" group-title="General",Vechtdal TV
 https://ms2.mx-cd.net/tv/81-334271/VechtdalTV.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-3nsgW8D5vXmLf3" tvg-country="AW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/uyROZSS.png" tvg-status="live" group-title="General",Wavez FM
+#EXTINF:-1 tvg-id="famelack-3nsgW8D5vXmLf3" tvg-country="AW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/uyROZSS.png" tvg-status="live" group-title="Music",Wavez FM
 https://media.streambrothers.com:1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-zl0ukpBnhgDrtz" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/8bt6xt2.png" tvg-status="live" group-title="General",WeertFM TV
 https://ms2.mx-cd.net/tv/151-573495/WeertFM_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-PqPpaJK0geUq0W" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/L7MUBIo.png" tvg-status="live" group-title="General",WOS
 https://ms2.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-QMKdJTMZUTheYK" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.imgur.com/wvKe8mi.png" tvg-status="live" group-title="General",WTV
-https://wtvlive.b-cdn.net/playlist.m3u8
+#FTALT:https://ms7.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8
+#FTALT:https://ms7.mx-cd.net/tv/99-660295/WOS.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="XON.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/xEUHgMj.png" tvg-status="down" group-title="General",XON
 http://ms2.mx-cd.net/tv/EdeTV.smil/playlist.m3u8
+#FTALT:https://ms7.mx-cd.net/tv/113-474263/EdeTV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ZFMZoetermeerTV.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/vrjACvy.png" tvg-status="down" group-title="Music",ZFM Zoetermeer TV
 https://zfmzoetermeer.nl/live/master.m3u8
 #EXTINF:-1 tvg-id="famelack-misQ9uBxRPB1ww" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/yiihDg6.png" tvg-status="live" group-title="General",ZO!34

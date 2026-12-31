@@ -3,12 +3,15 @@
 https://jmp2.uk/plu-60940a07d88ba90007b9cb71.m3u8
 #EXTINF:-1 tvg-id="3sat.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png" tvg-status="live" group-title="General",3sat
 https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="90210.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/65a67dd13af63d0008257f17/colorLogoSVG.svg" tvg-status="live" group-title="Series",90210
+#FTALT:https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8
+#EXTINF:-1 tvg-id="90210.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/65a67dd13af63d0008257f17/colorLogoSVG.svg" tvg-status="down" group-title="Series",90210
 https://jmp2.uk/plu-65a67dd13af63d0008257f17.m3u8
 #EXTINF:-1 tvg-id="AdriaMusicTelevision.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/QoDpnKg.png" tvg-status="down" group-title="Music",Adria Music Television
 https://adriaapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="AdventureEarth.de" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/94Pq9Io.png" tvg-status="live" group-title="Documentary",Adventure Earth
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
+#FTALT:https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
+#FTALT:https://autentic-adventure-earth-1-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-LAPj7zIAvtxGKM" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/eTmHk4e.png" tvg-status="live" group-title="General",Alex Berlin
 https://alex-stream.rosebud-media.de/bounce/alexlivetv50.smil/index.m3u8
 #EXTINF:-1 tvg-id="AllehassenChris.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/622f6e1e2792150007e0b2ff/colorLogoSVG.svg" tvg-status="live" group-title="Comedy",Alle hassen Chris
@@ -23,20 +26,29 @@ https://cdn6.goprimetime.info/feed/202306140918/LC18/index.m3u8
 https://ma.anixa.tv/clips/stream/anixesd/index.m3u8
 #EXTINF:-1 tvg-id="AnixeHDSerie.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Anixe_HD.svg/960px-Anixe_HD.svg.png" tvg-status="down" group-title="Entertainment",Anixe HD Serie
 https://ma.anixa.tv/clips/stream/anixehd/index.m3u8
-#EXTINF:-1 tvg-id="famelack-IJpns8FI8lNpRr" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png" tvg-status="live" group-title="General",ARD-alpha
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="ARDalpha.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png" tvg-status="live" group-title="Education",ARD-alpha
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8
+#FTALT:https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+#FTALT:https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8
 #EXTINF:-1 tvg-id="AristoTV.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/DLVjeno.png" tvg-status="down" group-title="General",Aristo TV
 https://ma.anixa.tv/clips/stream/aristo/index.m3u8
 #EXTINF:-1 tvg-id="arte.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/ecXMjNl.png" tvg-status="live" group-title="Entertainment",arte
 https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
+#FTALT:https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
 #EXTINF:-1 tvg-id="AuctionHunters.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5ede45d077746000072be0fe/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",Auction Hunters
 https://jmp2.uk/plu-5ede45d077746000072be0fe.m3u8
+#FTALT:https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8
 #EXTINF:-1 tvg-id="famelack-LGLjherg6GkxIA" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/27AKMUL.png" tvg-status="live" group-title="General",Augsburg TV
 https://stream02.welocal.stream/stream/fhd-augsburgtv_104951/ngrp:stream_all/playlist.m3u8
+#FTALT:https://augsburgtv.iptv-playoutcenter.de/augsburgtv/augsburgtv.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="AutenticHistory.de" tvg-country="DE" tvg-language="English" tvg-logo="https://www.autentic.com/images/History-Logo-positiv-RGB.svg" tvg-status="live" group-title="Documentary",Autentic History
 https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
+#FTALT:https://autentic-autentichistory-1-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AutenticTravel.de" tvg-country="DE" tvg-language="English" tvg-logo="https://www.autentic.com/images/Travel-Logo-positiv-RGB.svg" tvg-status="live" group-title="Lifestyle",Autentic Travel
 https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
+#FTALT:https://autentic-autentictravel-1-gb.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="automotorundsportchannel.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/o8wOvJ7.png" tvg-status="live" group-title="Auto",auto motor und sport channel
+http://176.65.153.99:3001/play/a005/index.m3u8
 #EXTINF:-1 tvg-id="Avatar.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoSVG.svg" tvg-status="live" group-title="Kids",Avatar
 https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
 #EXTINF:-1 tvg-id="Awkward.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/62bc1784120ba80007935aaa/colorLogoSVG.svg" tvg-status="live" group-title="Series",Awkward
@@ -47,7 +59,9 @@ http://46.244.99.71:8181/stream/35/index.m3u8
 http://46.244.99.71:8181/stream/50/index.m3u8
 #EXTINF:-1 tvg-id="BadenTV.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/L6vE9Bz.png" tvg-status="down" group-title="General",Baden TV
 http://badentv-stream2.siebnich.info/rtplive/btv.stream/live.m3u8
-#EXTINF:-1 tvg-id="famelack-uVgni6lRnPbvo9" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",BBC Top Gear Germany
+#FTALT:http://badentv-stream2.siebnich.info/rtplive/btv.stream/playlist.m3u8
+#FTALT:https://cdn.icu.de/rtplive/btv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-uVgni6lRnPbvo9" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",BBC Top Gear Germany
 https://amg00793-amg00793c44-rakuten-de-5538.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Becker.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/630348a54c48ce00077eb6c7/colorLogoSVG.svg" tvg-status="live" group-title="Comedy",Becker
 https://jmp2.uk/plu-630348a54c48ce00077eb6c7.m3u8
@@ -55,20 +69,21 @@ https://jmp2.uk/plu-630348a54c48ce00077eb6c7.m3u8
 https://bibint01.iptv-playoutcenter.de/bibint01/bibint01.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-TidiMBUKgHqdwZ" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/k4tbW3W.png" tvg-status="live" group-title="General",Bibel TV Impuls
 https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-yHOMIT6YTjFRD3" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/yIqOcP5.png" tvg-status="live" group-title="General",Bibel TV Musik
+#EXTINF:-1 tvg-id="famelack-yHOMIT6YTjFRD3" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/yIqOcP5.png" tvg-status="live" group-title="Music",Bibel TV Musik
 https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="BIGBROTHERCLASSIC.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/663e09e4b18d700008e48dcf/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",BIG BROTHER CLASSIC
 https://jmp2.uk/plu-663e09e4b18d700008e48dcf.m3u8
 #EXTINF:-1 tvg-id="BLKRegionalTV.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/JLgnPG1.png" tvg-status="down" group-title="General",BLK Regional TV
 https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:BLKonline_high/playlist.m3u8
+#FTALT:https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/BLKonline_high/playlist.m3u8
+#FTALT:https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:BLKonline_high/playlist.m3u8?ref=medienportal-sachsen-
 #EXTINF:-1 tvg-id="BobEsponja.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoSVG.svg" tvg-status="live" group-title="Kids",Bob Esponja
 https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8
 #EXTINF:-1 tvg-id="BRFernsehen.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_Bayerischer_Rundfunk_2024.svg/960px-Logo_Bayerischer_Rundfunk_2024.svg.png" tvg-status="live" group-title="General",BR Fernsehen
 https://mcdn.br.de/br/fs/bfs_nord/hls/de/master360p1200.m3u8
-#EXTINF:-1 tvg-id="famelack-LW180mFtaK1hEs" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",BR Fernsehen Nord
-https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
-#EXTINF:-1 tvg-id="famelack-JSLwEcr5bsmuaF" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",BR Fernsehen Sud
-https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
+#FTALT:https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+#FTALT:https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
+#FTALT:https://mcdn.br.de/br/fs/bfs_sued/hls/de/master360p1200.m3u8
 #EXTINF:-1 tvg-id="CagneyLacey.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/6960c5a906d76f50db2816dc/colorLogoSVG_1767949823270.svg" tvg-status="live" group-title="Series",Cagney & Lacey
 https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8
 #EXTINF:-1 tvg-id="CCPlutoTV.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5d4947590ba40f75dc29c26b/colorLogoSVG.svg" tvg-status="live" group-title="Comedy",CC Pluto TV
@@ -95,7 +110,7 @@ https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8
 https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8
 #EXTINF:-1 tvg-id="CineThrillersbyPlutoTV.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/60c3472a51a2050008dad272/colorLogoSVG_1751272093061.svg" tvg-status="live" group-title="Movies",Cine Thrillers by Pluto TV
 https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8
-#EXTINF:-1 tvg-id="CineWesternbyPlutoTV.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoSVG_1751272826035.svg" tvg-status="live" group-title="Movies",Cine Western by Pluto TV
+#EXTINF:-1 tvg-id="CineWesternbyPlutoTV.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoSVG_1751272826035.svg" tvg-status="down" group-title="Movies",Cine Western by Pluto TV
 https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
 #EXTINF:-1 tvg-id="famelack-dSBUaKYtXm09an" tvg-country="DE" tvg-language="Kurdish" tvg-logo="https://i.imgur.com/YFnmSLW.png" tvg-status="live" group-title="General",Cira TV
 https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
@@ -109,129 +124,154 @@ https://jmp2.uk/plu-6304f8d5ffb61000071ab478.m3u8
 https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
 #EXTINF:-1 tvg-id="CuriosityNOW.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/gJ9eMaG.png" tvg-status="live" group-title="Documentary",Curiosity NOW
 https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8
+#FTALT:https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DaVinciAsia.de" tvg-country="DE" tvg-language="Indonesian" tvg-logo="https://i.imgur.com/iBx7K1M.png" tvg-status="down" group-title="Education",Da Vinci Asia
 https://vmttv.dpdns.org/tv360?id=davinci-hd
-#EXTINF:-1 tvg-id="famelack-6A5ze3h8nnCjde" tvg-country="DE" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Dark Monkey Music: Dark Minimal Techno Trip
+#FTALT:https://freem3u.xyz/api/live/play.m3u8?vid=214
+#EXTINF:-1 tvg-id="famelack-6A5ze3h8nnCjde" tvg-country="DE" tvg-language="English" tvg-logo="" tvg-status="live" group-title="Music",Dark Monkey Music: Dark Minimal Techno Trip
 https://www.youtube-nocookie.com/embed/i3sD9iUSiaU
 #EXTINF:-1 tvg-id="DasErste.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/ARD_Dachmarke_2014.svg/960px-ARD_Dachmarke_2014.svg.png" tvg-status="live" group-title="General",Das Erste
 https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
-#EXTINF:-1 tvg-id="famelack-FM7JnUFlNQHUFD" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/BmklHs8.png" tvg-status="live" group-title="General",DASDING 90.8
+#FTALT:https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
+#FTALT:https://s5.hopslan.com/ARD0/index.m3u8
+#EXTINF:-1 tvg-id="famelack-FM7JnUFlNQHUFD" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/BmklHs8.png" tvg-status="live" group-title="Music",DASDING 90.8
 https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
 #EXTINF:-1 tvg-id="DAZNDartsxPlutoTV.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoSVG.svg" tvg-status="live" group-title="Sports",DAZN Darts x Pluto TV
 https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
 #EXTINF:-1 tvg-id="DAZNHeldinnenxPlutoTV.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoSVG.svg" tvg-status="live" group-title="Sports",DAZN Heldinnen x Pluto TV
 https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
-#EXTINF:-1 tvg-id="famelack-E3Fuo7LqwAfWE9" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/Qu7t15Y.png" tvg-status="live" group-title="General",Deluxe Dance
+#EXTINF:-1 tvg-id="famelack-E3Fuo7LqwAfWE9" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/Qu7t15Y.png" tvg-status="live" group-title="Music",Deluxe Dance
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
 #EXTINF:-1 tvg-id="DeluxeLounge.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/pgCA35z.png" tvg-status="live" group-title="Music",Deluxe Lounge
 https://jmp2.uk/stvp-CHAJ0500413A
-#EXTINF:-1 tvg-id="famelack-hoEK50b8RIgSOh" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/HimuPPb.png" tvg-status="live" group-title="General",Deluxe Music
+#EXTINF:-1 tvg-id="famelack-hoEK50b8RIgSOh" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/HimuPPb.png" tvg-status="live" group-title="Music",Deluxe Music
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-#EXTINF:-1 tvg-id="famelack-kxfwLfpFpzHMm2" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/s3h67hx.png" tvg-status="live" group-title="General",Deluxe Rap
+#EXTINF:-1 tvg-id="famelack-kxfwLfpFpzHMm2" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/s3h67hx.png" tvg-status="live" group-title="Music",Deluxe Rap
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
-#EXTINF:-1 tvg-id="famelack-nSzgFY1wA728Rf" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-status="live" group-title="General",Disney Channel
-https://s6.hopslan.com/disneyX/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" tvg-status="down" group-title="Lifestyle",DMAX
 http://5.180.164.197:8080/DMAX/index.m3u8
-#EXTINF:-1 tvg-id="famelack-04DHM2NaCjakkb" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg" tvg-status="live" group-title="General",DMF
+#EXTINF:-1 tvg-id="famelack-04DHM2NaCjakkb" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg" tvg-status="live" group-title="Music",DMF
 https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-FQVKNsI92Y63Vf" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/GadfTwF.png" tvg-status="live" group-title="General",Dokusat
+#EXTINF:-1 tvg-id="famelack-FQVKNsI92Y63Vf" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/GadfTwF.png" tvg-status="live" group-title="Documentary",Dokusat
 https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
 #EXTINF:-1 tvg-id="DrakeJosh.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoSVG.svg" tvg-status="live" group-title="Kids",Drake & Josh
 https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8
 #EXTINF:-1 tvg-id="DW.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/2CMfAlD.png" tvg-status="live" group-title="News",DW
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
-#EXTINF:-1 tvg-id="famelack-yDe8P2yjEx9yM2" tvg-country="DE" tvg-language="Arabic" tvg-logo="" tvg-status="live" group-title="General",DW Arabic
+#FTALT:https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
+#FTALT:https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#FTALT:https://freem3u.xyz/api/live/play.m3u8?vid=109
+#FTALT:http://170.83.16.50/DW/index.m3u8
+#EXTINF:-1 tvg-id="famelack-yDe8P2yjEx9yM2" tvg-country="DE" tvg-language="Arabic" tvg-logo="" tvg-status="live" group-title="News",DW Arabic
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
-#EXTINF:-1 tvg-id="famelack-lpYmUDR5HpXALT" tvg-country="DE" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",DW English
-https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
-#EXTINF:-1 tvg-id="famelack-H4HR8svz54XngH" tvg-country="DE" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",DW Espanol
+#FTALT:https://www.youtube-nocookie.com/embed/AGkp2AL8e7o
+#EXTINF:-1 tvg-id="famelack-lpYmUDR5HpXALT" tvg-country="DE" tvg-language="English" tvg-logo="" tvg-status="live" group-title="News",DW English
+https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
+#FTALT:https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#FTALT:https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8
+#FTALT:https://www.youtube-nocookie.com/embed/LuKwFajn37U
+#EXTINF:-1 tvg-id="famelack-H4HR8svz54XngH" tvg-country="DE" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="News",DW Espanol
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
-#EXTINF:-1 tvg-id="famelack-ptE116wUMswJaQ" tvg-country="DE" tvg-language="Russian" tvg-logo="" tvg-status="live" group-title="General",DW Russian
+#FTALT:https://stream.ads.ottera.tv/playlist.m3u8?network_id=16660
+#FTALT:https://www.youtube-nocookie.com/embed/yZh3xsFqCt8
+#EXTINF:-1 tvg-id="famelack-ptE116wUMswJaQ" tvg-country="DE" tvg-language="Russian" tvg-logo="" tvg-status="live" group-title="News",DW Russian
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
-#EXTINF:-1 tvg-id="famelack-VVcQY1hOdMpI1U" tvg-country="DE" tvg-language="German" tvg-logo="https://i.ibb.co/ccNRGVj/download-10.png" tvg-status="live" group-title="General",EchtJetzt TV
+#FTALT:https://www.youtube-nocookie.com/embed/gP7872YRFDk
+#EXTINF:-1 tvg-id="famelack-VVcQY1hOdMpI1U" tvg-country="DE" tvg-language="German" tvg-logo="https://i.ibb.co/ccNRGVj/download-10.png" tvg-status="live" group-title="Religious",EchtJetzt TV
 https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-dikaN7zl5U7F3z" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/6FHl9B1.png" tvg-status="live" group-title="General",Erz-TV Stollberg
 https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-uDLeBfdzdIX1Oi" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/NXeygNk.png" tvg-status="live" group-title="General",EWTN
+#EXTINF:-1 tvg-id="famelack-uDLeBfdzdIX1Oi" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/NXeygNk.png" tvg-status="live" group-title="Religious",EWTN
 https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-0deWs8tTLyJPRE" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",FilmGold Germany
+#FTALT:https://dash3.antik.sk/live/test_ewtn_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-0deWs8tTLyJPRE" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",FilmGold Germany
 https://mainstreamfilmgold-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-CiGC7hiaz7dMhM" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/19iKLvf.png" tvg-status="live" group-title="General",Filstalwelle
 https://h055.video-stream-hosting.de/filstalwelle-live/_definst_/mp4:livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-JUHY7ZFUwE8O9n" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/1uoP10V.png" tvg-status="live" group-title="General",Finest TV
+#EXTINF:-1 tvg-id="famelack-JUHY7ZFUwE8O9n" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/1uoP10V.png" tvg-status="live" group-title="Music",Finest TV
 https://media.finest.tv/hls/live.m3u8
+#EXTINF:-1 tvg-id="famelack-6ftPsR4C1PTDrI" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",Fluss Monster
+https://rivermonstergermany-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FolxMusicTelevision.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/ze04puX.png" tvg-status="live" group-title="Music",Folx Music Television
 https://folxapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="famelack-cmt0eNnG0G5SGu" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/3pGGLLD.png" tvg-status="live" group-title="General",Franken Fernsehen
 https://frankentv.iptv-playoutcenter.de/frankentv/frankentv.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-XvhMxajfmHe1iL" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",FrankenPlus
+#EXTINF:-1 tvg-id="famelack-XvhMxajfmHe1iL" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",FrankenPlus
 https://stream01.welocal.stream/stream/fhd-frankenplus_119/ngrp:stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="GeordieShore.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/619263ee9541940007d20d60/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",Geordie Shore
 https://jmp2.uk/plu-65c4960d11ced7000812c433.m3u8
+#FTALT:https://jmp2.uk/plu-619263ee9541940007d20d60.m3u8
 #EXTINF:-1 tvg-id="GermanyShore.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/6447dea7e94c380008dba94c/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",Germany Shore
 https://jmp2.uk/plu-6447dea7e94c380008dba94c.m3u8
-#EXTINF:-1 tvg-id="famelack-xceNg3zrNinnuh" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",Glück Auf TV - Mittel Erzgebirgs Fernsehen
-https://www.youtube-nocookie.com/embed/gTV3Fyovgig
-#EXTINF:-1 tvg-id="famelack-NYCRxxM21wcIxY" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Graham Norton Germany
+#EXTINF:-1 tvg-id="famelack-xceNg3zrNinnuh" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="Entertainment",Glück Auf TV - Mittel Erzgebirgs Fernsehen
+https://www.youtube-nocookie.com/embed/nId9HuEe6-s
+#EXTINF:-1 tvg-id="famelack-NYCRxxM21wcIxY" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",Graham Norton Germany
 https://amg00654-itv-amg00654c37-rakuten-de-7600.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="GrjngoWesternMovies.de" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/wFqhK3p.png" tvg-status="live" group-title="Movies",Grjngo Western Movies
 https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
+#FTALT:https://amogonetworx-grjngo-3-fi.samsung.wurl.tv/playlist.m3u8
+#FTALT:https://amogonetworx-grjngo-3-lu.samsung.wurl.tv/playlist.m3u8
+#FTALT:https://amogonetworx-grjngo-3-no.samsung.wurl.tv/playlist.m3u8
+#FTALT:https://amogonetworx-grjngo-3-se.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Hamburg1.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/df3yY8W.png" tvg-status="down" group-title="General",Hamburg 1
 https://stream.hamburg1.de/live_abr/hamburg1_abr/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-KWubgLKIN9lBtR" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/oMIygVf.png" tvg-status="live" group-title="General",Handystar
+#EXTINF:-1 tvg-id="famelack-KWubgLKIN9lBtR" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/oMIygVf.png" tvg-status="live" group-title="Shop",Handystar
 https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/index.m3u8
-#EXTINF:-1 tvg-id="famelack-9akXuoxRiw2xMb" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Hell's Kitchen Germany
+#EXTINF:-1 tvg-id="famelack-9akXuoxRiw2xMb" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",Hell's Kitchen Germany
 https://hellskitchengermany-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HGTV.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/HGTV_logo.svg/960px-HGTV_logo.svg.png" tvg-status="live" group-title="Lifestyle",HGTV
 http://46.244.99.71:8181/stream/18/index.m3u8
-#EXTINF:-1 tvg-id="famelack-vZnmKdUgwDsViH" tvg-country="DE" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Hits Radio 1
+#EXTINF:-1 tvg-id="famelack-vZnmKdUgwDsViH" tvg-country="DE" tvg-language="English" tvg-logo="" tvg-status="live" group-title="Music",Hits Radio 1
 https://www.youtube-nocookie.com/embed/3MOrgUjiigE
-#EXTINF:-1 tvg-id="famelack-vtCVzwBA0j25n6" tvg-country="DE" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Hits Radio 1: Pop
+#EXTINF:-1 tvg-id="famelack-vtCVzwBA0j25n6" tvg-country="DE" tvg-language="English" tvg-logo="" tvg-status="live" group-title="Music",Hits Radio 1: Pop
 https://www.youtube-nocookie.com/embed/40GqAOnQGoA
 #EXTINF:-1 tvg-id="HopeChannelGerman.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/I9BbJR0.png" tvg-status="live" group-title="Religious",Hope Channel German
 https://customer-x8zydurm357k8j9p.cloudflarestream.com/5b46490d20cdd87fcac238b0027813e0/manifest/video.m3u8
-#EXTINF:-1 tvg-id="famelack-C38uFQgyi8ggWU" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png" tvg-status="live" group-title="General",hr-fernsehen
-https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8
-#EXTINF:-1 tvg-id="famelack-00SFFti9BYGccf" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/IecRNCk.png" tvg-status="live" group-title="General",HSE
+#EXTINF:-1 tvg-id="hrfernsehen.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png" tvg-status="live" group-title="General",hr-fernsehen
+https://hr-live.ard-mcdn.de/hr/live/hls/de/master540p1600.m3u8
+#FTALT:https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
+#FTALT:https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8
+#EXTINF:-1 tvg-id="famelack-00SFFti9BYGccf" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/IecRNCk.png" tvg-status="live" group-title="Shop",HSE
 https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-soxgLbqzLAaHgC" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/nvMpbip.png" tvg-status="live" group-title="General",HSE Extra
+#EXTINF:-1 tvg-id="famelack-soxgLbqzLAaHgC" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/nvMpbip.png" tvg-status="live" group-title="Shop",HSE Extra
 https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-fglFXMh5Qykdut" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/qwh2urX.png" tvg-status="live" group-title="General",HSE Trend
+#EXTINF:-1 tvg-id="famelack-fglFXMh5Qykdut" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/qwh2urX.png" tvg-status="live" group-title="Shop",HSE Trend
 https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8
 #EXTINF:-1 tvg-id="IlTestimone.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/61fbd3f0733df400076c9a2d/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",Il Testimone
 https://jmp2.uk/plu-61fbd3f0733df400076c9a2d.m3u8
 #EXTINF:-1 tvg-id="InvestigationbyPlutoTV.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/6683cd2fca74680008772545/colorLogoSVG_1747399523068.svg" tvg-status="live" group-title="Series",Investigation by Pluto TV
 https://jmp2.uk/plu-6683cd2fca74680008772545.m3u8
-#EXTINF:-1 tvg-id="famelack-wBMPZbYU5rhwEy" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/1V3UXVb.jpg" tvg-status="live" group-title="General",iSTUFF
+#EXTINF:-1 tvg-id="iSTUFF.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/1V3UXVb.jpg" tvg-status="live" group-title="Education",iSTUFF
 https://relay2.cdn.fem-net.de/hls/loop/istuff_live/istuff_live-720p.m3u8
 #EXTINF:-1 tvg-id="JudgeJudy.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/622f498d119b4c000719c0b7/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",Judge Judy
 https://jmp2.uk/plu-622f498d119b4c000719c0b7.m3u8
-#EXTINF:-1 tvg-id="famelack-fpJtwlTBFuWrLw" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/vmX8Qin.png" tvg-status="live" group-title="General",Juwelo
+#EXTINF:-1 tvg-id="famelack-fpJtwlTBFuWrLw" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/vmX8Qin.png" tvg-status="live" group-title="Shop",Juwelo
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3u8
-#EXTINF:-1 tvg-id="KTV.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/2Fhbmdk.png" tvg-status="live" group-title="Religious",K-TV
+#FTALT:https://www.youtube-nocookie.com/embed/GDASUedmRnQ
+#EXTINF:-1 tvg-id="famelack-Jf8E0XuQjwhepk" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/2Fhbmdk.png" tvg-status="live" group-title="Religious",K-TV
 https://a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/playlist.m3u8
-#EXTINF:-1 tvg-id="KTVEnglish.de" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/CkC7nPS.png" tvg-status="live" group-title="Religious",K-TV English
+#EXTINF:-1 tvg-id="famelack-qNPFTnOy6aknHV" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/CkC7nPS.png" tvg-status="live" group-title="Religious",K-TV English
 https://hlspackager.akamaized.net/live/DB/0512_KTV_HB13_05/HLS/0512_KTV_HB13_05.m3u8
-#EXTINF:-1 tvg-id="famelack-NVz2ZnKyBDLvrQ" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/6pulSHZ.png" tvg-status="live" group-title="General",kabel eins
+#EXTINF:-1 tvg-id="famelack-NVz2ZnKyBDLvrQ" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/6pulSHZ.png" tvg-status="live" group-title="Entertainment",kabel eins
 https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-RefcIuSWqtTcds" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kabel_eins_Doku_Logo_2016.svg/960px-Kabel_eins_Doku_Logo_2016.svg.png" tvg-status="live" group-title="General",kabel eins Doku
-https://s6.hopslan.com/dokuX/index.m3u8
-#EXTINF:-1 tvg-id="famelack-BwAEx0LmqBTmqp" tvg-country="DE" tvg-language="German" tvg-logo="https://i.ibb.co/sys7Vvq/Kanal9-Header-Webseite-oga.png" tvg-status="live" group-title="General",Kanal 9 Erzgebirge
-https://www.youtube-nocookie.com/embed/dXlj6ktCjLw
-#EXTINF:-1 tvg-id="famelack-hkGnYbKbnHGzDM" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/CVJWiM0.png" tvg-status="live" group-title="General",KaufBei TV
+#EXTINF:-1 tvg-id="famelack-BwAEx0LmqBTmqp" tvg-country="DE" tvg-language="German" tvg-logo="https://i.ibb.co/sys7Vvq/Kanal9-Header-Webseite-oga.png" tvg-status="live" group-title="Entertainment",Kanal 9 Erzgebirge
+https://www.youtube-nocookie.com/embed/qrLROl-h7LE
+#EXTINF:-1 tvg-id="famelack-hkGnYbKbnHGzDM" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/CVJWiM0.png" tvg-status="live" group-title="Shop",KaufBei TV
 https://elephant.t62a.com/hls/8103/index.m3u8
 #EXTINF:-1 tvg-id="KiKA.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/vZdNp5S.png" tvg-status="live" group-title="Kids",KiKA
 https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8
+#FTALT:https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
+#FTALT:https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
+#FTALT:https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
 #EXTINF:-1 tvg-id="KulturMD.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/io7cJ1Z.png" tvg-status="live" group-title="Culture",KulturMD
 http://58bd5b7a98e04.streamlock.net/medienasa-live/kulturmd_high/playlist.m3u8
 #EXTINF:-1 tvg-id="labor14.de" tvg-country="DE" tvg-language="German" tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg" tvg-status="live" group-title="General",labor14
 https://5acade5fc0c29.streamlock.net/OKGera/tmbz_live_high.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Ztcv27i6GrEiFD" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/4kYF4bK.png" tvg-status="live" group-title="General",Lausitzwelle
+#EXTINF:-1 tvg-id="famelack-Ztcv27i6GrEiFD" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/4kYF4bK.png" tvg-status="live" group-title="Music",Lausitzwelle
 https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2/playlist.m3u8?ref=
 #EXTINF:-1 tvg-id="LightChannel.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/0OmBlfE.png" tvg-status="live" group-title="Religious",Light Channel
 http://streamer1.streamhost.org:1935/salive/lctvde/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-HWTSet3C8bbwKJ" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",LooLoo Kids TV
+#EXTINF:-1 tvg-id="famelack-HWTSet3C8bbwKJ" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",LooLoo Kids TV
 https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
 #EXTINF:-1 tvg-id="MagentaMusik360.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/R74gG7U.png" tvg-status="down" group-title="Music",MagentaMusik 360
 https://streaming.magentamusik.de/csm/573870/magentamusik1/index.m3u8
@@ -243,27 +283,32 @@ https://jmp2.uk/plu-66c6fcfc6838ee00085beb1a.m3u8
 http://58bd5b7a98e04.streamlock.net/medienasa-live/mdf1_high/playlist.m3u8
 #EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png" tvg-status="live" group-title="General",MDR Fernsehen
 https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8
+#FTALT:https://mdr-live.ard-mcdn.de/mdr/live/hls/de/master360p1200.m3u8
+#FTALT:https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8
+#FTALT:https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8
+#FTALT:https://mdr-live.ard-mcdn.de/mdr/sa/hls/de/master360p1200.m3u8
 #EXTINF:-1 tvg-id="Medium.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Medium
 https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8
-#EXTINF:-1 tvg-id="famelack-xYgLb0tc6pAHED" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/SLrjImc.png" tvg-status="live" group-title="General",More Than Sports TV
+#EXTINF:-1 tvg-id="famelack-xYgLb0tc6pAHED" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/SLrjImc.png" tvg-status="live" group-title="Sports",More Than Sports TV
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 #EXTINF:-1 tvg-id="MoreTVCrime.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/639b558c73423d00071ce624/colorLogoSVG.svg" tvg-status="live" group-title="Series",More TV Crime
 https://jmp2.uk/plu-639b558c73423d00071ce624.m3u8
 #EXTINF:-1 tvg-id="Motorvision.de" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/v4kj8pI.png" tvg-status="down" group-title="Auto",Motorvision
 https://op-group1-swiftservehd-1.dens.tv/h/h09/index.m3u8
-#EXTINF:-1 tvg-id="MotorvisionPlus.de" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/5cs5GkJ.png" tvg-status="live" group-title="Auto",Motorvision+
+#FTALT:https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8
+#EXTINF:-1 tvg-id="famelack-5zsvZbp5i40Gds" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/5cs5GkJ.png" tvg-status="live" group-title="Auto",Motorvision+
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MTV.de" tvg-country="DE" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" tvg-status="live" group-title="Entertainment",MTV
 https://ma.anixa.tv/clips/stream/mtv/playlist.php
 #EXTINF:-1 tvg-id="MTVCLASSICS.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/5f92b56a367e170007cd43f4/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",MTV CLASSICS
 https://jmp2.uk/plu-5f92b56a367e170007cd43f4.m3u8
-#EXTINF:-1 tvg-id="MTVEmbarazadaalos16.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f98537a5a4341000733aefe/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",MTV Embarazada a los 16
+#EXTINF:-1 tvg-id="MTVEmbarazadaalos16.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f98537a5a4341000733aefe/colorLogoSVG.svg" tvg-status="down" group-title="Entertainment",MTV Embarazada a los 16
 https://jmp2.uk/plu-5f98537a5a4341000733aefe.m3u8
-#EXTINF:-1 tvg-id="MTVJerseys.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/62ac3d7dc23b400008ae5b5a/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",MTV Jerseys
+#EXTINF:-1 tvg-id="MTVJerseys.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/62ac3d7dc23b400008ae5b5a/colorLogoSVG.svg" tvg-status="down" group-title="Entertainment",MTV Jerseys
 https://jmp2.uk/plu-62ac3d7dc23b400008ae5b5a.m3u8
-#EXTINF:-1 tvg-id="MTVOriginals.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f1aadf373bed3000794d1d7/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",MTV Originals
+#EXTINF:-1 tvg-id="MTVOriginals.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f1aadf373bed3000794d1d7/colorLogoSVG.svg" tvg-status="down" group-title="Entertainment",MTV Originals
 https://jmp2.uk/plu-5f1aadf373bed3000794d1d7.m3u8
-#EXTINF:-1 tvg-id="MTVVerguenzaajena.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/63eb9495a8b227000841bf64/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",MTV Verguenza ajena
+#EXTINF:-1 tvg-id="MTVVerguenzaajena.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/63eb9495a8b227000841bf64/colorLogoSVG.svg" tvg-status="down" group-title="Entertainment",MTV Verguenza ajena
 https://jmp2.uk/plu-63eb9495a8b227000841bf64.m3u8
 #EXTINF:-1 tvg-id="famelack-YY7dAU666LVx7L" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/lt7xNWW.png" tvg-status="live" group-title="General",Munchen TV
 https://muenchentv.iptv-playoutcenter.de/muenchentv/muenchentv.stream_1/playlist.m3u8
@@ -273,14 +318,17 @@ https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
 https://jmp2.uk/plu-60080e8a4bf36000076a81b1.m3u8
 #EXTINF:-1 tvg-id="Nachrichten360.de" tvg-country="DE" tvg-language="German" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE4300003MR_20251209T125847SQUARE.png" tvg-status="live" group-title="News",Nachrichten 360
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01821-lovetvfast-nachrichten360-samsungde/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-4YOpv1CYox1W50" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Naruto Germany
+#EXTINF:-1 tvg-id="famelack-4YOpv1CYox1W50" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",Naruto Germany
 https://palatinmedia-naruto-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NDRFernsehen.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png" tvg-status="live" group-title="General",NDR Fernsehen
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
+#FTALT:https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master_540m3u8
+#FTALT:https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8
+#FTALT:https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+#FTALT:https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
 #EXTINF:-1 tvg-id="famelack-ZUrwxBDVVmyicG" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png" tvg-status="live" group-title="General",NDR Fernsehen International
 https://ndrint.akamaized.net/hls/live/2020766/ndr_int/index.m3u8
-#EXTINF:-1 tvg-id="famelack-9oFKf7u6XNNE0e" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",NDR Hamburg
-https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
+#FTALT:https://dash3.antik.sk/live/test_ndr_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-u7771iaNTRU3FW" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",NDR Mecklenburg-Vorpommern
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8
 #EXTINF:-1 tvg-id="famelack-xYvqRG0CoSA3Kr" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",NDR Niedersachsen
@@ -305,24 +353,28 @@ https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/index.m3u
 https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/ngrp:stream_all/index.m3u8
 #EXTINF:-1 tvg-id="famelack-dqYeIYeXXFZBkI" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/5sHzZAh.png" tvg-status="live" group-title="General",Niederbayern TV Landshut
 https://stream03.welocal.stream/stream/fhd-nbylandshut_75262/ngrp:stream_all/index.m3u8
+#FTALT:https://isar-tv.iptv-playoutcenter.de/isar-tv/isar-tv.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-0xxDuqMMk42taZ" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/0wnFhNi.png" tvg-status="live" group-title="General",Niederbayern TV Passau
 https://stream03.welocal.stream/stream/fhd-nbypassau_49171/ngrp:stream_all/index.m3u8
-#EXTINF:-1 tvg-id="famelack-9LxrSDS23mgklk" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png" tvg-status="live" group-title="General",Nitro
+#EXTINF:-1 tvg-id="famelack-9LxrSDS23mgklk" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png" tvg-status="live" group-title="Entertainment",Nitro
 https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-1lj5zvclavtoue" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/7A2LRKI.png" tvg-status="live" group-title="General",noa4 Hamburg
 https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
 #EXTINF:-1 tvg-id="famelack-tP3635LuUuZ9t3" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/941nrGb.png" tvg-status="live" group-title="General",noa4 Norderstedt
 https://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
-#EXTINF:-1 tvg-id="NordTV24.de" tvg-country="DE" tvg-language="German" tvg-logo="https://mvstream.nordtv24.eu/wp-content/uploads/2026/03/cropped-Unbenannt-1.jpeg" tvg-status="live" group-title="General",NordTV24
+#EXTINF:-1 tvg-id="famelack-n5ymbDrWCTS135" tvg-country="DE" tvg-language="German" tvg-logo="https://mvstream.nordtv24.eu/wp-content/uploads/2026/03/cropped-Unbenannt-1.jpeg" tvg-status="live" group-title="General",NordTV24
 https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8
-#EXTINF:-1 tvg-id="famelack-dYt045ogXamqS6" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/RkF2Kmx.png" tvg-status="live" group-title="General",NRWision
+#EXTINF:-1 tvg-id="famelack-dYt045ogXamqS6" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/RkF2Kmx.png" tvg-status="live" group-title="Education",NRWision
 https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-uulIpGX9jYzIDT" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/ISI5KDd.png" tvg-status="live" group-title="General",Oberpfalz TV
 https://oberpfalztv.iptv-playoutcenter.de/oberpfalztv/oberpfalztv.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="OFTVOffenbach.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/WAcxCJr.png" tvg-status="down" group-title="General",OF-TV Offenbach
 https://5864df9ceac85.streamlock.net/germanpictures-live/_definst_/mp4:streamschedule/playlist.m3u8
+#FTALT:https://5864df9ceac85.streamlock.net/germanpictures-live/mp4:streamschedule/playlist.m3u8
 #EXTINF:-1 tvg-id="OKDessau.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/nx4Wc8l.png" tvg-status="live" group-title="General",OK Dessau
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-dessau_high/playlist.m3u8
+#FTALT:https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:ok-dessau_high/playlist.m3u8
+#FTALT:https://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-dessau_high/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-ixhyYhnKxhDZBe" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/NPbfgQC.png" tvg-status="live" group-title="General",OK Flensburg
 https://live-cdn.oksh.de/play/hls/flensburgtv/index.m3u8
 #EXTINF:-1 tvg-id="OKKaiserslautern.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/MRrETTh.png" tvg-status="down" group-title="General",OK Kaiserslautern
@@ -333,20 +385,26 @@ https://s.ok54.de/mok-ks/kassel/playlist.m3u8
 https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8
 #EXTINF:-1 tvg-id="OKMagdeburg.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/zftoymR.png" tvg-status="live" group-title="General",OK Magdeburg
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-magdeburg_high/playlist.m3u8
+#FTALT:https://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-magdeburg_high/playlist.m3u8
 #EXTINF:-1 tvg-id="OKMerseburgQuerfurt.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/QfzdESc.png" tvg-status="live" group-title="General",OK Merseburg-Querfurt
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-merseburg_high/playlist.m3u8
+#FTALT:https://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-merseburg_high/playlist.m3u8
 #EXTINF:-1 tvg-id="OKRheinMain.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/XsmPI4N.jpg" tvg-status="down" group-title="General",OK Rhein-Main
 https://s.ok54.de/mok-rm/mok-rm/playlist.m3u8
 #EXTINF:-1 tvg-id="OKSalzwedel.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/jDmiTOS.png" tvg-status="live" group-title="General",OK Salzwedel
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-salzwedel_high/playlist.m3u8
+#FTALT:https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:ok-salzwedel_high/playlist.m3u8
+#FTALT:https://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-salzwedel_high/playlist.m3u8
 #EXTINF:-1 tvg-id="OKStendal.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/s9wo85l.png" tvg-status="live" group-title="General",OK Stendal
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-stendal_high/playlist.m3u8
+#FTALT:http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-stendal_high/playlist.m3u8
 #EXTINF:-1 tvg-id="OKTrier.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/nq32HIs.png" tvg-status="down" group-title="General",OK Trier
 https://s.ok54.de/ott/webstream/playlist.m3u8
 #EXTINF:-1 tvg-id="OKWeinstrasseNeustadt.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/bjTajXb.png" tvg-status="down" group-title="General",OK Weinstrasse Neustadt
 https://s.ok54.de/okweinstrasse/okweinstrasse/playlist.m3u8
 #EXTINF:-1 tvg-id="OKWernigerode.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/3gQvhSy.png" tvg-status="live" group-title="General",OK Wernigerode
 http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-wernigerode_high/playlist.m3u8
+#FTALT:http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-wernigerode_high/playlist.m3u8
 #EXTINF:-1 tvg-id="OK4.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/cUlMOlt.png" tvg-status="down" group-title="General",OK4
 https://s.ok54.de/abr_ok4/live/playlist.m3u8
 #EXTINF:-1 tvg-id="OK54.de" tvg-country="DE" tvg-language="German" tvg-logo="https://ok54.de/wp-content/uploads/2013/04/ok54_logo_schwarz.png" tvg-status="down" group-title="General",OK54
@@ -359,12 +417,14 @@ https://oneadriaapp.b-cdn.net/1080p/index.m3u8
 https://oneapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="Parlamentsfernsehen1.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/mksEgwx.png" tvg-status="live" group-title="Legislative",Parlamentsfernsehen 1
 https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8
+#FTALT:https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk1/_definst_/live/video/hk1_de.smil/playlist.m3u8
+#FTALT:https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk1-abr/live_or/13014bundestag-hk1/live_or_8000/chunks_dvr.m3u8
 #EXTINF:-1 tvg-id="Parlamentsfernsehen2.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/mksEgwx.png" tvg-status="down" group-title="Legislative",Parlamentsfernsehen 2
 https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk2/_definst_/live/video/hk2_de.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Parlamentsfernsehen3.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/mksEgwx.png" tvg-status="down" group-title="Legislative",Parlamentsfernsehen 3
 https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk3/_definst_/live/video/hk3_de.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-HiMqxCwB3tPMLP" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/NFj1qjr.png" tvg-status="live" group-title="General",Pearl TV
-https://www.youtube-nocookie.com/embed/HwnR8DmTJqg
+#EXTINF:-1 tvg-id="famelack-HiMqxCwB3tPMLP" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/NFj1qjr.png" tvg-status="live" group-title="Shop",Pearl TV
+https://www.youtube-nocookie.com/embed/mLu0Y7jp8qA
 #EXTINF:-1 tvg-id="phoenix.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/T1532t9.png" tvg-status="down" group-title="General",phoenix
 https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
 #EXTINF:-1 tvg-id="PlutoTV90sClassics.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/66b4990746762a00084c2f78/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV 90's Classics
@@ -381,6 +441,7 @@ https://jmp2.uk/plu-692ebafce72f03e07e7df985.m3u8
 https://jmp2.uk/plu-600ae6a78d801e0007117d21.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAnimals.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Animals
 https://jmp2.uk/plu-5d767ae7b456c8cf265ce922.m3u8
+#FTALT:https://jmp2.uk/plu-5ddf8ea0d000120009bcad83.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAnimation.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/612f761008a9e50007984ba0/colorLogoSVG.svg" tvg-status="live" group-title="Comedy",Pluto TV Animation
 https://jmp2.uk/plu-612f761008a9e50007984ba0.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAnimaux.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Animaux
@@ -389,197 +450,207 @@ https://jmp2.uk/plu-60925a44f0350600075a1fdc.m3u8
 https://jmp2.uk/plu-691b3669c48674840c3b832a.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAventure.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/611e7811eb9daf000764cbfd/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Aventure
 https://jmp2.uk/plu-611e7811eb9daf000764cbfd.m3u8
-#EXTINF:-1 tvg-id="PlutoTVBrigadeCriminelle.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/684bf01df7d8b74b625b7dd1/colorLogoSVG_1753890940151.svg" tvg-status="live" group-title="Series",Pluto TV Brigade Criminelle
+#EXTINF:-1 tvg-id="PlutoTVBrigadeCriminelle.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/684bf01df7d8b74b625b7dd1/colorLogoSVG_1753890940151.svg" tvg-status="down" group-title="Series",Pluto TV Brigade Criminelle
 https://jmp2.uk/plu-684bf01df7d8b74b625b7dd1.m3u8
-#EXTINF:-1 tvg-id="PlutoTVBritainatWar.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/625e8cb585ef320007806caf/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Britain at War
+#EXTINF:-1 tvg-id="PlutoTVBritainatWar.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/625e8cb585ef320007806caf/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV Britain at War
 https://jmp2.uk/plu-625e8cb585ef320007806caf.m3u8
-#EXTINF:-1 tvg-id="PlutoTVBritischeSerien.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/677e5a3d7bffa6000808dbf2/colorLogoSVG.svg" tvg-status="live" group-title="Series",Pluto TV Britische Serien
+#EXTINF:-1 tvg-id="PlutoTVBritischeSerien.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/677e5a3d7bffa6000808dbf2/colorLogoSVG.svg" tvg-status="down" group-title="Series",Pluto TV Britische Serien
 https://jmp2.uk/plu-677e5a3d7bffa6000808dbf2.m3u8
-#EXTINF:-1 tvg-id="PlutoTVBudTerence.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/65b917d333ea860008598a05/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Bud & Terence
+#EXTINF:-1 tvg-id="PlutoTVBudTerence.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/65b917d333ea860008598a05/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Bud & Terence
 https://jmp2.uk/plu-64be7398e4391c0008cdedfe.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCatastrofes.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/645a309c5a0cd5000873f609/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Catastrofes
+#EXTINF:-1 tvg-id="PlutoTVCatastrofes.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/645a309c5a0cd5000873f609/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Catastrofes
 https://jmp2.uk/plu-645a309c5a0cd5000873f609.m3u8
-#EXTINF:-1 tvg-id="PlutoTVChristmastuttolanno.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/612e05b885183d0007958101/colorLogoSVG_1770018716998.svg" tvg-status="live" group-title="Movies",Pluto TV Christmas tutto l'anno
+#EXTINF:-1 tvg-id="PlutoTVChristmastuttolanno.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/612e05b885183d0007958101/colorLogoSVG_1770018716998.svg" tvg-status="down" group-title="Movies",Pluto TV Christmas tutto l'anno
 https://jmp2.uk/plu-612e05b885183d0007958101.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCineComedia.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/colorLogoSVG_1769092378954.svg" tvg-status="live" group-title="Movies",Pluto TV Cine Comedia
+#EXTINF:-1 tvg-id="PlutoTVCineComedia.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/colorLogoSVG_1769092378954.svg" tvg-status="down" group-title="Movies",Pluto TV Cine Comedia
 https://jmp2.uk/plu-5f1ac8099c49f600076579b2.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCinedeautor.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/60cc807324d60a0007708dc8/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Cine de autor
+#EXTINF:-1 tvg-id="PlutoTVCinedeautor.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/60cc807324d60a0007708dc8/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Cine de autor
 https://jmp2.uk/plu-60cc807324d60a0007708dc8.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCineRomantico.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f1ac9a2d3611d0007a844bb/colorLogoSVG_1747044089433.svg" tvg-status="live" group-title="Movies",Pluto TV Cine Romantico
+#EXTINF:-1 tvg-id="PlutoTVCineRomantico.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f1ac9a2d3611d0007a844bb/colorLogoSVG_1747044089433.svg" tvg-status="down" group-title="Movies",Pluto TV Cine Romantico
 https://jmp2.uk/plu-5f1ac9a2d3611d0007a844bb.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCinemaItaliano.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa7d8359b270007861489/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Cinema Italiano
+#EXTINF:-1 tvg-id="PlutoTVCinemaItaliano.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa7d8359b270007861489/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Cinema Italiano
 https://jmp2.uk/plu-608aa7d8359b270007861489.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCinemaOrientale.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/6786235bd648bf0008c2780a/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Cinema Orientale
+#EXTINF:-1 tvg-id="PlutoTVCinemaOrientale.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/6786235bd648bf0008c2780a/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Cinema Orientale
 https://jmp2.uk/plu-6786235bd648bf0008c2780a.m3u8
 #EXTINF:-1 tvg-id="PlutoTVClassicTV.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5d134a74ca91eedee1630faa/colorLogoSVG.svg" tvg-status="live" group-title="Classic",Pluto TV Classic TV
 https://jmp2.uk/plu-5d134a74ca91eedee1630faa.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCocina.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f1acdaa8ba90f0007d5e760/colorLogoSVG.svg" tvg-status="live" group-title="Cooking",Pluto TV Cocina
+#EXTINF:-1 tvg-id="PlutoTVCocina.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f1acdaa8ba90f0007d5e760/colorLogoSVG.svg" tvg-status="down" group-title="Cooking",Pluto TV Cocina
 https://jmp2.uk/plu-5f1acdaa8ba90f0007d5e760.m3u8
-#EXTINF:-1 tvg-id="PlutoTVComediamadeinSpain.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f1abce155a03d0007718834/colorLogoSVG.svg" tvg-status="live" group-title="Comedy",Pluto TV Comedia made in Spain
+#EXTINF:-1 tvg-id="PlutoTVComediamadeinSpain.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5f1abce155a03d0007718834/colorLogoSVG.svg" tvg-status="down" group-title="Comedy",Pluto TV Comedia made in Spain
 https://jmp2.uk/plu-5f1abce155a03d0007718834.m3u8
 #EXTINF:-1 tvg-id="PlutoTVComediasRomanticas.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/655b5d865812e80008843bd1/colorLogoSVG_1747044085172.svg" tvg-status="down" group-title="Comedy",Pluto TV Comedias Romanticas
 https://jmp2.uk/plu-655b5d865812e80008843bd1.m3u8
 #EXTINF:-1 tvg-id="PlutoTVComedie.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/5f8eb91bb9b9e7000817e67f/colorLogoSVG.svg" tvg-status="live" group-title="Comedy",Pluto TV Comedie
 https://jmp2.uk/plu-5f8eb91bb9b9e7000817e67f.m3u8
-#EXTINF:-1 tvg-id="PlutoTVComediesCultes.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/67b4b2d976a934282e92d71c/colorLogoSVG.svg" tvg-status="live" group-title="Comedy",Pluto TV Comedies Cultes
+#EXTINF:-1 tvg-id="PlutoTVComediesCultes.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/67b4b2d976a934282e92d71c/colorLogoSVG.svg" tvg-status="down" group-title="Comedy",Pluto TV Comedies Cultes
 https://jmp2.uk/plu-67b4b2d976a934282e92d71c.m3u8
-#EXTINF:-1 tvg-id="PlutoTVConspiracy.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5d4ae94ef1a1bbb350ca41bb/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Conspiracy
+#EXTINF:-1 tvg-id="PlutoTVConspiracy.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5d4ae94ef1a1bbb350ca41bb/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV Conspiracy
 https://jmp2.uk/plu-5d4ae94ef1a1bbb350ca41bb.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCrime.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5e7b6c60fd20c50007910bf5/colorLogoSVG.svg" tvg-status="live" group-title="Series",Pluto TV Crime
+#EXTINF:-1 tvg-id="PlutoTVCrime.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5e7b6c60fd20c50007910bf5/colorLogoSVG.svg" tvg-status="down" group-title="Series",Pluto TV Crime
 https://jmp2.uk/plu-5e7b6c60fd20c50007910bf5.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCucina.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa718a8ec810007d87fee/colorLogoSVG_1774519163545.svg" tvg-status="live" group-title="Cooking",Pluto TV Cucina
+#FTALT:https://jmp2.uk/plu-5d767790d0438aceb41d03ae.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCucina.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa718a8ec810007d87fee/colorLogoSVG_1774519163545.svg" tvg-status="down" group-title="Cooking",Pluto TV Cucina
 https://jmp2.uk/plu-608aa718a8ec810007d87fee.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCuisine.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/5f8ed48146ba9e00078424b6/colorLogoSVG_1733440506677.svg" tvg-status="live" group-title="Cooking",Pluto TV Cuisine
+#EXTINF:-1 tvg-id="PlutoTVCuisine.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/5f8ed48146ba9e00078424b6/colorLogoSVG_1733440506677.svg" tvg-status="down" group-title="Cooking",Pluto TV Cuisine
 https://jmp2.uk/plu-5f8ed48146ba9e00078424b6.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCultFilms.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5c5c31f2f21b553c1f673fb0/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Cult Films
+#EXTINF:-1 tvg-id="PlutoTVCultFilms.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5c5c31f2f21b553c1f673fb0/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Cult Films
 https://jmp2.uk/plu-5c5c31f2f21b553c1f673fb0.m3u8
-#EXTINF:-1 tvg-id="PlutoTVDating.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/682318568e6c0f2f6c6e0038/colorLogoPNG_1750772750435.png" tvg-status="live" group-title="Series",Pluto TV Dating
+#EXTINF:-1 tvg-id="PlutoTVDating.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/682318568e6c0f2f6c6e0038/colorLogoPNG_1750772750435.png" tvg-status="down" group-title="Series",Pluto TV Dating
 https://jmp2.uk/plu-682318568e6c0f2f6c6e0038.m3u8
-#EXTINF:-1 tvg-id="PlutoTVDeutscheComedy.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/6672f49f61a39900089db68e/colorLogoSVG_1748857140231.svg" tvg-status="live" group-title="Comedy",Pluto TV Deutsche Comedy
+#EXTINF:-1 tvg-id="PlutoTVDeutscheComedy.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/6672f49f61a39900089db68e/colorLogoSVG_1748857140231.svg" tvg-status="down" group-title="Comedy",Pluto TV Deutsche Comedy
 https://jmp2.uk/plu-6672f49f61a39900089db68e.m3u8
-#EXTINF:-1 tvg-id="PlutoTVDiseno.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/64db2e0835425100080f2f5a/colorLogoSVG.svg" tvg-status="live" group-title="Lifestyle",Pluto TV Diseno
+#EXTINF:-1 tvg-id="PlutoTVDiseno.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/64db2e0835425100080f2f5a/colorLogoSVG.svg" tvg-status="down" group-title="Lifestyle",Pluto TV Diseno
 https://jmp2.uk/plu-64db2e0835425100080f2f5a.m3u8
-#EXTINF:-1 tvg-id="PlutoTVDocumentari.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa8a5709d6b0007b132fe/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Documentari
+#EXTINF:-1 tvg-id="PlutoTVDocumentari.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa8a5709d6b0007b132fe/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV Documentari
 https://jmp2.uk/plu-608aa8a5709d6b0007b132fe.m3u8
-#EXTINF:-1 tvg-id="PlutoTVExplore.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5ad9b8551b95267e225e59c1/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Explore
+#EXTINF:-1 tvg-id="PlutoTVExplore.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5ad9b8551b95267e225e59c1/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV Explore
 https://jmp2.uk/plu-5ad9b8551b95267e225e59c1.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFamilyMovieClub.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5dc3fc6b9133f500099c7d98/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Family Movie Club
+#EXTINF:-1 tvg-id="PlutoTVFamilyMovieClub.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5dc3fc6b9133f500099c7d98/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Family Movie Club
 https://jmp2.uk/plu-5dc3fc6b9133f500099c7d98.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFantasyHorror.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/685041d936c9361b1921c26c/colorLogoSVG_1753696742028.svg" tvg-status="live" group-title="Movies",Pluto TV Fantasy & Horror
+#EXTINF:-1 tvg-id="PlutoTVFantasyHorror.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/685041d936c9361b1921c26c/colorLogoSVG_1753696742028.svg" tvg-status="down" group-title="Movies",Pluto TV Fantasy & Horror
 https://jmp2.uk/plu-685041d936c9361b1921c26c.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilm.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa17fb9f4490007e6419a/colorLogoSVG_1733013721866.svg" tvg-status="live" group-title="Movies",Pluto TV Film
+#EXTINF:-1 tvg-id="PlutoTVFilm.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa17fb9f4490007e6419a/colorLogoSVG_1733013721866.svg" tvg-status="down" group-title="Movies",Pluto TV Film
 https://jmp2.uk/plu-608aa17fb9f4490007e6419a.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilmAzione.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa20a2e7f270007c4878d/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Film Azione
+#EXTINF:-1 tvg-id="PlutoTVFilmAzione.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa20a2e7f270007c4878d/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Film Azione
 https://jmp2.uk/plu-608aa20a2e7f270007c4878d.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFilmCommedia.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa512d67fd900072323db/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Film Commedia
 https://jmp2.uk/plu-608aa512d67fd900072323db.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilmRomantici.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa4a4cc92820007b663af/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Film Romantici
+#EXTINF:-1 tvg-id="PlutoTVFilmRomantici.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa4a4cc92820007b663af/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Film Romantici
 https://jmp2.uk/plu-608aa4a4cc92820007b663af.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilmStorici.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/68750875759366af05a151ce/colorLogoSVG_1756144112902.svg" tvg-status="live" group-title="Movies",Pluto TV Film Storici
+#EXTINF:-1 tvg-id="PlutoTVFilmStorici.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/68750875759366af05a151ce/colorLogoSVG_1756144112902.svg" tvg-status="down" group-title="Movies",Pluto TV Film Storici
 https://jmp2.uk/plu-68750875759366af05a151ce.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilmThriller.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa5e995132a00075f7005/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Film Thriller
+#EXTINF:-1 tvg-id="PlutoTVFilmThriller.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa5e995132a00075f7005/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Film Thriller
 https://jmp2.uk/plu-608aa5e995132a00075f7005.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFood.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5dc280c9aa218c0009724b4b/colorLogoSVG_1769092247484.svg" tvg-status="live" group-title="Cooking",Pluto TV Food
+#EXTINF:-1 tvg-id="PlutoTVFood.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5dc280c9aa218c0009724b4b/colorLogoSVG_1769092247484.svg" tvg-status="down" group-title="Cooking",Pluto TV Food
 https://jmp2.uk/plu-5dc280c9aa218c0009724b4b.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFrenchCollection.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/62f3e0522443200008c567d7/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",Pluto TV French Collection
+#FTALT:https://jmp2.uk/plu-5ddf930548ff9b00090d5686.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFrenchCollection.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/62f3e0522443200008c567d7/colorLogoSVG.svg" tvg-status="down" group-title="Entertainment",Pluto TV French Collection
 https://jmp2.uk/plu-62f3e0522443200008c567d7.m3u8
-#EXTINF:-1 tvg-id="PlutoTVGasolina.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/65bd0f53dc10a40008e68b96/colorLogoSVG_1747382175121.svg" tvg-status="live" group-title="Entertainment",Pluto TV Gasolina
+#EXTINF:-1 tvg-id="PlutoTVGasolina.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/65bd0f53dc10a40008e68b96/colorLogoSVG_1747382175121.svg" tvg-status="down" group-title="Entertainment",Pluto TV Gasolina
 https://jmp2.uk/plu-65bd0f53dc10a40008e68b96.m3u8
-#EXTINF:-1 tvg-id="PlutoTVGoreSlasher.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/66b0dfa1d512590008bfa7fd/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",Pluto TV Gore & Slasher
+#EXTINF:-1 tvg-id="PlutoTVGoreSlasher.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/66b0dfa1d512590008bfa7fd/colorLogoSVG.svg" tvg-status="down" group-title="Entertainment",Pluto TV Gore & Slasher
 https://jmp2.uk/plu-66b0dfa1d512590008bfa7fd.m3u8
-#EXTINF:-1 tvg-id="PlutoTVHaialarm.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/69b015c5d29cc97de7da4af8/colorLogoSVG_1779802132594.svg" tvg-status="live" group-title="Movies",Pluto TV Haialarm
+#EXTINF:-1 tvg-id="PlutoTVHaialarm.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/69b015c5d29cc97de7da4af8/colorLogoSVG_1779802132594.svg" tvg-status="down" group-title="Movies",Pluto TV Haialarm
 https://jmp2.uk/plu-69b015c5d29cc97de7da4af8.m3u8
-#EXTINF:-1 tvg-id="PlutoTVHistoire.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Histoire
+#EXTINF:-1 tvg-id="PlutoTVHistoire.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV Histoire
 https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8
-#EXTINF:-1 tvg-id="PlutoTVHistoria.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/61cd7b49543066000713b620/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Historia
+#EXTINF:-1 tvg-id="PlutoTVHistoria.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/61cd7b49543066000713b620/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV Historia
 https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8
-#EXTINF:-1 tvg-id="PlutoTVHorrorSerien.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/67ff7d9c7fc25e0e72451bc9/colorLogoSVG_1749796238266.svg" tvg-status="live" group-title="Series",Pluto TV Horror-Serien
+#EXTINF:-1 tvg-id="PlutoTVHorrorSerien.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/67ff7d9c7fc25e0e72451bc9/colorLogoSVG_1749796238266.svg" tvg-status="down" group-title="Series",Pluto TV Horror-Serien
 https://jmp2.uk/plu-67ff7d9c7fc25e0e72451bc9.m3u8
 #EXTINF:-1 tvg-id="PlutoTVImpacto.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/68adc697116b783a33f99e6c/colorLogoSVG_1760448744032.svg" tvg-status="live" group-title="Entertainment",Pluto TV Impacto
 https://jmp2.uk/plu-68adc697116b783a33f99e6c.m3u8
-#EXTINF:-1 tvg-id="PlutoTVInside.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/5f8ed3892ed7bb000741a1d2/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",Pluto TV Inside
+#EXTINF:-1 tvg-id="PlutoTVInside.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/5f8ed3892ed7bb000741a1d2/colorLogoSVG.svg" tvg-status="down" group-title="Entertainment",Pluto TV Inside
 https://jmp2.uk/plu-5f8ed3892ed7bb000741a1d2.m3u8
-#EXTINF:-1 tvg-id="PlutoTVInvasionAlien.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/654a35ce346f420008d5c36e/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Invasion Alien
+#EXTINF:-1 tvg-id="PlutoTVInvasionAlien.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/654a35ce346f420008d5c36e/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Invasion Alien
 https://jmp2.uk/plu-654a35ce346f420008d5c36e.m3u8
-#EXTINF:-1 tvg-id="PlutoTVInvestigation.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/63808dc806aa4700075f319a/colorLogoSVG.svg" tvg-status="live" group-title="Series",Pluto TV Investigation
+#EXTINF:-1 tvg-id="PlutoTVInvestigation.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/63808dc806aa4700075f319a/colorLogoSVG.svg" tvg-status="down" group-title="Series",Pluto TV Investigation
 https://jmp2.uk/plu-63808dc806aa4700075f319a.m3u8
-#EXTINF:-1 tvg-id="PlutoTVKDrama.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/6475bfec536e0c0008858e9f/colorLogoSVG.svg" tvg-status="live" group-title="Series",Pluto TV K-Drama
+#EXTINF:-1 tvg-id="PlutoTVKDrama.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/6475bfec536e0c0008858e9f/colorLogoSVG.svg" tvg-status="down" group-title="Series",Pluto TV K-Drama
 https://jmp2.uk/plu-6475bfec536e0c0008858e9f.m3u8
-#EXTINF:-1 tvg-id="PlutoTVKidsClassics.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoSVG_1750147035014.svg" tvg-status="live" group-title="Kids",Pluto TV Kids Classics
+#EXTINF:-1 tvg-id="PlutoTVKidsClassics.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoSVG_1750147035014.svg" tvg-status="down" group-title="Kids",Pluto TV Kids Classics
 https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
-#EXTINF:-1 tvg-id="PlutoTVKultComedies.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/66337de656fc840008ff7a65/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Kult Comedies
+#FTALT:https://jmp2.uk/plu-654a58dbf9cc82000868f0fb.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKultComedies.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/66337de656fc840008ff7a65/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Kult Comedies
 https://jmp2.uk/plu-66337de656fc840008ff7a65.m3u8
-#EXTINF:-1 tvg-id="PlutoTVKultfilme.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5dde47b63585b500099f74ec/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Kultfilme
+#EXTINF:-1 tvg-id="PlutoTVKultfilme.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5dde47b63585b500099f74ec/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Kultfilme
 https://jmp2.uk/plu-5dde47b63585b500099f74ec.m3u8
-#EXTINF:-1 tvg-id="PlutoTVLegamiLetali.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/64808a8c536e0c0008a276d1/colorLogoSVG_1747395858992.svg" tvg-status="live" group-title="Movies",Pluto TV Legami Letali
+#EXTINF:-1 tvg-id="PlutoTVLegamiLetali.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/64808a8c536e0c0008a276d1/colorLogoSVG_1747395858992.svg" tvg-status="down" group-title="Movies",Pluto TV Legami Letali
 https://jmp2.uk/plu-64808a8c536e0c0008a276d1.m3u8
-#EXTINF:-1 tvg-id="PlutoTVMotor.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/6080345ebb49b90007ce0baf/colorLogoSVG.svg" tvg-status="live" group-title="Auto",Pluto TV Motor
+#EXTINF:-1 tvg-id="PlutoTVMotor.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/6080345ebb49b90007ce0baf/colorLogoSVG.svg" tvg-status="down" group-title="Auto",Pluto TV Motor
 https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
-#EXTINF:-1 tvg-id="PlutoTVMovies.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Movies
+#EXTINF:-1 tvg-id="PlutoTVMovies.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Movies
 https://jmp2.uk/plu-5c5c3b948002db3c3e0b262e.m3u8
-#EXTINF:-1 tvg-id="PlutoTVMystery.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/617aad99b68ef100072608cd/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Mystery
+#FTALT:https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8
+#EXTINF:-1 tvg-id="PlutoTVMystery.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/617aad99b68ef100072608cd/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV Mystery
 https://jmp2.uk/plu-617aad99b68ef100072608cd.m3u8
-#EXTINF:-1 tvg-id="PlutoTVNatura.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/60802b37709d6b0007b0c549/colorLogoSVG_1773147389391.svg" tvg-status="live" group-title="Documentary",Pluto TV Natura
+#EXTINF:-1 tvg-id="PlutoTVNatura.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/60802b37709d6b0007b0c549/colorLogoSVG_1773147389391.svg" tvg-status="down" group-title="Documentary",Pluto TV Natura
 https://jmp2.uk/plu-60802b37709d6b0007b0c549.m3u8
-#EXTINF:-1 tvg-id="PlutoTVNature.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5be1c3f9851dd5632e2c91b2/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Nature
+#EXTINF:-1 tvg-id="PlutoTVNature.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5be1c3f9851dd5632e2c91b2/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV Nature
 https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8
-#EXTINF:-1 tvg-id="PlutoTVNottidiPassione.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/6911c9704316999535eb21cf/colorLogoSVG_1766041294522.svg" tvg-status="live" group-title="Movies",Pluto TV Notti di Passione
+#EXTINF:-1 tvg-id="PlutoTVNottidiPassione.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/6911c9704316999535eb21cf/colorLogoSVG_1766041294522.svg" tvg-status="down" group-title="Movies",Pluto TV Notti di Passione
 https://jmp2.uk/plu-6911c9704316999535eb21cf.m3u8
-#EXTINF:-1 tvg-id="PlutoTVPetrolHeads.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/65a7b0814a10d800085ff2df/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV PetrolHeads
+#EXTINF:-1 tvg-id="PlutoTVPetrolHeads.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/65a7b0814a10d800085ff2df/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV PetrolHeads
 https://jmp2.uk/plu-65a7b0814a10d800085ff2df.m3u8
-#EXTINF:-1 tvg-id="PlutoTVPolar.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/5f8ed4dbf6bb0800071ffbcb/colorLogoSVG.svg" tvg-status="live" group-title="Series",Pluto TV Polar
+#EXTINF:-1 tvg-id="PlutoTVPolar.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/5f8ed4dbf6bb0800071ffbcb/colorLogoSVG.svg" tvg-status="down" group-title="Series",Pluto TV Polar
 https://jmp2.uk/plu-5f8ed4dbf6bb0800071ffbcb.m3u8
-#EXTINF:-1 tvg-id="PlutoTVPolizeiserien.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoSVG_1753350668128.svg" tvg-status="live" group-title="Series",Pluto TV Polizeiserien
+#EXTINF:-1 tvg-id="PlutoTVPolizeiserien.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoSVG_1753350668128.svg" tvg-status="down" group-title="Series",Pluto TV Polizeiserien
 https://jmp2.uk/plu-64be64445dc166000899ce75.m3u8
-#EXTINF:-1 tvg-id="PlutoTVPsycho.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/65ce480a78df2200131c597b/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Psycho
+#EXTINF:-1 tvg-id="PlutoTVPsycho.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/65ce480a78df2200131c597b/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Psycho
 https://jmp2.uk/plu-65ce480a78df2200131c597b.m3u8
-#EXTINF:-1 tvg-id="PlutoTVRealLife.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/60801976f92a750007a0699c/colorLogoSVG_1775123848386.svg" tvg-status="live" group-title="Lifestyle",Pluto TV Real Life
+#EXTINF:-1 tvg-id="PlutoTVRealLife.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/60801976f92a750007a0699c/colorLogoSVG_1775123848386.svg" tvg-status="down" group-title="Lifestyle",Pluto TV Real Life
 https://jmp2.uk/plu-60801976f92a750007a0699c.m3u8
-#EXTINF:-1 tvg-id="PlutoTVRetroToons.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoSVG.svg" tvg-status="live" group-title="Animation",Pluto TV Retro Toons
+#EXTINF:-1 tvg-id="PlutoTVRetroToons.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoSVG.svg" tvg-status="down" group-title="Animation",Pluto TV Retro Toons
 https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8
-#EXTINF:-1 tvg-id="PlutoTVScherzierisate.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/609404b0a8ec810007d8de9d/colorLogoSVG.svg" tvg-status="live" group-title="Comedy",Pluto TV Scherzi e risate
+#FTALT:https://jmp2.uk/plu-5c5c2b9d8002db3c3e0b1c6d.m3u8
+#EXTINF:-1 tvg-id="PlutoTVScherzierisate.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/609404b0a8ec810007d8de9d/colorLogoSVG.svg" tvg-status="down" group-title="Comedy",Pluto TV Scherzi e risate
 https://jmp2.uk/plu-609404b0a8ec810007d8de9d.m3u8
-#EXTINF:-1 tvg-id="PlutoTVScifiSeries.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/619247c34a270700077c8415/colorLogoSVG.svg" tvg-status="live" group-title="Series",Pluto TV Sci-fi Series
+#EXTINF:-1 tvg-id="PlutoTVScifiSeries.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/619247c34a270700077c8415/colorLogoSVG.svg" tvg-status="down" group-title="Series",Pluto TV Sci-fi Series
 https://jmp2.uk/plu-619247c34a270700077c8415.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSerie.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5dc190f7bfed110009d934c3/colorLogoSVG.svg" tvg-status="live" group-title="Series",Pluto TV Serie
+#EXTINF:-1 tvg-id="PlutoTVSerie.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5dc190f7bfed110009d934c3/colorLogoSVG.svg" tvg-status="down" group-title="Series",Pluto TV Serie
 https://jmp2.uk/plu-5dc190f7bfed110009d934c3.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSerieCrime.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa777b907770007e5d05d/colorLogoSVG_1750402183103.svg" tvg-status="live" group-title="Series",Pluto TV Serie Crime
+#FTALT:https://jmp2.uk/plu-60b9ff2722bfa400072676ef.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSerieCrime.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa777b907770007e5d05d/colorLogoSVG_1750402183103.svg" tvg-status="down" group-title="Series",Pluto TV Serie Crime
 https://jmp2.uk/plu-608aa777b907770007e5d05d.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSerieSciFi.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoSVG_1750259775614.svg" tvg-status="live" group-title="Movies",Pluto TV Serie Sci-Fi
+#EXTINF:-1 tvg-id="PlutoTVSerieSciFi.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoSVG_1750259775614.svg" tvg-status="down" group-title="Movies",Pluto TV Serie Sci-Fi
 https://jmp2.uk/plu-67ed14aaf7c5d70b9089c3bf.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSeriescriminales.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/65cf6ab58145cb0008129ca8/colorLogoSVG.svg" tvg-status="live" group-title="Series",Pluto TV Series criminales
+#EXTINF:-1 tvg-id="PlutoTVSeriescriminales.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/65cf6ab58145cb0008129ca8/colorLogoSVG.svg" tvg-status="down" group-title="Series",Pluto TV Series criminales
 https://jmp2.uk/plu-65cf6ab58145cb0008129ca8.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSeriesFantastiques.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/625ec7a1c853fd00073b38fd/colorLogoSVG_1775048560569.svg" tvg-status="live" group-title="Series",Pluto TV Series Fantastiques
+#EXTINF:-1 tvg-id="PlutoTVSeriesFantastiques.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/625ec7a1c853fd00073b38fd/colorLogoSVG_1775048560569.svg" tvg-status="down" group-title="Series",Pluto TV Series Fantastiques
 https://jmp2.uk/plu-625ec7a1c853fd00073b38fd.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSherlock.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5dc2c00abfed110009d97243/colorLogoSVG.svg" tvg-status="live" group-title="Classic",Pluto TV Sherlock
+#EXTINF:-1 tvg-id="PlutoTVSherlock.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5dc2c00abfed110009d97243/colorLogoSVG.svg" tvg-status="down" group-title="Classic",Pluto TV Sherlock
 https://jmp2.uk/plu-5dc2c00abfed110009d97243.m3u8
-#EXTINF:-1 tvg-id="PlutoTVShore.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/67e3b0d2443f0671bc8a1297/colorLogoSVG_1747721158574.svg" tvg-status="live" group-title="Entertainment",Pluto TV Shore
+#EXTINF:-1 tvg-id="PlutoTVShore.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/67e3b0d2443f0671bc8a1297/colorLogoSVG_1747721158574.svg" tvg-status="down" group-title="Entertainment",Pluto TV Shore
 https://jmp2.uk/plu-67e3b0d2443f0671bc8a1297.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSitcoms.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/62f53dc6ee9a0400071dc22b/colorLogoPNG.png" tvg-status="live" group-title="Series",Pluto TV Sitcoms
+#EXTINF:-1 tvg-id="PlutoTVSitcoms.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/62f53dc6ee9a0400071dc22b/colorLogoPNG.png" tvg-status="down" group-title="Series",Pluto TV Sitcoms
 https://jmp2.uk/plu-5d767ab2b456c8cf265ce921.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSpace.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/61409f8d6feb30000766b675/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Space
+#FTALT:https://jmp2.uk/plu-62f53dc6ee9a0400071dc22b.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSpace.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/61409f8d6feb30000766b675/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV Space
 https://jmp2.uk/plu-61409f8d6feb30000766b675.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSport.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608030eff4b6f70007e1684c/colorLogoSVG_1746816937756.svg" tvg-status="live" group-title="Sports",Pluto TV Sport
+#FTALT:https://jmp2.uk/plu-5dbc2f98777f2e0009934ae7.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSport.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608030eff4b6f70007e1684c/colorLogoSVG_1746816937756.svg" tvg-status="down" group-title="Sports",Pluto TV Sport
 https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8
-#EXTINF:-1 tvg-id="PlutoTVStarTrek.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Star Trek
+#EXTINF:-1 tvg-id="PlutoTVStarTrek.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Star Trek
 https://jmp2.uk/plu-6152ee71bf99590007893a11.m3u8
-#EXTINF:-1 tvg-id="PlutoTVStarTrekAnimation.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/69492467ae33e24d916e56cf/colorLogoSVG_1770896970638.svg" tvg-status="live" group-title="Animation",Pluto TV Star Trek: Animation
+#EXTINF:-1 tvg-id="PlutoTVStarTrekAnimation.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/69492467ae33e24d916e56cf/colorLogoSVG_1770896970638.svg" tvg-status="down" group-title="Animation",Pluto TV Star Trek: Animation
 https://jmp2.uk/plu-69492467ae33e24d916e56cf.m3u8
-#EXTINF:-1 tvg-id="PlutoTVStoria.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/65253fdf3fd33c00080214a3/colorLogoSVG_1773147329672.svg" tvg-status="live" group-title="Documentary",Pluto TV Storia
+#EXTINF:-1 tvg-id="PlutoTVStoria.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/65253fdf3fd33c00080214a3/colorLogoSVG_1773147329672.svg" tvg-status="down" group-title="Documentary",Pluto TV Storia
 https://jmp2.uk/plu-65253fdf3fd33c00080214a3.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSuperKids.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/652557d93fd33c000802f995/colorLogoSVG_1733440632203.svg" tvg-status="live" group-title="Kids",Pluto TV Super Kids
+#EXTINF:-1 tvg-id="PlutoTVSuperKids.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/652557d93fd33c000802f995/colorLogoSVG_1733440632203.svg" tvg-status="down" group-title="Kids",Pluto TV Super Kids
 https://jmp2.uk/plu-652557d93fd33c000802f995.m3u8
-#EXTINF:-1 tvg-id="PlutoTVTeen.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoSVG_1761820518354.svg" tvg-status="live" group-title="Kids",Pluto TV Teen
+#EXTINF:-1 tvg-id="PlutoTVTeen.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoSVG_1761820518354.svg" tvg-status="down" group-title="Kids",Pluto TV Teen
 https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8
-#EXTINF:-1 tvg-id="PlutoTVTelenovelasClasicas.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/662a69daa0a74e00087a1c72/colorLogoSVG.svg" tvg-status="live" group-title="Series",Pluto TV Telenovelas Clasicas
+#FTALT:https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8
+#FTALT:https://jmp2.uk/plu-63eb573ba99571000897135b.m3u8
+#EXTINF:-1 tvg-id="PlutoTVTelenovelasClasicas.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/662a69daa0a74e00087a1c72/colorLogoSVG.svg" tvg-status="down" group-title="Series",Pluto TV Telenovelas Clasicas
 https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8
-#EXTINF:-1 tvg-id="PlutoTVTelerealiteFrance.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/699865ccac36b147e74619fe/colorLogoSVG_1779788356699.svg" tvg-status="live" group-title="Entertainment",Pluto TV Telerealite France
+#EXTINF:-1 tvg-id="PlutoTVTelerealiteFrance.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/699865ccac36b147e74619fe/colorLogoSVG_1779788356699.svg" tvg-status="down" group-title="Entertainment",Pluto TV Telerealite France
 https://jmp2.uk/plu-699865ccac36b147e74619fe.m3u8
-#EXTINF:-1 tvg-id="PlutoTVToons.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/6880aa28164eb4890282e803/colorLogoSVG_1760522028914.svg" tvg-status="live" group-title="Kids",Pluto TV Toons
+#EXTINF:-1 tvg-id="PlutoTVToons.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/6880aa28164eb4890282e803/colorLogoSVG_1760522028914.svg" tvg-status="down" group-title="Kids",Pluto TV Toons
 https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8
-#EXTINF:-1 tvg-id="PlutoTVToto.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/65253f9881f942000833ccd5/colorLogoSVG_1774617972809.svg" tvg-status="live" group-title="Movies",Pluto TV Toto
+#EXTINF:-1 tvg-id="PlutoTVToto.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/65253f9881f942000833ccd5/colorLogoSVG_1774617972809.svg" tvg-status="down" group-title="Movies",Pluto TV Toto
 https://jmp2.uk/plu-65253f9881f942000833ccd5.m3u8
-#EXTINF:-1 tvg-id="PlutoTVToughJobs.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/600acaff5f2d6e000745effb/colorLogoSVG.svg" tvg-status="live" group-title="Series",Pluto TV Tough Jobs
+#EXTINF:-1 tvg-id="PlutoTVToughJobs.de" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/600acaff5f2d6e000745effb/colorLogoSVG.svg" tvg-status="down" group-title="Series",Pluto TV Tough Jobs
 https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8
-#EXTINF:-1 tvg-id="PlutoTVViaggi.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/63c923944207be0007fd0887/colorLogoSVG_1774882201565.svg" tvg-status="live" group-title="Lifestyle",Pluto TV Viaggi
+#EXTINF:-1 tvg-id="PlutoTVViaggi.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/63c923944207be0007fd0887/colorLogoSVG_1774882201565.svg" tvg-status="down" group-title="Lifestyle",Pluto TV Viaggi
 https://jmp2.uk/plu-63c923944207be0007fd0887.m3u8
 #EXTINF:-1 tvg-id="PlutoTVWestern.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoSVG_1732030686225.svg" tvg-status="live" group-title="Movies",Pluto TV Western
 https://jmp2.uk/plu-630dd3b2605f140007e002f5.m3u8
-#EXTINF:-1 tvg-id="PlutoTVWesternSerien.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/682453215c646751955e1204/colorLogoSVG_1758265232754.svg" tvg-status="live" group-title="Series",Pluto TV Western Serien
+#FTALT:https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8
+#FTALT:https://jmp2.uk/plu-62e7fb67478a5b0007e6c50c.m3u8
+#EXTINF:-1 tvg-id="PlutoTVWesternSerien.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/682453215c646751955e1204/colorLogoSVG_1758265232754.svg" tvg-status="down" group-title="Series",Pluto TV Western Serien
 https://jmp2.uk/plu-682453215c646751955e1204.m3u8
-#EXTINF:-1 tvg-id="PlutoTVZombies.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/65786888b228b7000843ad9a/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Pluto TV Zombies
+#EXTINF:-1 tvg-id="PlutoTVZombies.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/65786888b228b7000843ad9a/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Zombies
 https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
 #EXTINF:-1 tvg-id="famelack-Ubrmy3xb62Fg9U" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/zZOk3nh.png" tvg-status="live" group-title="General",ProSieben
 https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-ZDDOpXN3O4NOok" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/ProSieben_MAXX_Logo.svg/960px-ProSieben_MAXX_Logo.svg.png" tvg-status="live" group-title="General",ProSieben Maxx
-https://s6.hopslan.com/pro7maxxX/index.m3u8
 #EXTINF:-1 tvg-id="PUNKTumFernsehen.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/3yamOmw.png" tvg-status="live" group-title="General",PUNKTum Fernsehen
 http://58bd5b7a98e04.streamlock.net/medienasa-live/punktum_high/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-OLmlejUUhCqlk2" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/EybRtsI.png" tvg-status="live" group-title="General",QVC
+#EXTINF:-1 tvg-id="QVC.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/EybRtsI.png" tvg-status="live" group-title="Shop",QVC
 https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8
-#EXTINF:-1 tvg-id="famelack-vej8gxvXo5m19M" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",QVC Deutschland: QVC 1
+#EXTINF:-1 tvg-id="famelack-vej8gxvXo5m19M" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="Shop",QVC Deutschland: QVC 1
 https://www.youtube-nocookie.com/embed/zyArwYJdK9c
-#EXTINF:-1 tvg-id="famelack-EnBVymvEEEZceD" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",QVC Deutschland: QVC 2
+#EXTINF:-1 tvg-id="famelack-EnBVymvEEEZceD" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="Shop",QVC Deutschland: QVC 2
 https://www.youtube-nocookie.com/embed/UcbiF9UXX8Q
 #EXTINF:-1 tvg-id="QVCStyle.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/DwdkHGj.png" tvg-status="live" group-title="Shop",QVC Style
 https://qvcde-live.akamaized.net/hls/live/2097104/qby/master.m3u8
@@ -589,20 +660,19 @@ https://qvcde-live.akamaized.net/hls/live/2097104/qps/master.m3u8
 https://live.creacast.com/radio21/smil:radio21.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioBremenFernsehen.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/wsTOcuX.png" tvg-status="down" group-title="General",Radio Bremen Fernsehen
 https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master-360p-1200.m3u8
+#FTALT:https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
 #EXTINF:-1 tvg-id="RadioWeserTVBremen.de" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="down" group-title="Music",Radio Weser TV Bremen
 https://5857499ee635b.streamlock.net/radiowesertv-live/_definst_/mp4:livestreamTV/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-rahlDGPnE1FWrR" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Rakuten TV Crime Series Germany
-https://b6244e915ee04a5aa758e863a55a6a3d.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6217/master.m3u8
-#EXTINF:-1 tvg-id="famelack-gaIbE0ft11ifJV" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Rakuten TV Romance Movies Germany
-https://romance-rakuten-tv-de.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6475/master.m3u8
-#EXTINF:-1 tvg-id="famelack-SE1h1zk5kvUylr" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Rakuten TV Thrillers Germany
-https://thriller-rakuten-tv-de.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6481/master.m3u8
+#FTALT:https://5857499ee635b.streamlock.net/radiowesertv-live/mp4:livestreamTV/playlist.m3u8
 #EXTINF:-1 tvg-id="RAN1.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/zRg2BEa.png" tvg-status="live" group-title="General",RAN1
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ran1_high/playlist.m3u8
+#FTALT:https://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ran1_high/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-D4fjmuUPITRfet" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png" tvg-status="live" group-title="General",rbb Fernsehen
 https://dash2.antik.sk/live/test_rbb_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="RBW.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/A0UKdix.png" tvg-status="live" group-title="General",RBW
 http://58bd5b7a98e04.streamlock.net/medienasa-live/rbw_high/playlist.m3u8
+#FTALT:https://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:rbw_high/playlist.m3u8
+#FTALT:https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:rbw_high/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-i2oVTNlM3TCzLz" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/3koyLef.png" tvg-status="live" group-title="General",Regio TV Bodensee
 https://regiotv-b.iptv-playoutcenter.de/regiotv-b/regiotv-b.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-1BfHLDA67bx4O6" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/3koyLef.png" tvg-status="live" group-title="General",Regio TV Stuttgart
@@ -611,24 +681,24 @@ https://regiotv-s.iptv-playoutcenter.de/regiotv-s/regiotv-s.stream_1/playlist.m3
 https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:RFH_high/index.m3u8
 #EXTINF:-1 tvg-id="RFO.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/902BHGL.png" tvg-status="down" group-title="General",RFO
 https://stream01.stream.welocal.world/stream/fhd-rfo_66876/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-50AOLuz78mWfKm" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/4wMZ8Em.png" tvg-status="live" group-title="General",RiC
+#EXTINF:-1 tvg-id="famelack-50AOLuz78mWfKm" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/4wMZ8Em.png" tvg-status="live" group-title="Family",RiC
 https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
+#FTALT:https://rictv.iptv-playoutcenter.de/rictv/rictv-web/chunks.m3u8
 #EXTINF:-1 tvg-id="RiCtoday.de" tvg-country="DE" tvg-language="German" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/d/d8/RiC.today_%282021-.n.v.%29.png/revision/latest?cb=20250526154046" tvg-status="live" group-title="General",RiC.today
 http://88.212.7.14/live/test_ric_international_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="RockAntenne.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/nvFXRjH.png" tvg-status="live" group-title="General",Rock Antenne
 https://stream.rockantenne.de/rockantenne/stream/mp3
 #EXTINF:-1 tvg-id="RocklandTV.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/6ve1FTN.png" tvg-status="down" group-title="General",Rockland TV
 https://live.creacast.com/rockland-radio/smil:rockland-radio.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-4uVJ6q6wliLG97" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/v1PIbB2.png" tvg-status="live" group-title="General",RT DE
+#EXTINF:-1 tvg-id="famelack-4uVJ6q6wliLG97" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/v1PIbB2.png" tvg-status="live" group-title="News",RT DE
 https://rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8
+#FTALT:https://rt-ger.rttv.com/live/rtdeutsch/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-8vAqpTND3MkcrO" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/94K94k2.png" tvg-status="live" group-title="General",RTL
 https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-brqnNRKBRjnKyb" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/KbdK8t9.png" tvg-status="live" group-title="General",RTL Super
-https://s6.hopslan.com/superX/index.m3u8
 #EXTINF:-1 tvg-id="famelack-g84vhHwCj4wZxe" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png" tvg-status="live" group-title="General",RTL Zwei
-https://s6.hopslan.com/rtl2q/index.m3u8
-#EXTINF:-1 tvg-id="famelack-2JS34GnR0Dkvz5" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png" tvg-status="live" group-title="General",RTLup
-https://s6.hopslan.com/rtltupz/index.m3u8
+https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="RTLup.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png" tvg-status="live" group-title="General",RTLup
+https://w1.hopslan.com/RTLup0/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="famelack-5GZMPi9AV9upaO" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/OodehFV.png" tvg-status="live" group-title="General",Saarland Fernsehen 1
 https://saarland1.iptv-playoutcenter.de/saarland1/saarland1.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-fUPLgxn46ADnP7" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/Yv7j4ia.png" tvg-status="live" group-title="General",Saarland Fernsehen 2
@@ -649,6 +719,7 @@ https://leipzig.iptv-playoutcenter.de/leipzig/leipzigfernsehen.stream_1/playlist
 https://58de7a369a9c4.streamlock.net/salvetv/ngrp:stream_720p_web/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-UFym6UV0MF6AZF" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png" tvg-status="live" group-title="General",SAT.1 Gold
 https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
+#FTALT:https://s5.hopslan.com/SAT1GOLD0/index.m3u8
 #EXTINF:-1 tvg-id="famelack-5J132TbInkq065" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/3TgBg9v.jpg" tvg-status="live" group-title="General",Seenluft24
 https://h056.video-stream-hosting.de/easycast7-live/_definst_/mp4:livestreamhd20/playlist.m3u8?ref=
 #EXTINF:-1 tvg-id="famelack-RYdZg82PmuShbI" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",Sender Neu Jerusalem
@@ -657,8 +728,8 @@ https://bild-und-ton.stream/snj-de/snj-de.smil/.m3u8
 https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.m3u8
 #EXTINF:-1 tvg-id="SeriesbyPlutoTV.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/5f8ed2d1c34c2300073bf02c/colorLogoSVG_1775048963457.svg" tvg-status="live" group-title="Series",Series by Pluto TV
 https://jmp2.uk/plu-5f8ed2d1c34c2300073bf02c.m3u8
-#EXTINF:-1 tvg-id="famelack-Shv7333JOv8tjv" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/4P6L58f.png" tvg-status="live" group-title="General",Shop LC
-https://www.youtube-nocookie.com/embed/xJjQOnixRtA
+#EXTINF:-1 tvg-id="famelack-Shv7333JOv8tjv" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/4P6L58f.png" tvg-status="live" group-title="Shop",Shop LC
+https://www.youtube-nocookie.com/embed/swgi7vgWTXc
 #EXTINF:-1 tvg-id="famelack-fWZxKZWO7ZnqqI" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png" tvg-status="live" group-title="General",sixx
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="SkySportF1.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Sky_Sport_F1_-_Logo_2020.svg/960px-Sky_Sport_F1_-_Logo_2020.svg.png" tvg-status="down" group-title="Sports",Sky Sport F1
@@ -677,24 +748,25 @@ http://94.130.48.67:8042/stream/50/index.m3u8
 http://euvia.cdn.ses-ps.com/HLS-Live/index.m3u8
 #EXTINF:-1 tvg-id="SonusFM.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/h29rUcG.png" tvg-status="down" group-title="General",Sonus FM
 http://www.sonus.fm:1935/public/stream_source/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-e8rG5QU8htEE7k" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/1hNgHbB.png" tvg-status="live" group-title="General",Sophia TV
+#EXTINF:-1 tvg-id="famelack-e8rG5QU8htEE7k" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/1hNgHbB.png" tvg-status="live" group-title="Religious",Sophia TV
 https://bild-und-ton.stream/sophiatv-en/smil:sophia-tv-en.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-JaVEBZI59FJaVc" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/T2JPCq2.png" tvg-status="live" group-title="General",Sophia TV Espanol
 https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-1gbXonkFceJ3sY" tvg-country="DE" tvg-language="French" tvg-logo="https://i.imgur.com/T2JPCq2.png" tvg-status="live" group-title="General",Sophia TV Francais
+#EXTINF:-1 tvg-id="famelack-1gbXonkFceJ3sY" tvg-country="DE" tvg-language="French" tvg-logo="https://i.imgur.com/T2JPCq2.png" tvg-status="live" group-title="Religious",Sophia TV Francais
 https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SouthParkVersionOriginal.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/63d7a8e5a9957100086bfc23/colorLogoSVG.svg" tvg-status="live" group-title="Animation",South Park Version Original
+#EXTINF:-1 tvg-id="SouthParkVersionOriginal.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/63d7a8e5a9957100086bfc23/colorLogoSVG.svg" tvg-status="down" group-title="Animation",South Park Version Original
 https://jmp2.uk/plu-63d7a8e5a9957100086bfc23.m3u8
 #EXTINF:-1 tvg-id="SouthParkButtersCollection.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/646b14a0e94c3800082a8d3a/colorLogoSVG.svg" tvg-status="live" group-title="Animation",South Park: Butters Collection
 https://jmp2.uk/plu-646b14a0e94c3800082a8d3a.m3u8
-#EXTINF:-1 tvg-id="SouthParkOriginalVersion.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/646b150a15939400089e2702/colorLogoSVG.svg" tvg-status="live" group-title="Animation",South Park: Original Version
+#EXTINF:-1 tvg-id="SouthParkOriginalVersion.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/646b150a15939400089e2702/colorLogoSVG.svg" tvg-status="down" group-title="Animation",South Park: Original Version
 https://jmp2.uk/plu-646b150a15939400089e2702.m3u8
 #EXTINF:-1 tvg-id="SpongeBobSchwammkopf.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5d00e8adaab96b5635b2a005/colorLogoSVG.svg" tvg-status="live" group-title="Kids",SpongeBob Schwammkopf
 https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8
-#EXTINF:-1 tvg-id="Sport1.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/Tsjt7v9.png" tvg-status="live" group-title="Sports",Sport1
+#EXTINF:-1 tvg-id="famelack-kCoc9rR86J1iBd" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/Tsjt7v9.png" tvg-status="live" group-title="Sports",Sport1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-7GzTauEieAnCzl" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/960px-SR_Fernsehen_Logo_2023.svg.png" tvg-status="live" group-title="General",SR Fernsehen
+#EXTINF:-1 tvg-id="SRFernsehen.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/960px-SR_Fernsehen_Logo_2023.svg.png" tvg-status="live" group-title="General",SR Fernsehen
 https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
+#FTALT:https://sr-live.ard-mcdn.de/sr/live/hls/de/master540p1600.m3u8
 #EXTINF:-1 tvg-id="SRF.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/92XNBmr.png" tvg-status="down" group-title="General",SRF
 https://58de7a369a9c4.streamlock.net/srf/stream_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/69776b58036e883f39e5ab8a/colorLogoSVG_1769434091095.svg" tvg-status="down" group-title="Movies",Star Trek: The Original Series
@@ -707,37 +779,38 @@ https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
 https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="SWRFernsehenRheinlandPfalz.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png" tvg-status="down" group-title="General",SWR Fernsehen Rheinland-Pfalz
 https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8
+#FTALT:https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
 #EXTINF:-1 tvg-id="famelack-dViXNUvwXWn2sW" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/LH0Gctv.png" tvg-status="live" group-title="General",tagesschau24
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-id="TakeshisCastle.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/6054a9f4bc8a5f000771504c/colorLogoSVG.svg" tvg-status="live" group-title="Comedy",Takeshi's Castle
 https://jmp2.uk/plu-6054a9f4bc8a5f000771504c.m3u8
 #EXTINF:-1 tvg-id="TeenageMutantNinjaTurtles.de" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/62619405c733e8000732d1fe/colorLogoSVG.svg" tvg-status="live" group-title="Animation",Teenage Mutant Ninja Turtles
 https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8
-#EXTINF:-1 tvg-id="famelack-JC3Zk1LuuJp1Jk" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png" tvg-status="live" group-title="General",TELE 5
-https://s6.hopslan.com/tele5X/index.m3u8
+#EXTINF:-1 tvg-id="TELE5.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png" tvg-status="live" group-title="General",TELE 5
+https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="famelack-APsiDTtaBUvYQA" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/G0cImlU.png" tvg-status="live" group-title="General",teltOwkanal
 https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd8/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Dh2uUg08yXJN7u" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Tennis Channel Germany
+#EXTINF:-1 tvg-id="famelack-Dh2uUg08yXJN7u" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",Tennis Channel Germany
 https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TerraMaterWILD.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/EbMK3Ph.png" tvg-status="live" group-title="Documentary",Terra Mater WILD
 https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8
+#FTALT:https://jmp2.uk/plu-65b923f90cb1a100088a03ab.m3u8
 #EXTINF:-1 tvg-id="TheLWordWennFrauenlieben.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/68d2759a59fd82da3226492d/colorLogoSVG_1769617985920.svg" tvg-status="live" group-title="Series",The L Word – Wenn Frauen lieben
 https://jmp2.uk/plu-68d2759a59fd82da3226492d.m3u8
 #EXTINF:-1 tvg-id="TideTV.de" tvg-country="DE" tvg-language="German" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/tidetv.png" tvg-status="down" group-title="General",Tide TV
 https://5889e7d0d6e28.streamlock.net/tide-live/_definst_/smil:livestream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-OfmMpkKE1FtNkl" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" tvg-status="live" group-title="General",TLC
-https://s6.hopslan.com/tlcX/index.m3u8
-#EXTINF:-1 tvg-id="famelack-zSAQDtp3HsePwB" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Top Sci-Fi
+#FTALT:https://5889e7d0d6e28.streamlock.net/tide-live/smil:livestream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-zSAQDtp3HsePwB" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",Top Sci-Fi
 https://amg00609-amg00609c5-rakuten-uk-3764.playouts.now.amagi.tv/master.m3u8
-#EXTINF:-1 tvg-id="famelack-PWJyz4VQQm82vO" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Top Serien
+#EXTINF:-1 tvg-id="famelack-PWJyz4VQQm82vO" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",Top Serien
 https://amg00609-palatinmediafil-cractiontv-rakuten-dhjcp.amagi.tv/hls/amagi_hls_data_rakutenAA-cractiontv-rakuten/CDN/master.m3u8
-#EXTINF:-1 tvg-id="ToutlemondedetesteChris.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/67b4b4a21a5ca760802d25fd/colorLogoSVG_1747394750165.svg" tvg-status="live" group-title="Series",Tout le monde deteste Chris
+#EXTINF:-1 tvg-id="ToutlemondedetesteChris.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/67b4b4a21a5ca760802d25fd/colorLogoSVG_1747394750165.svg" tvg-status="down" group-title="Series",Tout le monde deteste Chris
 https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8
 #EXTINF:-1 tvg-id="TrueCrimebyPlutoTV.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/5f914f4b36d67d0007a91a04/colorLogoSVG.svg" tvg-status="live" group-title="Series",True Crime by Pluto TV
 https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8
 #EXTINF:-1 tvg-id="Turbo.de" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/66f55c3955567d0008ef9b68/colorLogoSVG.svg" tvg-status="down" group-title="Entertainment",Turbo
 https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8
-#EXTINF:-1 tvg-id="famelack-M48lVVlGSm7NHM" tvg-country="DE" tvg-language="German" tvg-logo="https://radiobozsike.com/img/icons/android-chrome-512x512.png" tvg-status="live" group-title="General",TV Bozsike Hamburg HD
+#EXTINF:-1 tvg-id="famelack-M48lVVlGSm7NHM" tvg-country="DE" tvg-language="German" tvg-logo="https://radiobozsike.com/img/icons/android-chrome-512x512.png" tvg-status="live" group-title="Music",TV Bozsike Hamburg HD
 https://rtmp.radiobozsike.com/hls/stream1.m3u8
 #EXTINF:-1 tvg-id="famelack-1FPfpylopFQcAU" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/Ymh11VV.png" tvg-status="live" group-title="General",TV Ingolstadt
 https://stream01.welocal.stream/stream/fhd-tvingolstadt_44349/ngrp:stream_all/playlist.m3u8
@@ -753,39 +826,49 @@ https://tvaktuellr.iptv-playoutcenter.de/tvaktuellr/tvaktuellr.stream_1/playlist
 http://213.91.179.28:8000/play/a082
 #EXTINF:-1 tvg-id="TVRUSPlus.de" tvg-country="DE" tvg-language="Russian" tvg-logo="https://i.postimg.cc/BQpQRvFS/tv-rus-plus.png" tvg-status="down" group-title="Series",TVRUS+
 http://91.235.255.32:8001/1:0:1:6AC:3138:13E:820000:0:0:0
+#FTALT:http://83.228.75.166:8000/play/a0aq
 #EXTINF:-1 tvg-id="Unserding.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/4j4MZTT.png" tvg-status="down" group-title="General",Unserding
 https://srde.akamaized.net/hls/live/2031842/visualradio-unserding/index.m3u8
-#EXTINF:-1 tvg-id="famelack-aaowsSWPgbYhP0" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Vevo Pop Germany
+#EXTINF:-1 tvg-id="famelack-aaowsSWPgbYhP0" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",Vevo Pop Germany
 https://amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-5V7Di07ISqyIML" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Vevo Schlager Pop
+#EXTINF:-1 tvg-id="famelack-5V7Di07ISqyIML" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",Vevo Schlager Pop
 https://amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-WAshLHkYNk3KeX" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/EsWuCJ3.png" tvg-status="live" group-title="General",Volksmusik TV
+#EXTINF:-1 tvg-id="famelack-WAshLHkYNk3KeX" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/EsWuCJ3.png" tvg-status="live" group-title="Music",Volksmusik TV
 https://vmtv.iptv-playoutcenter.de/vmtv/vmtv1/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-m9sTB8PM1zE7oy" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/QPcmfZb.png" tvg-status="live" group-title="General",VOX
 https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-Lg3PgvxOIIrtOV" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/tUTspbW.png" tvg-status="live" group-title="General",Voxup
-https://s6.hopslan.com/voxupz/index.m3u8
-#EXTINF:-1 tvg-id="famelack-4YJWj04hCfbsQM" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/RbqDMYx.png" tvg-status="live" group-title="General",WDR 1 Live
+#EXTINF:-1 tvg-id="Voxup.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/tUTspbW.png" tvg-status="live" group-title="General",Voxup
+https://w1.hopslan.com/VOXup0/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="famelack-4YJWj04hCfbsQM" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/RbqDMYx.png" tvg-status="live" group-title="Entertainment",WDR 1 Live
 https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8
+#FTALT:https://wdrfsww247.akamaized.net/hls/live/2009628/wdr_msl4_fs247ww/master.m3u8
 #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" tvg-status="live" group-title="General",WDR Fernsehen
 https://wdrlokalzeit.akamaized.net/hls/live/2018019-b/wdrlz_aachen/master.m3u8
-#EXTINF:-1 tvg-id="famelack-ULG1kETQhacuFf" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/s4TZoxx.png" tvg-status="live" group-title="General",WELT
+#FTALT:https://wdrlokalzeit.akamaized.net/hls/live/2018026-b/wdrlz_bielefeld/master.m3u8
+#FTALT:https://wdrlokalzeit.akamaized.net/hls/live/2018021-b/wdrlz_bonn/master.m3u8
+#FTALT:https://wdrlokalzeit.akamaized.net/hls/live/2018022-b/wdrlz_dortmund/master.m3u8
+#FTALT:https://wdrlokalzeit.akamaized.net/hls/live/2018024-b/wdrlz_duisburg/master.m3u8
+#EXTINF:-1 tvg-id="famelack-ULG1kETQhacuFf" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/s4TZoxx.png" tvg-status="live" group-title="News",WELT
 https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
+#FTALT:https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8
 #EXTINF:-1 tvg-id="famelack-K22wa9GZBp59RQ" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/DLXssJe.png" tvg-status="live" group-title="General",Welt der Wunder TV
 https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-QB9QqJ3GnR2vau" tvg-country="DE" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Wicked Tuna Germany
+#EXTINF:-1 tvg-id="famelack-QB9QqJ3GnR2vau" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",Wicked Tuna Germany
 https://amg00353-amg00353c28-rakuten-us-4895.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-sdSeYOOTM2qvju" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/lta5Mog.png" tvg-status="live" group-title="General",World of Freesports
+#EXTINF:-1 tvg-id="famelack-sdSeYOOTM2qvju" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/lta5Mog.png" tvg-status="live" group-title="Sports",World of Freesports
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-MTSj2olhZiM1t9" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",XITE Hits Germany
-https://d726x48n2pd5h.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-skxr1pazhltvp/XITE_Hits.m3u8
 #EXTINF:-1 tvg-id="famelack-5lcQ9W17aucBov" tvg-country="DE" tvg-language="Turkish" tvg-logo="https://i.imgur.com/rTBX6lS.png" tvg-status="live" group-title="General",YOL TV
 https://live.yoltv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ZDF.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/rtLb6m9.png" tvg-status="live" group-title="General",ZDF
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
+#FTALT:https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8
+#FTALT:https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8
 #EXTINF:-1 tvg-id="ZDFinfo.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/vtq1IWp.png" tvg-status="live" group-title="General",ZDFinfo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
+#FTALT:https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8
 #EXTINF:-1 tvg-id="ZDFneo.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/1JIIGgL.png" tvg-status="live" group-title="General",ZDFneo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
+#FTALT:http://5.180.164.197:8080/ZDFNEO/index.m3u8
+#FTALT:https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8
 #EXTINF:-1 tvg-id="ZweiMusicTelevision.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/RbdpCNf.png" tvg-status="live" group-title="Music",Zwei Music Television
 https://zweiapp.b-cdn.net/1080p/index.m3u8

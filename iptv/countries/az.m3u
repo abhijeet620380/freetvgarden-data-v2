@@ -1,51 +1,82 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="famelack-EME4N9khfw88cn" tvg-country="AZ" tvg-language="English" tvg-logo="https://i.imgur.com/Lwgdbuu.png" tvg-status="live" group-title="General",AnewZ TV
+#EXTINF:-1 tvg-id="famelack-EME4N9khfw88cn" tvg-country="AZ" tvg-language="English" tvg-logo="https://i.imgur.com/Lwgdbuu.png" tvg-status="live" group-title="News",AnewZ TV
 https://www.youtube-nocookie.com/embed/8YaJcaMqRwA
 #EXTINF:-1 tvg-id="ARB24.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/mtvIFyq.png" tvg-status="live" group-title="News",ARB 24
 https://operativmm.az/tvs/arb24/stream/index.m3u8
-#EXTINF:-1 tvg-id="famelack-UuxAvZJ7qbOfux" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" tvg-status="live" group-title="General",Ayaz TV
+#FTALT:https://az.tvstream.az/hls/stream5/stream.m3u8
+#FTALT:http://185.32.44.154/arb24/index.m3u8
+#EXTINF:-1 tvg-id="AyazTV.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" tvg-status="live" group-title="General",Ayaz TV
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
-#EXTINF:-1 tvg-id="famelack-vnxbgWDlvR5HkO" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/snBMMeH.png" tvg-status="live" group-title="General",Az TV
-https://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8
+#FTALT:https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8
+#FTALT:https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8
+#EXTINF:-1 tvg-id="AzTV.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/snBMMeH.png" tvg-status="live" group-title="General",Az TV
+https://operativmm.az/tvs/az/stream9/index.m3u8
+#FTALT:https://az.tvstream.az/hls/stream9/index.m3u8
+#FTALT:http://185.32.44.154/aztv/index.m3u8
 #EXTINF:-1 tvg-id="famelack-BhIE684tnvCL5c" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/rDYSoRL.png" tvg-status="live" group-title="General",Azad TV
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
-#EXTINF:-1 tvg-id="famelack-n8aV4qPr7267ok" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/r4FzxSg.png" tvg-status="live" group-title="General",Baku.TV
+#EXTINF:-1 tvg-id="famelack-j7RiToRAePH65U" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="live" group-title="General",Azstar TV HD
+https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-omV01DH7xfQHR6" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/r4FzxSg.png" tvg-status="live" group-title="General",Baku TV
 https://rtmp.baku.tv/hls/bakutv.m3u8
-#EXTINF:-1 tvg-id="famelack-KsjaxPP1L7V1lh" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="live" group-title="General",Biznes TV
-https://www.youtube-nocookie.com/embed/FeIHmzo9pR0
+#FTALT:https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+#EXTINF:-1 tvg-id="BakuTV.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/r4FzxSg.png" tvg-status="live" group-title="News",Baku.TV
+https://rtmp.baku.tv/hls/bakutv.m3u8
+#FTALT:https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+#EXTINF:-1 tvg-id="famelack-R4z2SqWx7FBlM8" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="live" group-title="General",BalacanTV
+https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
 #EXTINF:-1 tvg-id="CBC.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/wVT0dwO.png" tvg-status="down" group-title="News",CBC
 http://185.118.50.218/cbc/video.m3u8
 #EXTINF:-1 tvg-id="CBCSport.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/3mEdjuq.png" tvg-status="down" group-title="Sports",CBC Sport
 https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
 #EXTINF:-1 tvg-id="DunyaTV.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="down" group-title="General",Dunya TV
 http://185.118.50.218/dunyatv/video.m3u8
-#EXTINF:-1 tvg-id="famelack-B5yE0mrBECzUCL" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/tTlokZ2.png" tvg-status="live" group-title="General",EL TV
+#EXTINF:-1 tvg-id="ELTV.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/tTlokZ2.png" tvg-status="live" group-title="General",EL TV
 https://live.eltv.az/live/eltv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-Ei2MqFs9mDfNiU" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="live" group-title="General",FTV
+https://stream.ftv.az/live/ftv.m3u8
+#EXTINF:-1 tvg-id="famelack-oZvXdartPaI4A6" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="live" group-title="General",GunAZ TV
+https://tv.gunaz.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="IctimaiTV.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/HzY4VMo.png" tvg-status="down" group-title="General",Ictimai TV
 https://live.itv.az/itv.m3u8
+#EXTINF:-1 tvg-id="famelack-sClgOblSXk1byG" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="live" group-title="General",KANAL 65 Music
+https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
 #EXTINF:-1 tvg-id="famelack-itLokaJAiNkQNU" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png" tvg-status="live" group-title="General",Kanal S
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 #EXTINF:-1 tvg-id="KapazTV.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://upload.wikimedia.org/wikipedia/az/thumb/3/3e/K%C9%99p%C9%99z_TV_%282019-h.h.%29.png/500px-K%C9%99p%C9%99z_TV_%282019-h.h.%29.png" tvg-status="live" group-title="News",Kapaz TV
 http://85.132.78.122:8050/hls/stream/index.m3u8
-#EXTINF:-1 tvg-id="famelack-BBI8YUriXrMPZH" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" tvg-status="live" group-title="General",KN Music TV
+#EXTINF:-1 tvg-id="KNMusicTV.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" tvg-status="live" group-title="Music",KN Music TV
 https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="famelack-wChqagdBuBmsH1" tvg-country="AZ" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Konul Music TV
-https://cdn4.yayin.com.tr/bakixebertv/video.m3u8
-#EXTINF:-1 tvg-id="famelack-i8ut8D1XN8xZFx" tvg-country="AZ" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Konul TV
-https://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-IANMk04rMlqc8y" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="live" group-title="General",MAX TV
+#FTALT:https://cdn4.yayin.com.tr/kntv/video.m3u8
+#EXTINF:-1 tvg-id="famelack-IANMk04rMlqc8y" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="live" group-title="Music",MAX TV
 https://cdn4.yayin.com.tr/maxtv/video.m3u8
 #EXTINF:-1 tvg-id="MedeniyyetTV.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/PlvaDIa.png" tvg-status="down" group-title="Culture",Medeniyyet TV
 http://185.32.44.154/medeniyyet/index.m3u8
+#EXTINF:-1 tvg-id="famelack-kirw8f55ekZVDT" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="live" group-title="General",MUSIC AZERBAIJAN
+https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-Bq2qdHFfjJagOH" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="live" group-title="General",NOW Music az
+https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
 #EXTINF:-1 tvg-id="RealTV.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/e2KFL0R.png" tvg-status="down" group-title="General",Real TV
 http://185.118.50.218/realtv/video.m3u8
 #EXTINF:-1 tvg-id="SesTV.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://static-media.streema.com/media/cache/3e/fb/3efb133741549123233a38b37113c293.jpg" tvg-status="down" group-title="General",Ses TV
 http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
-#EXTINF:-1 tvg-id="ShowPlusTV.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/Je2DGSG.jpg" tvg-status="live" group-title="Entertainment",Show Plus TV
+#EXTINF:-1 tvg-id="famelack-VKcoA2HKPdI8GJ" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="live" group-title="General",SHIRVAN TV
+https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="famelack-HYf9MKuUULX2M9" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/Je2DGSG.jpg" tvg-status="live" group-title="General",Show Plus TV
 https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 tvg-id="famelack-RUdPhPK7LBkD8f" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="live" group-title="General",Son Umid TV
+https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
+#EXTINF:-1 tvg-id="famelack-nIHwCgftSRatlg" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/ufvVQJH.png" tvg-status="live" group-title="General",Space
+https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:-1 tvg-id="SpaceTV.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/ufvVQJH.png" tvg-status="live" group-title="General",Space TV
 https://operativmm.az/tvs/space/stream8/index.m3u8
-#EXTINF:-1 tvg-id="famelack-nJUg7d1NQf1aEX" tvg-country="AZ" tvg-language="Arabic" tvg-logo="https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png" tvg-status="live" group-title="General",Vilayet TV
+#FTALT:https://az.tvstream.az/hls/stream8/stream.m3u8
+#EXTINF:-1 tvg-id="famelack-9hZPlgh9uADyd8" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="live" group-title="General",Ulduz Music az
+https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
+#EXTINF:-1 tvg-id="famelack-kFsBkN6338943a" tvg-country="AZ" tvg-language="Arabic" tvg-logo="https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png" tvg-status="live" group-title="General",Vilayet TV
 https://nl.livekadeh.com/hls2/vilayet.m3u8
 #EXTINF:-1 tvg-id="XezerTV.az" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/05/Xazar_TV_Logo.png" tvg-status="down" group-title="General",Xezer TV
 https://xezer.tvstream.az/hls/stream/index.m3u8
+#FTALT:https://xezer.tvstream.az/hls/stream/main_stream.m3u8
+#EXTINF:-1 tvg-id="famelack-v9rUZxcO9M3nrw" tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="" tvg-status="live" group-title="General",ZAHRA TV
+https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8

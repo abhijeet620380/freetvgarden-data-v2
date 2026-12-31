@@ -1,17 +1,16 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="BHRT.ba" tvg-country="BA" tvg-language="Bosnian" tvg-logo="https://i.imgur.com/01bZ5rw.png" tvg-status="down" group-title="General",BHRT
 https://bhrtstream.bhtelecom.ba/bhrtportal.m3u8
+#FTALT:https://bhrtstream.bhtelecom.ba/hls15/bhrtportal.m3u8
 #EXTINF:-1 tvg-id="BHT1.ba" tvg-country="BA" tvg-language="Bosnian" tvg-logo="https://i.imgur.com/LEwlEEE.png" tvg-status="down" group-title="General",BHT 1
 https://webtvstream.bhtelecom.ba/hls13/bhrtportal_hd_1200.m3u8
 #EXTINF:-1 tvg-id="Federalnatelevizija.ba" tvg-country="BA" tvg-language="Bosnian" tvg-logo="https://i.imgur.com/astdRrE.png" tvg-status="live" group-title="General",Federalna televizija
 http://185.81.240.65:15000/udp/233.233.233.39:12000
 #EXTINF:-1 tvg-id="Kanal6.ba" tvg-country="BA" tvg-language="Bosnian" tvg-logo="https://i.imgur.com/GGhvR0l.png" tvg-status="down" group-title="General",Kanal 6
 https://restreamer1.tnt.ba/hls/kanal6.m3u8
-#EXTINF:-1 tvg-id="famelack-1mg1i4tpsnA6yL" tvg-country="BA" tvg-language="" tvg-logo="" tvg-status="live" group-title="General",Malta
-https://webtvstream.bhtelecom.ba/malta.m3u8
 #EXTINF:-1 tvg-id="MariaPlusVisionMedjugorje.ba" tvg-country="BA" tvg-language="Spanish" tvg-logo="https://i.imgur.com/xUOspBx.png" tvg-status="live" group-title="Religious",Maria+Vision Medjugorje
 https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Italiasette/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-EVEWwSdKrqOAA0" tvg-country="BA" tvg-language="Bosnian" tvg-logo="https://iab.rs/wp-content/uploads/2026/01/newsmax_logo.png" tvg-status="live" group-title="General",Newsmax Balkans
+#EXTINF:-1 tvg-id="famelack-EVEWwSdKrqOAA0" tvg-country="BA" tvg-language="Bosnian" tvg-logo="https://iab.rs/wp-content/uploads/2026/01/newsmax_logo.png" tvg-status="live" group-title="News",Newsmax Balkans
 https://newsmaxadria.mts-si.tv/newsmaxadria/index.m3u8
 #EXTINF:-1 tvg-id="famelack-V8QFLQrHQiMeTN" tvg-country="BA" tvg-language="Serbian" tvg-logo="https://i.imgur.com/k06WvYl.png" tvg-status="live" group-title="General",RTRS plus
 https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
