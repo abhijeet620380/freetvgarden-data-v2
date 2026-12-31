@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="famelack-aKKZkEC54PsysO" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" tvg-status="live" group-title="Movies",+MaisUm
+#EXTINF:-1 tvg-id="famelack-aKKZkEC54PsysO" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" tvg-status="live" group-title="Entertainment",+MaisUm
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="famelack-rtbi6hxyaPNSIn" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/dWA9y2J.png" tvg-status="live" group-title="Shop",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
@@ -81,7 +81,7 @@ http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-7nyUSJn5aAWm7k" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/OOB7nrS.png" tvg-status="live" group-title="Education",Canal Educacao
 https://canaleducacao-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="famelack-hrsVs9qqIiOboO" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/7SE4CkE.png" tvg-status="live" group-title="General",Canal FDR
+#EXTINF:-1 tvg-id="famelack-hrsVs9qqIiOboO" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/7SE4CkE.png" tvg-status="live" group-title="Education",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 #EXTINF:-1 tvg-id="CanalFutura.br" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/LgynEBC.png" tvg-status="live" group-title="Education",Canal Futura
 http://170.83.16.50/FUTURA/index.m3u8
@@ -134,8 +134,8 @@ http://143.14.134.107/167/index.m3u8
 #EXTINF:-1 tvg-id="famelack-d6kHOoZLBLz2MF" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" tvg-status="live" group-title="Comedy",Comedy Central Brasil
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralSouthPark.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoSVG_1733160637079.svg" tvg-status="live" group-title="Animation",Comedy Central South Park
-https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
-#FTALT:https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
+https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
+#FTALT:https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
 #EXTINF:-1 tvg-id="famelack-bXLcz6uiJ323gF" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/qHwTWlz.png" tvg-status="live" group-title="Entertainment",Conecta Mais TV
 https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8
 #EXTINF:-1 tvg-id="famelack-UgU49sPYs4BxYb" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/XN6jjMR.png" tvg-status="live" group-title="General",ConecTV Brasil
@@ -289,7 +289,7 @@ https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8
 https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8
 #FTALT:https://jmp2.uk/plu-64f8a0c230ab3300084369b8.m3u8
 #FTALT:https://jmp2.uk/plu-6851b909954170e0128bc71d.m3u8
-#EXTINF:-1 tvg-id="MTVDrag.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/colorLogoSVG.svg" tvg-status="live" group-title="Entertainment",MTV Drag
+#EXTINF:-1 tvg-id="MTVDrag.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/colorLogoSVG.svg" tvg-status="down" group-title="Entertainment",MTV Drag
 https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8
 #FTALT:https://jmp2.uk/plu-64510d3ad3fdde00080951f2.m3u8
 #EXTINF:-1 tvg-id="MTVJovenseMaes.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/620fdc7d8a36fc000710e3ba/colorLogoSVG.svg" tvg-status="down" group-title="Entertainment",MTV Jovens e Maes
@@ -314,12 +314,12 @@ https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
 https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8
 #FTALT:https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NCIS.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoSVG.svg" tvg-status="live" group-title="Series",NCIS
-https://jmp2.uk/plu-63eb947c4e83e70008ab877b.m3u8
-#FTALT:https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
+https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
 #FTALT:https://jmp2.uk/plu-62f4f5de1c100100075665ef.m3u8
-#EXTINF:-1 tvg-id="famelack-U9QwRfkwNA8YSW" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://nerytv.pages.dev/logo.png" tvg-status="live" group-title="News",NERY TV
+#FTALT:https://jmp2.uk/plu-63eb947c4e83e70008ab877b.m3u8
+#EXTINF:-1 tvg-id="famelack-U9QwRfkwNA8YSW" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://nerytv.pages.dev/logo.png" tvg-status="live" group-title="General",NERY TV
 https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
-#EXTINF:-1 tvg-id="NickJrClub.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoSVG_1748351854967.svg" tvg-status="live" group-title="Kids",Nick Jr. Club
+#EXTINF:-1 tvg-id="NickJrClub.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoSVG_1748351854967.svg" tvg-status="down" group-title="Kids",Nick Jr. Club
 https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8
 #FTALT:https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8
 #EXTINF:-1 tvg-id="famelack-iTYbfotwsIv7iD" tvg-country="BR" tvg-language="Portuguese" tvg-logo="" tvg-status="live" group-title="Kids",Nickelodeon
@@ -466,7 +466,7 @@ https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
 https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
 #EXTINF:-1 tvg-id="PlutoTVViagens.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/5f32d432d612e50007e56133/colorLogoSVG_1769016717502.svg" tvg-status="down" group-title="Lifestyle",Pluto TV Viagens
 https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8
-#EXTINF:-1 tvg-id="PlutoTVVidaReal.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoSVG_1732044921023.svg" tvg-status="live" group-title="Education",Pluto TV Vida Real
+#EXTINF:-1 tvg-id="PlutoTVVidaReal.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoSVG_1732044921023.svg" tvg-status="down" group-title="Education",Pluto TV Vida Real
 https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8
 #FTALT:https://jmp2.uk/plu-5df265697ec3510009df1ef0.m3u8
 #EXTINF:-1 tvg-id="famelack-xjxSZKwVluReVC" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/DwziwMY.png" tvg-status="live" group-title="General",Porto Canal
@@ -521,7 +521,7 @@ https://isaocorp.cloudecast.com/ngt/index.m3u8
 https://www.youtube-nocookie.com/embed/l2_O7pDT0Fg
 #EXTINF:-1 tvg-id="RedeRC.br" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/y9dqo3f.png" tvg-status="down" group-title="General",Rede RC
 http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8
-#EXTINF:-1 tvg-id="famelack-8RwRD5hQVlFKmk" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg" tvg-status="live" group-title="Series",REDE SBC
+#EXTINF:-1 tvg-id="famelack-8RwRD5hQVlFKmk" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg" tvg-status="live" group-title="General",REDE SBC
 https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeSeculo21.br" tvg-country="BR" tvg-language="Portuguese" tvg-logo="" tvg-status="live" group-title="Religious",Rede Seculo 21
 http://186.219.52.187/seculo21/index.m3u8
@@ -610,7 +610,7 @@ http://zntx.dyndns.org:8085/hls/sicm.m3u8
 https://sicnot.live.impresa.pt/sicnot.m3u8
 #EXTINF:-1 tvg-id="famelack-wQwzJWldq22ymG" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/mHxQyB2.png" tvg-status="live" group-title="General",SIC TV
 https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
-#EXTINF:-1 tvg-id="SmithsonianChannelPlutoTV.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Smithsonian Channel Pluto TV
+#EXTINF:-1 tvg-id="SmithsonianChannelPlutoTV.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Smithsonian Channel Pluto TV
 https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8
 #FTALT:https://jmp2.uk/plu-63a084934734f30007457b2c.m3u8
 #EXTINF:-1 tvg-id="famelack-QpFBz4IliCTjej" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" tvg-status="live" group-title="Entertainment",Sony Channel
@@ -620,13 +620,13 @@ http://170.83.16.50/SONY_MOVIES/index.m3u8
 #FTALT:http://45.177.114.115/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="famelack-LLNkgpUxL9eFFQ" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png" tvg-status="live" group-title="General",SOU TV
 https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
-#EXTINF:-1 tvg-id="SouthParkColecaoCartman.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/65df71008b24c80008f04281/colorLogoSVG.svg" tvg-status="live" group-title="Animation",South Park: Colecao Cartman
+#EXTINF:-1 tvg-id="SouthParkColecaoCartman.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/65df71008b24c80008f04281/colorLogoSVG.svg" tvg-status="down" group-title="Animation",South Park: Colecao Cartman
 https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8
-#EXTINF:-1 tvg-id="SouthParkColecaoKenny.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/65df704366eec8000898e32f/colorLogoSVG.svg" tvg-status="live" group-title="Animation",South Park: Colecao Kenny
+#EXTINF:-1 tvg-id="SouthParkColecaoKenny.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/65df704366eec8000898e32f/colorLogoSVG.svg" tvg-status="down" group-title="Animation",South Park: Colecao Kenny
 https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8
-#EXTINF:-1 tvg-id="SouthParkColecaoKyle.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/65df713dec9fda0008b7a81d/colorLogoSVG.svg" tvg-status="live" group-title="Animation",South Park: Colecao Kyle
+#EXTINF:-1 tvg-id="SouthParkColecaoKyle.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/65df713dec9fda0008b7a81d/colorLogoSVG.svg" tvg-status="down" group-title="Animation",South Park: Colecao Kyle
 https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8
-#EXTINF:-1 tvg-id="SouthParkColecaoStan.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/colorLogoSVG.svg" tvg-status="live" group-title="Animation",South Park: Colecao Stan
+#EXTINF:-1 tvg-id="SouthParkColecaoStan.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/colorLogoSVG.svg" tvg-status="down" group-title="Animation",South Park: Colecao Stan
 https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8
 #EXTINF:-1 tvg-id="SportTV6.pt" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/qmlQkyI.png" tvg-status="down" group-title="Sports",Sport TV6
 http://zntx.dyndns.org:8085/hls/stv6.m3u8
