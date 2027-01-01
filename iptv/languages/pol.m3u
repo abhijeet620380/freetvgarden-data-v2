@@ -1,6 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="famelack-fooBWNn7lAf85s" tvg-country="PL" tvg-language="Polish" tvg-logo="https://i.imgur.com/2JO5Y8c.png" tvg-status="live" group-title="Kids",4 Fun Kids
 https://stream.4fun.tv:8889/hls/4fk.m3u8
+#FTALT:https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8
 #EXTINF:-1 tvg-id="famelack-gnXbQSLxnNAtTV" tvg-country="PL" tvg-language="Polish" tvg-logo="https://i.imgur.com/rI1wo2l.png" tvg-status="live" group-title="Music",4 Fun TV
 https://stream.4fun.tv:8888/hls/4f.m3u8
 #EXTINF:-1 tvg-id="famelack-vpmw5YCzbuvKxE" tvg-country="PL" tvg-language="Polish" tvg-logo="https://i.ibb.co/gFHkLXfh/IMG-606df70d-9cf1-4a79-8e7c-a769b81af9ed.jpg" tvg-status="live" group-title="Entertainment",ATM Rozrywka
@@ -66,6 +67,8 @@ http://213.91.179.28:8000/play/a06i
 https://b6c7c7d1020a4588982ca7c2625f85d1.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_GrjngoWesterny/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO2.pl" tvg-country="PL" tvg-language="Polish" tvg-logo="https://i.imgur.com/2e3muOJ.png" tvg-status="live" group-title="Movies",HBO 2
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-DN6TpQ0x9cD41t" tvg-country="PL" tvg-language="Polish" tvg-logo="" tvg-status="live" group-title="News",HORYZONT TV
+https://www.youtube-nocookie.com/embed/1eptRPUitEk
 #EXTINF:-1 tvg-id="ITVNEurope.pl" tvg-country="PL" tvg-language="Polish" tvg-logo="https://i.imgur.com/SotIgxZ.png" tvg-status="down" group-title="General",ITVN Europe
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362
 #EXTINF:-1 tvg-id="ITVNExtra.pl" tvg-country="PL" tvg-language="Polish" tvg-logo="https://i.imgur.com/OvvGzAR.png" tvg-status="down" group-title="General",ITVN Extra
@@ -158,8 +161,6 @@ https://www.youtube-nocookie.com/embed/dzntyCTgJMQ
 https://www.youtube-nocookie.com/embed/vcQ05GitXUM
 #EXTINF:-1 tvg-id="famelack-fZZPr1C3WHRQYc" tvg-country="PL" tvg-language="Polish" tvg-logo="" tvg-status="live" group-title="News",Telewizja wPolsce
 https://www.youtube-nocookie.com/embed/gGx8duUytTE
-#EXTINF:-1 tvg-id="famelack-9s6DDTJkNu9V38" tvg-country="PL" tvg-language="Polish" tvg-logo="https://i.imgur.com/O9eDefP.png" tvg-status="live" group-title="General",Telewizja Zabrze
-https://www.youtube-nocookie.com/embed/z6SWNeoBHuU
 #EXTINF:-1 tvg-id="famelack-zfdmNYbszO1KPF" tvg-country="PL" tvg-language="Polish" tvg-logo="" tvg-status="live" group-title="News",Telewizja Żary
 https://www.youtube-nocookie.com/embed/j9eBHK19yeA
 #EXTINF:-1 tvg-id="TTV.pl" tvg-country="PL" tvg-language="Polish" tvg-logo="https://i.imgur.com/MrWB4Gc.png" tvg-status="live" group-title="General",TTV

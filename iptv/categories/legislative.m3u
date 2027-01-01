@@ -227,8 +227,9 @@ https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/citynmb/G2044_002/playlist.m3u8
 https://www.youtube-nocookie.com/embed/jL3LxL6vSnE
 #EXTINF:-1 tvg-id="famelack-BpAwuuECtBXjjx" tvg-country="IE" tvg-language="Irish" tvg-logo="https://i.imgur.com/aC4fsCI.png" tvg-status="live" group-title="Legislative",Oireachtas TV
 https://oirtv.oireachtas.ie/hls.m3u8
-#EXTINF:-1 tvg-id="famelack-kBJPIvFNSLMLmy" tvg-country="IE" tvg-language="English" tvg-logo="https://i.imgur.com/JLYqKC0.jpg" tvg-status="live" group-title="Legislative",Oireachtas TV Committee Room 1
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom1.ie" tvg-country="IE" tvg-language="English" tvg-logo="https://i.imgur.com/JLYqKC0.jpg" tvg-status="live" group-title="Legislative",Oireachtas TV Committee Room 1
 https://cr1.oireachtas.ie/hls.m3u8
+#FTALT:https://d33zah5htxvoxb.cloudfront.net/el/live/cr1/hls.m3u8
 #EXTINF:-1 tvg-id="famelack-xbtLZ1yrCNt8sw" tvg-country="IE" tvg-language="English" tvg-logo="https://i.imgur.com/2Wxx2jK.jpg" tvg-status="live" group-title="Legislative",Oireachtas TV Committee Room 2
 https://cr2.oireachtas.ie/hls.m3u8
 #EXTINF:-1 tvg-id="famelack-ilLJLqtqjz93Es" tvg-country="IE" tvg-language="English" tvg-logo="https://i.imgur.com/EoAQeg5.jpg" tvg-status="live" group-title="Legislative",Oireachtas TV Committee Room 3
@@ -318,7 +319,7 @@ https://reflect-thornton.cablecast.tv/live-4/live/live.m3u8
 #EXTINF:-1 tvg-id="TVAssembleiaCeara.br" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/UPa1tjs.png" tvg-status="down" group-title="Legislative",TV Assembleia Ceara
 https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-qIar6axvqjptwG" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/Q1lo8SG.png" tvg-status="live" group-title="Legislative",TV Assembleia Minas Gerais
-https://www.youtube-nocookie.com/embed/0FyUhccvGVc
+https://www.youtube-nocookie.com/embed/PB0H_fpYlEA
 #EXTINF:-1 tvg-id="TVAssembleiaPiaui.br" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/eMguSjM.png" tvg-status="down" group-title="Legislative",TV Assembleia Piaui
 https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-zl4dG47LdOz5oN" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-status="live" group-title="Legislative",TV Camara
@@ -348,26 +349,29 @@ http://103.18.181.69:1935/golive/livestream/playlist.m3u8
 https://edge-f.swagit.com/live/sanantoniotx/live-1-a/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-yaYUxFsan9hbOE" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Actualiteitenkanaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/evenementenkanaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="famelack-6OQOS7AT6Gma3n" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Aletta Jacobszaal
+#EXTINF:-1 tvg-id="TweedeKamerAlettaJacobszaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Aletta Jacobszaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/alettajacobszaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="famelack-5hB4P9nJujh5eA" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Enquetezaal
+#FTALT:https://livestream.tweedekamer.nl/live/aletta_jacobszaal/index.m3u8?hd=1&subtitles=1
+#EXTINF:-1 tvg-id="TweedeKamerEnquetezaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Enquetezaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/enquetezaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="famelack-PL16C9OHm1Jw0b" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Groen van Prinstererzaal
+#EXTINF:-1 tvg-id="TweedeKamerGroenvanPrinstererzaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Groen van Prinstererzaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/groenvanprinstererzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="famelack-BJ3SYF7xMwSu2u" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Max van der Stoelzaal
+#EXTINF:-1 tvg-id="TweedeKamerMaxvanderStoelzaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Max van der Stoelzaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/maxvanderstoelzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="famelack-MOoTHhVYsb8MlG" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Plenaire zaal
+#EXTINF:-1 tvg-id="TweedeKamerPlenairezaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Plenaire zaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/plenairezaal/index.m3u8?hd=1&keyframes=1&subtitles=live
+#FTALT:https://livestream.tweedekamer.nl/live/plenaire_zaal/index.m3u8?hd=1&sourcetimestamps=1&subtitles=live
 #EXTINF:-1 tvg-id="famelack-rB1O4Lh7x5fa2y" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Suze Groenewegzaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/suzegroenewegzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="famelack-qHNjpcf1s4YBcD" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Thorbeckezaal
+#EXTINF:-1 tvg-id="TweedeKamerThorbeckezaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Thorbeckezaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/thorbeckezaal/index.m3u8?hd=1&keyframes=1&subtitles=live
+#FTALT:https://livestream.tweedekamer.nl/live/thorbeckezaal/index.m3u8?hd=1&sourcetimestamps=1&subtitles=live
 #EXTINF:-1 tvg-id="TweedeKamerTilanuskamer.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="down" group-title="Legislative",Tweede Kamer: Tilanuskamer
 https://livestream.tweedekamer.nl/live/tilanuskamer/73/prog_index.m3u8
 #FTALT:https://livestream.tweedekamer.nl/live/tilanuskamer/index.m3u8?hd=1&sourcetimestamps=1&subtitles=live
 #EXTINF:-1 tvg-id="famelack-9j3l55qDqhq9x4" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Troelstrazaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/troelstrazaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="famelack-xk5ybVwggmYe7A" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Wttewaall van Stoetwegenzaal
+#EXTINF:-1 tvg-id="TweedeKamerWttewaallvanStoetwegenzaal.nl" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-status="live" group-title="Legislative",Tweede Kamer: Wttewaall van Stoetwegenzaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/wttewaallvanstoetwegenzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
 #EXTINF:-1 tvg-id="famelack-mAWCWxuOurkpj4" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/4Mc7baR.png" tvg-status="live" group-title="Legislative",YouDotGov
 https://reflect-communitytv.cablecast.tv/live-3/live/stream-1/live.m3u8

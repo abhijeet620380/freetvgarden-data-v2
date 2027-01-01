@@ -8,6 +8,7 @@ https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 #FTALT:https://www.youtube-nocookie.com/embed/dKmlCyqP3zs
 #EXTINF:-1 tvg-id="famelack-fooBWNn7lAf85s" tvg-country="PL" tvg-language="Polish" tvg-logo="https://i.imgur.com/2JO5Y8c.png" tvg-status="live" group-title="Kids",4 Fun Kids
 https://stream.4fun.tv:8889/hls/4fk.m3u8
+#FTALT:https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8
 #EXTINF:-1 tvg-id="90sKids.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/6452c814939a590008567a3b/colorLogoSVG_1756971210545.svg" tvg-status="down" group-title="Kids",90's Kids
 https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8
 #EXTINF:-1 tvg-id="90sKidsTV2.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/6452c77ed3fdde00080eb3a8/colorLogoSVG.svg" tvg-status="down" group-title="Kids",90s Kids TV 2
@@ -318,8 +319,8 @@ http://58.147.140.106:8000/play/a0bi/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJr.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/disneyjr.png" tvg-status="down" group-title="Animation",Disney Jr.
 https://saran-live.ercdn.net/disneyjunior/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-status="live" group-title="Animation",Disney Jr. Latin America
-http://190.14.10.19:16000/play/a02d/index.m3u8
-#FTALT:http://181.78.14.26:4000/play/a073/index.m3u8
+http://181.78.14.26:4000/play/a073/index.m3u8
+#FTALT:http://190.14.10.19:16000/play/a02d/index.m3u8
 #FTALT:http://190.93.224.42/DISNEY-JR/index.m3u8
 #FTALT:http://45.185.163.75:8000/play/a016/index.m3u8
 #FTALT:http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
@@ -367,7 +368,7 @@ https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8
 https://drlive03hls.akamaized.net/hls/live/2014190/drlive03/master.m3u8
 #EXTINF:-1 tvg-id="famelack-Al1oV2CUIaUTJV" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="Kids",Dr. Seuss
 https://www.youtube-nocookie.com/embed/4-FKI0ea2_4
-#EXTINF:-1 tvg-id="DrakeJosh.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoSVG.svg" tvg-status="down" group-title="Kids",Drake & Josh
+#EXTINF:-1 tvg-id="DrakeJosh.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoSVG.svg" tvg-status="live" group-title="Kids",Drake & Josh
 https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8
 #EXTINF:-1 tvg-id="DuckTV.ro" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Duck_TV.svg/revision/latest?cb=20191212111607" tvg-status="live" group-title="Kids",Duck TV
 http://91.235.165.117:8002/play/a014/index.m3u8
@@ -482,8 +483,8 @@ https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.
 https://www.youtube-nocookie.com/embed/K8Lh8f7HyVk
 #EXTINF:-1 tvg-id="KidsMovieClub.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/avFk0Tt.png" tvg-status="live" group-title="Kids",Kids Movie Club
 https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8
-#EXTINF:-1 tvg-id="KidsTV.id" tvg-country="ID" tvg-language="Indonesian" tvg-logo="https://i.imgur.com/B5YiUIP.png" tvg-status="live" group-title="Kids",Kids TV
-http://origin5.mediacdn.ru/live/kidstv/index.m3u8
+#EXTINF:-1 tvg-id="famelack-0xr9dDKplwszmy" tvg-country="ID" tvg-language="Indonesian" tvg-logo="https://i.imgur.com/B5YiUIP.png" tvg-status="live" group-title="Kids",Kids TV
+https://origin5.mediacdn.ru/live/kidstv/index.m3u8
 #EXTINF:-1 tvg-id="famelack-X98dZJpeNVSZmP" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/4Pn0ADQ.png" tvg-status="live" group-title="Kids",KidsFlix
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
 #EXTINF:-1 tvg-id="KidZoneMax.ee" tvg-country="EE" tvg-language="Estonian" tvg-logo="https://i.imgur.com/qJSvxE2.png" tvg-status="down" group-title="Kids",KidZone Max
@@ -658,11 +659,11 @@ http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 http://103.165.207.108:8000/play/a00v/index.m3u8
 #EXTINF:-1 tvg-id="NickelodeonClasico.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5ddd7c348520b40009c347e2/colorLogoSVG_1750157292651.svg" tvg-status="down" group-title="Kids",Nickelodeon Clasico
 https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
-#EXTINF:-1 tvg-id="NickelodeonClassico.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/5f12151794c1800007a8ae63/colorLogoPNG_1750157164414.png" tvg-status="down" group-title="Kids",Nickelodeon Classico
+#EXTINF:-1 tvg-id="NickelodeonClassico.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/5f12151794c1800007a8ae63/colorLogoPNG_1750157164414.png" tvg-status="live" group-title="Kids",Nickelodeon Classico
 https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8
 #EXTINF:-1 tvg-id="NickelodeonClassics.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/67f3eb800a1beb98767ca748/colorLogoSVG_1749200817551.svg" tvg-status="live" group-title="Kids",Nickelodeon Classics
 https://jmp2.uk/plu-67f3eb800a1beb98767ca748.m3u8
-#EXTINF:-1 tvg-id="Nickelodeonenespanol.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5d8d08395f39465da6fb3ec4/colorLogoSVG.svg" tvg-status="down" group-title="Kids",Nickelodeon en espanol
+#EXTINF:-1 tvg-id="Nickelodeonenespanol.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5d8d08395f39465da6fb3ec4/colorLogoSVG.svg" tvg-status="live" group-title="Kids",Nickelodeon en espanol
 https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8
 #EXTINF:-1 tvg-id="famelack-L4ZFZP7ttfYScY" tvg-country="FR" tvg-language="French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png" tvg-status="live" group-title="Kids",Nickelodeon Junior
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
@@ -675,7 +676,7 @@ https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8
 #EXTINF:-1 tvg-id="NickelodeonTeen.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoSVG_1767888207915.svg" tvg-status="live" group-title="Kids",Nickelodeon Teen
 https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8
 #FTALT:https://jmp2.uk/plu-5fab09a8749b1a00077d35d2.m3u8
-#EXTINF:-1 tvg-id="NickelodeonToons.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoSVG_1767888119852.svg" tvg-status="down" group-title="Kids",Nickelodeon Toons
+#EXTINF:-1 tvg-id="NickelodeonToons.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoSVG_1767888119852.svg" tvg-status="live" group-title="Kids",Nickelodeon Toons
 https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8
 #FTALT:https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8
 #EXTINF:-1 tvg-id="famelack-1JYYpqQgnjcE3u" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://x1colegal.com/logo.png" tvg-status="live" group-title="Animation",NickOnline
@@ -747,10 +748,10 @@ https://www.youtube-nocookie.com/embed/gzJT_XvaOi0
 https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-s6KqEYALMNuA7D" tvg-country="IL" tvg-language="Hebrew" tvg-logo="https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png" tvg-status="live" group-title="Kids",Pele
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="PeppaPig.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5d14fb6c84dd37df3b4290c5/colorLogoSVG_1730825749550.svg" tvg-status="down" group-title="Kids",Peppa Pig
+#EXTINF:-1 tvg-id="PeppaPig.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5d14fb6c84dd37df3b4290c5/colorLogoSVG_1730825749550.svg" tvg-status="live" group-title="Kids",Peppa Pig
 https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8
 #EXTINF:-1 tvg-id="famelack-2SkwDt1DzEdQq9" tvg-country="BR" tvg-language="Portuguese" tvg-logo="" tvg-status="live" group-title="Kids",Peppa Pig Brasil
-https://www.youtube-nocookie.com/embed/oa27bmCp8EQ
+https://www.youtube-nocookie.com/embed/vO3Es9Mu1mM
 #EXTINF:-1 tvg-id="PequesTV.pe" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767647409377/6123aa5e7fc7.png" tvg-status="live" group-title="Kids",Peques TV
 https://live-evg7.tv360.bitel.com.pe/bitel/pequestv/playlist.m3u8
 #EXTINF:-1 tvg-id="PersianaJunior.fr" tvg-country="FR" tvg-language="Persian" tvg-logo="https://i.imgur.com/zeKHZYG.png" tvg-status="live" group-title="Kids",Persiana Junior
@@ -773,10 +774,10 @@ http://194.213.121.1:4321/udp/228.0.3.61:1234
 #EXTINF:-1 tvg-id="PlutoTVJunior.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoSVG.svg" tvg-status="down" group-title="Kids",Pluto TV Junior
 https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8
 #FTALT:https://jmp2.uk/plu-5dcde2ac4bc6c500094ab45b.m3u8
-#EXTINF:-1 tvg-id="PlutoTVJuniorklubben.se" tvg-country="SE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoSVG_1748329348298.svg" tvg-status="down" group-title="Kids",Pluto TV Juniorklubben
-https://jmp2.uk/plu-61c09a78bd194c0008decc28.m3u8
+#EXTINF:-1 tvg-id="PlutoTVJuniorklubben.se" tvg-country="SE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoSVG_1748329348298.svg" tvg-status="live" group-title="Kids",Pluto TV Juniorklubben
+https://jmp2.uk/plu-61c0b7eb8929e40007ff5125.m3u8
+#FTALT:https://jmp2.uk/plu-61c09a78bd194c0008decc28.m3u8
 #FTALT:https://jmp2.uk/plu-61c1d459fbb4b50007d24647.m3u8
-#FTALT:https://jmp2.uk/plu-61c0b7eb8929e40007ff5125.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKids.us" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoSVG.svg" tvg-status="down" group-title="Kids",Pluto TV Kids
 https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8
 #FTALT:https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8
@@ -787,7 +788,7 @@ https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
 https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKlassisketegnefilm.se" tvg-country="SE" tvg-language="Danish" tvg-logo="https://images.pluto.tv/channels/67f508992ebe80e2929b5c98/colorLogoSVG_1748955041619.svg" tvg-status="down" group-title="Kids",Pluto TV Klassiske tegnefilm
 https://jmp2.uk/plu-67f508992ebe80e2929b5c98.m3u8
-#EXTINF:-1 tvg-id="PlutoTVKlassisketegnefilmer.se" tvg-country="SE" tvg-language="Norwegian" tvg-logo="https://images.pluto.tv/channels/67f508f68ddd60c57dc44766/colorLogoSVG_1748955238794.svg" tvg-status="down" group-title="Kids",Pluto TV Klassiske tegnefilmer
+#EXTINF:-1 tvg-id="PlutoTVKlassisketegnefilmer.se" tvg-country="SE" tvg-language="Norwegian" tvg-logo="https://images.pluto.tv/channels/67f508f68ddd60c57dc44766/colorLogoSVG_1748955238794.svg" tvg-status="live" group-title="Kids",Pluto TV Klassiske tegnefilmer
 https://jmp2.uk/plu-67f508f68ddd60c57dc44766.m3u8
 #EXTINF:-1 tvg-id="PlutoTVRetroKid.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/6408b41b83f58900081d91ad/colorLogoSVG.svg" tvg-status="down" group-title="Kids",Pluto TV Retro Kid
 https://jmp2.uk/plu-6408b41b83f58900081d91ad.m3u8
@@ -824,8 +825,8 @@ https://www.youtube-nocookie.com/embed/9N90nJ2gdw0
 #EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-country="PL" tvg-language="Polish" tvg-logo="https://i.imgur.com/GjppUlg.png" tvg-status="live" group-title="Kids",Polsat JimJam
 http://185.227.34.179:8080/jimjam/index.m3u8
 #EXTINF:-1 tvg-id="PooyaTV.ir" tvg-country="IR" tvg-language="Persian" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png" tvg-status="live" group-title="Kids",Pooya TV
-https://tgn.bozztv.com/eshgtv-dvrfl05/gin-iribpooya/tracks-v1a1/mono.m3u8
-#FTALT:https://ncdn.telewebion.ir/pooya/live/playlist.m3u8
+https://ncdn.telewebion.ir/pooya/live/playlist.m3u8
+#FTALT:https://tgn.bozztv.com/eshgtv-dvrfl05/gin-iribpooya/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="PooyaTVPlus.ir" tvg-country="IR" tvg-language="Persian" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png" tvg-status="live" group-title="Kids",Pooya TV Plus
 https://ncdn.telewebion.ir/javaneh/live/playlist.m3u8
 #EXTINF:-1 tvg-id="PopUp.uk" tvg-country="UK" tvg-language="English" tvg-logo="https://i.imgur.com/GdSotmS.png" tvg-status="down" group-title="Kids",Pop Up
@@ -908,18 +909,18 @@ https://www.youtube-nocookie.com/embed/MVe46XXAtRs
 #EXTINF:-1 tvg-id="SuperSimpleSongs.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/3k4F7O9.png" tvg-status="live" group-title="Kids",Super Simple Songs
 https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-3C5tAme4Sy2gIV" tvg-country="CA" tvg-language="English" tvg-logo="" tvg-status="live" group-title="Kids",Super Simple: Bedtime Songs
-https://www.youtube-nocookie.com/embed/RMRgPYG_5UA
+https://www.youtube-nocookie.com/embed/JLD33Fk-ATM
 #EXTINF:-1 tvg-id="famelack-5X99oRpChEcKAS" tvg-country="CA" tvg-language="English" tvg-logo="" tvg-status="live" group-title="Kids",Super Simple: Simple Songs
-https://www.youtube-nocookie.com/embed/FoUYtjO2aHw
+https://www.youtube-nocookie.com/embed/SPrl78B_lhQ
 #EXTINF:-1 tvg-id="famelack-ZHxSM66gbId495" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/02/SuperToons.png" tvg-status="live" group-title="Kids",Super Toons
 https://d3bxvshzgfq6in.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8a0c583l9gryw/feed/samsung/streams/SUPERTOONS_EN/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f
 #EXTINF:-1 tvg-id="famelack-7mx54EPiDrr5mW" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Super%21_logo_2021.svg/960px-Super%21_logo_2021.svg.png" tvg-status="live" group-title="Kids",Super!
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperiCarly.us" tvg-country="US" tvg-language="Italian" tvg-logo="https://i.imgur.com/IWcQfF2.png" tvg-status="down" group-title="Kids",Super! iCarly
 https://jmp2.uk/plu-609401db8cf51c00084b592e.m3u8
-#EXTINF:-1 tvg-id="SuperPop.us" tvg-country="US" tvg-language="Italian" tvg-logo="https://i.imgur.com/2FfREQE.png" tvg-status="down" group-title="Kids",Super! Pop
+#EXTINF:-1 tvg-id="SuperPop.us" tvg-country="US" tvg-language="Italian" tvg-logo="https://i.imgur.com/2FfREQE.png" tvg-status="live" group-title="Kids",Super! Pop
 https://jmp2.uk/plu-6093f7b5bb49b90007cecaad.m3u8
-#EXTINF:-1 tvg-id="SuperSpongeBob.us" tvg-country="US" tvg-language="Italian" tvg-logo="https://i.imgur.com/65wxNn4.png" tvg-status="down" group-title="Kids",Super! SpongeBob
+#EXTINF:-1 tvg-id="SuperSpongeBob.us" tvg-country="US" tvg-language="Italian" tvg-logo="https://i.imgur.com/65wxNn4.png" tvg-status="live" group-title="Kids",Super! SpongeBob
 https://jmp2.uk/plu-6093f9281db477000759fce0.m3u8
 #EXTINF:-1 tvg-id="SuperGeroi.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/c0zZUR1.png" tvg-status="live" group-title="Kids",SuperGeroi
 http://109.94.1.3:8080/132/index.m3u8
@@ -994,7 +995,7 @@ https://jmp2.uk/plu-62e95265c9fd030007268fb9.m3u8
 https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
 #EXTINF:-1 tvg-id="famelack-XUYPIY4ntZdroJ" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/xJBMnjy.png" tvg-status="live" group-title="Kids",TraLaLa TV
 https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8
-#EXTINF:-1 tvg-id="famelack-YCPZsdEDhEaJOB" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" tvg-status="live" group-title="Kids",TRT Cocuk
+#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" tvg-status="live" group-title="Kids",TRT Cocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="famelack-aIKbRpQHmkkXLq" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/8PmXz9t.png" tvg-status="live" group-title="Kids",TRT Diyanet Cocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
@@ -1025,8 +1026,8 @@ https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8
 #EXTINF:-1 tvg-id="famelack-fg8Ci5rWERRdEL" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="Kids",Unicorn Academy
 https://www.youtube-nocookie.com/embed/jyLJsEMxf-M
 #EXTINF:-1 tvg-id="UniqueTV.in" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/UNIQUE-TV-logo_2000_X_1125_Transpharent.png" tvg-status="live" group-title="Entertainment",Unique TV
-https://mumt05.tangotv.in/87NeALx2UNIQUETV/index.m3u8
-#FTALT:https://fta.ektv.in/live/688/master.m3u8
+https://fta.ektv.in/live/688/master.m3u8
+#FTALT:https://mumt05.tangotv.in/87NeALx2UNIQUETV/index.m3u8
 #EXTINF:-1 tvg-id="famelack-Mlgtvn6qJ7cgX0" tvg-country="MY" tvg-language="Malay" tvg-logo="https://videocdn.bamboo-cloud.com/p/11261/sp/1126100/thumbnail/entry_id/0_bfi3ryy4/version/100002/width/800" tvg-status="live" group-title="Kids",Upin & Ipin Channel
 https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8
 #EXTINF:-1 tvg-id="VTV.id" tvg-country="ID" tvg-language="Indonesian" tvg-logo="https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png" tvg-status="down" group-title="Kids",VTV
