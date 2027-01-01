@@ -114,9 +114,9 @@ https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
 #EXTINF:-1 tvg-id="AbyaYalaTV.bo" tvg-country="BO" tvg-language="Spanish" tvg-logo="https://abyayala.tv.bo/wp-content/uploads/2024/04/MOSCA-BLANCA-OK-308x189.png" tvg-status="live" group-title="General",Abya Yala TV
 http://190.181.61.93:8000/play/a00m/index.m3u8
 #FTALT:https://seo.tv.bo/live.php?ch=abyayala_sd&token=seotv2026
-#EXTINF:-1 tvg-id="AcapulcoShore.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/64dab1f835425100080e1e7b/colorLogoSVG_1751300667403.svg" tvg-status="down" group-title="Series",Acapulco Shore
-https://jmp2.uk/plu-61a52615cbef2500072876e2.m3u8
-#FTALT:https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8
+#EXTINF:-1 tvg-id="AcapulcoShore.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/64dab1f835425100080e1e7b/colorLogoSVG_1751300667403.svg" tvg-status="live" group-title="Series",Acapulco Shore
+https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8
+#FTALT:https://jmp2.uk/plu-61a52615cbef2500072876e2.m3u8
 #EXTINF:-1 tvg-id="AcentoTV.do" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/jhiZfHf.png" tvg-status="live" group-title="News",Acento TV
 https://acentotv01.streamprolive.com/hls/live.m3u8
 #EXTINF:-1 tvg-id="famelack-h2QQauoc9yd3VL" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/VCUZKiw.png" tvg-status="live" group-title="Music",Activa TV
@@ -237,7 +237,6 @@ https://america-live.argosworkspace.com/america/index.m3u8
 http://38.250.174.39:8199/play/a017/index.m3u8
 #FTALT:http://190.93.224.42/AMERICA-TV/index.m3u8
 #FTALT:http://200.50.155.180:8010/play/PERU01/index.m3u8
-#FTALT:http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/america.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-5MYt98eEQLh8Ll" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/af/Am%C3%A9rica_Tev%C3%A9_Logo.png" tvg-status="live" group-title="Entertainment",America TeVe
 https://live.gideo.video/americateve2/master.m3u8
 #EXTINF:-1 tvg-id="famelack-oAIpvCmMsadPPD" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png" tvg-status="live" group-title="General",America TV
@@ -356,11 +355,8 @@ http://38.250.174.39:8199/play/a03x/index.m3u8
 https://movil.ejeserver.com/live/atvcol.m3u8
 #EXTINF:-1 tvg-id="ATVSur.pe" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/LnyVa5H.png" tvg-status="live" group-title="General",ATV Sur
 http://190.93.224.42/ATV-SUR/index.m3u8
-#FTALT:http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/atvsur.stream/playlist.m3u8
-#FTALT:https://alba-pe-atv-atvsur.stream.mediatiquestream.com/index.m3u8
 #EXTINF:-1 tvg-id="ATVPlus.pe" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/ATV%2B_logo_2020.png" tvg-status="live" group-title="News",ATV+
 http://190.93.224.42/ATV-PLUS/index.m3u8
-#FTALT:http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/atvplus.stream/playlist.m3u8
 #FTALT:https://alba-pe-atv-atvmas.stream.mediatiquestream.com/index.m3u8
 #EXTINF:-1 tvg-id="AudazTV.ve" tvg-country="VE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/QtCgtZq.jpg" tvg-status="down" group-title="Religious",Audaz TV
 https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8
@@ -1021,8 +1017,8 @@ https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
 #EXTINF:-1 tvg-id="CanalPyC.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/3qxBDhV.png" tvg-status="down" group-title="News",Canal PyC
 https://live20.bozztv.com/akamaissh101/ssh101/pyctelevision/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalRCN.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/5PhTaHp.png" tvg-status="live" group-title="General",Canal RCN
-http://38.134.250.110:8000/play/a00i/index.m3u8
-#FTALT:http://138.121.15.230:9002/RCN/index.m3u8
+http://138.121.15.230:9002/RCN/index.m3u8
+#FTALT:http://38.134.250.110:8000/play/a00i/index.m3u8
 #FTALT:http://181.78.17.228:8081/RCN-HD/index.m3u8
 #FTALT:http://181.78.79.131:8000/play/a0sc
 #FTALT:http://181.205.130.194:4000/play/a0dl
@@ -1226,9 +1222,9 @@ http://45.130.161.15:8000/play/a031/index.m3u8
 http://186.148.196.82:8001/play/a0a4
 #FTALT:https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="CineTerror.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5d8d180092e97a5e107638d3/colorLogoSVG.svg" tvg-status="live" group-title="Movies",Cine Terror
-https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8
-#FTALT:https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
+https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
 #FTALT:https://jmp2.uk/plu-5dcddf1ed95e740009fef7ab.m3u8
+#FTALT:https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8
 #EXTINF:-1 tvg-id="CineWestern.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/2UROzSc.png" tvg-status="live" group-title="Movies",Cine Western
 https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
 #FTALT:https://amg00711-zylo-amg00711c9-rakuten-es-5783.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewesternes-rakutenes/playlist.m3u8
@@ -1509,8 +1505,8 @@ https://stmv.gmpro.top/surtv/surtv/playlist.m3u8
 #EXTINF:-1 tvg-id="DespiertaTV.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/hywjKNo.jpg" tvg-status="live" group-title="General",Despierta TV
 https://video2.lhdserver.es/despiertatv/live.m3u8
 #EXTINF:-1 tvg-id="DetectiveConan.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/629a066860ef810008267b70/colorLogoPNG.png?w=512" tvg-status="live" group-title="Animation",Detective Conan
-https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
-#FTALT:https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
+https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
+#FTALT:https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
 #EXTINF:-1 tvg-id="DHE.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/nsttoEa.png" tvg-status="live" group-title="Movies",DHE
 http://45.130.161.15:8000/play/a00t/index.m3u8
 #FTALT:http://45.130.161.15:8000/play/a02r/index.m3u8
@@ -2961,7 +2957,7 @@ https://server.asilivehd.com/live/nortvisi.m3u8
 https://edge.essastream.com/noticias16/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-zI3NybQoMP9Xkx" tvg-country="CO" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="News",Noticias Caracol
 https://www.youtube-nocookie.com/embed/MYZi0THS3B0
-#EXTINF:-1 tvg-id="NoticiasRCN.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/FMX4QCM.png" tvg-status="down" group-title="News",Noticias RCN
+#EXTINF:-1 tvg-id="NoticiasRCN.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/FMX4QCM.png" tvg-status="live" group-title="News",Noticias RCN
 https://jmp2.uk/plu-67d9b0ebc290c9499046e88f.m3u8
 #EXTINF:-1 tvg-id="famelack-b4xicoQXJMIf0r" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/ThaRRCN.png" tvg-status="live" group-title="News",Noticiero 90 Minutos
 https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8
@@ -3299,9 +3295,9 @@ https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8
 https://www.youtube-nocookie.com/embed/B3UccrSiWms
 #EXTINF:-1 tvg-id="famelack-9fFngorHQ4qnSy" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/ULGVjyC.png" tvg-status="live" group-title="Movies",Popcorn Central
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
-#EXTINF:-1 tvg-id="PopuTV.py" tvg-country="PY" tvg-language="Spanish" tvg-logo="https://i.imgur.com/UqCogyZ.png" tvg-status="down" group-title="Entertainment",Popu TV
-http://190.108.83.69:8000/play/a070/index.m3u8
-#FTALT:https://copacogen.desdeparaguay.net/universotv/universotv_py_alta/playlist.m3u8?admin=nacion
+#EXTINF:-1 tvg-id="PopuTV.py" tvg-country="PY" tvg-language="Spanish" tvg-logo="https://i.imgur.com/UqCogyZ.png" tvg-status="live" group-title="Entertainment",Popu TV
+https://copacogen.desdeparaguay.net/universotv/universotv_py_alta/playlist.m3u8?admin=nacion
+#FTALT:http://190.108.83.69:8000/play/a070/index.m3u8
 #EXTINF:-1 tvg-id="famelack-e87Mggpp6aMGnf" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/amgBFmH.png" tvg-status="live" group-title="General",Popular TV Cantabria
 https://limited12.todostreaming.es/live/ptvcantabria-livestream.m3u8
 #EXTINF:-1 tvg-id="PopularTVMurcia.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/jFg9dGO.png" tvg-status="live" group-title="General",Popular TV Murcia
@@ -3360,7 +3356,7 @@ https://fox.hostlagarto.com:8081/puntacanatv/index.m3u8
 https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
 #EXTINF:-1 tvg-id="PuntoTV.do" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://imgur.com/vfvN6ox.png" tvg-status="live" group-title="General",Punto TV
 https://fox.hostlagarto.com:8081/puntotv/index.m3u8
-#EXTINF:-1 tvg-id="PuntoTVDigital40.do" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://puntotvdigital.net/wp-content/uploads/2024/02/logo.png" tvg-status="down" group-title="General",Punto TV Digital 40
+#EXTINF:-1 tvg-id="PuntoTVDigital40.do" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://puntotvdigital.net/wp-content/uploads/2024/02/logo.png" tvg-status="live" group-title="General",Punto TV Digital 40
 https://ss2.tvrdomi.com:1936/puntotvdigital/puntotvdigital/playlist.m3u8
 #EXTINF:-1 tvg-id="PuraPalabra.pr" tvg-country="PR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/nl5vyIw.png" tvg-status="down" group-title="General",Pura Palabra
 https://59825a54e4454.streamlock.net:8443/william233/william233/playlist.m3u8
@@ -3729,8 +3725,18 @@ https://stream.castr.com/627a72d21914543be01c1720/live_e2ae1780dc2a11eca660b7b17
 https://tv.arkeo.cl:1936/canalrtv/canalrtv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-69wABBZ5acLQs0" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/EqUfEAh.png" tvg-status="live" group-title="Music",RTV Vida
 https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8
+#EXTINF:-1 tvg-id="RTVECocina.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaycocina_nac.png" tvg-status="live" group-title="Cooking",RTVE Cocina
+https://amg02282-rtve-amg02282c3-samsung-es-5840.playouts.now.amagi.tv/playlist/amg02282-rtve-playcrimen-samsunges/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVELaModerna.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000036Q_20260901T054134SQUARE.png" tvg-status="live" group-title="Entertainment",RTVE La Moderna
+https://amg02282-rtve-amg02282c2-samsung-es-5839.playouts.now.amagi.tv/playlist/amg02282-rtve-playdocs-samsunges/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVELaPromesa.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaypromesa_nac.png" tvg-status="live" group-title="Entertainment",RTVE La Promesa
+https://amg02282-rtve-amg02282c6-samsung-es-5843.playouts.now.amagi.tv/playlist/amg02282-rtve-playepoca-samsunges/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-yXziQZQWkEuojb" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="News",RTVE Noticias 24H
 https://www.youtube-nocookie.com/embed/b4tE5aKhtlg
+#EXTINF:-1 tvg-id="RTVESaberyGanar.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300004P0_20250819T033238SQUARE.png" tvg-status="live" group-title="Entertainment",RTVE Saber y Ganar
+https://amg02282-rtve-amg02282c4-samsung-es-5841.playouts.now.amagi.tv/playlist/amg02282-rtve-playsaberyganar-samsunges/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVESomosCine.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaysomoscine_nac.png" tvg-status="live" group-title="Movies",RTVE Somos Cine
+https://amg02282-rtve-amg02282c5-samsung-es-5842.playouts.now.amagi.tv/playlist/amg02282-rtve-playsomoscine-samsunges/playlist.m3u8
 #EXTINF:-1 tvg-id="Rugrats.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/5ea7215005d66d0007e8128a/colorLogoSVG.svg" tvg-status="live" group-title="Kids",Rugrats
 https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8
 #EXTINF:-1 tvg-id="RumbaTV.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/WtVpWwI.png" tvg-status="live" group-title="Music",Rumba TV
@@ -4285,8 +4291,8 @@ https://fox.hostlagarto.com:8081/telenord8/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-mus49kJTQfTCmk" tvg-country="PR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/LCiYFrh.jpg" tvg-status="live" group-title="General",Telenorte
 https://627bb251f23c7.streamlock.net:444/TopRadioTV/TopRadioTV/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleNostalgia.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/WZeMZNy.png" tvg-status="live" group-title="Classic",TeleNostalgia
-http://181.78.211.244:8005/play/a06y/index.m3u8
-#FTALT:http://38.134.250.110:8000/play/a01q/index.m3u8
+http://38.134.250.110:8000/play/a01q/index.m3u8
+#FTALT:http://181.78.211.244:8005/play/a06y/index.m3u8
 #FTALT:http://190.124.20.69/TeleNostalgia/index.m3u8
 #EXTINF:-1 tvg-id="Telenovisa43.do" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/iHvf3bR.png" tvg-status="live" group-title="General",Telenovisa43
 https://fox.hostlagarto.com:8081/telenonisa43/tracks-v1a1/mono.m3u8
@@ -4739,7 +4745,6 @@ https://live.teve.pro/live/tvoasis/index.m3u8
 https://edge.enhdtv.com/tvoff/index.m3u8
 #EXTINF:-1 tvg-id="TVPeruNoticias.pe" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png" tvg-status="live" group-title="News",TV Peru Noticias
 http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
-#FTALT:http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/tvperunoticias.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-U0xG42x0mE1GTr" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/m50qAVY.png" tvg-status="live" group-title="Music",TV Peruanisima
 https://k20.usastreams.com:8081/tvperuanisima/index.m3u8
 #EXTINF:-1 tvg-id="TVPlata.do" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/r3urUnn.png" tvg-status="live" group-title="General",TV Plata
@@ -5008,8 +5013,8 @@ https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-HYnHHpCe4o5p06" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/OcDimHX.png" tvg-status="live" group-title="General",Universitaria TV
 https://live-evg11.tv360.bitel.com.pe/bitel/uraniotv/playlist.m3u8
 #EXTINF:-1 tvg-id="Univision.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/mhE1D8w.png" tvg-status="live" group-title="General",Univision
-https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8
-#FTALT:https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8
+https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8
+#FTALT:https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8
 #FTALT:https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8
 #FTALT:https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest.m3u8
 #FTALT:https://unidfp-nlds154.global.ssl.fastly.net/nlds/univisionnow/univision_chi2/as/live/univision_chi2_hd_pc.m3u8?t1=null
