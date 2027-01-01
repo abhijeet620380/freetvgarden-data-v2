@@ -36,7 +36,7 @@ https://11tv-dp.cdn-04.cosmonova.net.ua/hls/11tv-dp_ua_hi/index.m3u8
 https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel5.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/a9JJXPk.png" tvg-status="live" group-title="News",Channel 5
 https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
-#EXTINF:-1 tvg-id="Channel7Ukraine.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/9Ll0BIo.png" tvg-status="live" group-title="General",Channel 7 Ukraine
+#EXTINF:-1 tvg-id="Channel7Ukraine.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/9Ll0BIo.png" tvg-status="down" group-title="General",Channel 7 Ukraine
 http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8
 #FTALT:https://cdn15.live-tv.cloud/ua_infinitas_tv/7tvod-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel8.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/6Sr5vJD.png" tvg-status="live" group-title="General",Channel 8
@@ -62,7 +62,7 @@ https://dash2.antik.sk/live/test_espresso/playlist.m3u8
 #FTALT:https://dash4.antik.sk/live/test_espresso/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-mIGSyXqUZvMvq1" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/1920px-EWTN_Logo_and_Wordmark_%282016%29.svg.png" tvg-status="live" group-title="Religious",EWTN Ukraine
 https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-id="FilmUALive.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/kizTBgS.png" tvg-status="live" group-title="Movies",FilmUA Live
+#EXTINF:-1 tvg-id="FilmUALive.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/kizTBgS.png" tvg-status="down" group-title="Movies",FilmUA Live
 https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-0r210a3FA40XwI" tvg-country="UA" tvg-language="Russian" tvg-logo="https://i.imgur.com/Hnwsh5d.png" tvg-status="live" group-title="Movies",FilmUADrama
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
@@ -92,7 +92,7 @@ https://kie2.cdn.i-ua.tv/hlsme/iuatv.m3u8
 https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="IRT.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/tDTUIRm.png" tvg-status="live" group-title="General",IRT
 https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
-#EXTINF:-1 tvg-id="Islandia.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/9ql4jXv.png" tvg-status="live" group-title="General",Islandia
+#EXTINF:-1 tvg-id="Islandia.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/9ql4jXv.png" tvg-status="down" group-title="General",Islandia
 https://cdn15.live-tv.cloud/ua_infinitas_tv/islandiya-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-2ijBxrnqlhILuI" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/NZdT9yJ.png" tvg-status="live" group-title="General",ITV
 https://cdn10.live-tv.cloud/itvrv/abr-lq/playlist.m3u8
@@ -168,7 +168,7 @@ https://pravdatytkievshina.cdn-02.cosmonova.net.ua/hls/pravdatytkievshina_ua.m3u
 http://138.201.201.47/playlist.php?id=pravda_lviv
 #EXTINF:-1 tvg-id="Prokino.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/Vm9nbi8.png" tvg-status="down" group-title="Movies",Prokino
 http://dtv.vol.net.ua/ProKino/index.m3u8
-#EXTINF:-1 tvg-id="PTV.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/WDHoSVz.png" tvg-status="live" group-title="News",PTV
+#EXTINF:-1 tvg-id="PTV.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/WDHoSVz.png" tvg-status="down" group-title="News",PTV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-6s6gtsiN1GEpMO" tvg-country="UA" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png" tvg-status="live" group-title="Legislative",Rada TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
@@ -201,7 +201,7 @@ https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8
 https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="SuspilneDnipro.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/nMHd9FK.png" tvg-status="down" group-title="General",Suspilne. Dnipro
 https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneDonbas.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/GPXrpJC.png" tvg-status="live" group-title="General",Suspilne. Donbas
+#EXTINF:-1 tvg-id="SuspilneDonbas.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/GPXrpJC.png" tvg-status="down" group-title="General",Suspilne. Donbas
 http://138.201.201.47/playlist.php?id=suspilne-donbas
 #EXTINF:-1 tvg-id="SuspilneIvanoFrankivsk.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/ApKFK5p.png" tvg-status="down" group-title="General",Suspilne. Ivano-Frankivsk
 https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8
@@ -273,13 +273,13 @@ http://194.213.121.1:4321/udp/228.0.3.175:1234
 http://194.213.121.1:4321/udp/228.0.0.42:1234
 #EXTINF:-1 tvg-id="UPLTV.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://s4.vcdn.biz/static/f/9219528031/image.jpg" tvg-status="down" group-title="Sports",UPL.TV
 http://dtv.vol.net.ua/UPL-TV/index.m3u8
-#EXTINF:-1 tvg-id="ViasatExplore.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f9/Viasat_Explore_2026_II.svg/revision/latest?cb=20260515082447" tvg-status="live" group-title="General",Viasat Explore
+#EXTINF:-1 tvg-id="ViasatExplore.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f9/Viasat_Explore_2026_II.svg/revision/latest?cb=20260515082447" tvg-status="down" group-title="General",Viasat Explore
 http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
 #EXTINF:-1 tvg-id="ViasatKino.ua" tvg-country="UA" tvg-language="Russian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg" tvg-status="live" group-title="Movies",Viasat Kino
-http://176.61.157.250/TV1000/index.m3u8
+http://138.201.201.47/playlist.php?id=viasat_kino
+#FTALT:http://176.61.157.250/TV1000/index.m3u8
 #FTALT:http://85.14.32.26:8800/udp/239.100.10.100:5000
 #FTALT:https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444189
-#FTALT:http://138.201.201.47/playlist.php?id=viasat_kino
 #EXTINF:-1 tvg-id="ViasatKinoAction.ua" tvg-country="UA" tvg-language="Russian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526" tvg-status="live" group-title="Movies",Viasat Kino Action
 http://138.201.201.47/playlist.php?id=viasat_action
 #EXTINF:-1 tvg-id="ViasatKinoComedy.ua" tvg-country="UA" tvg-language="Russian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506" tvg-status="live" group-title="Movies",Viasat Kino Comedy
@@ -298,9 +298,9 @@ https://www.youtube-nocookie.com/embed/lnrp2S2L6qk
 https://www.youtube-nocookie.com/embed/MJIQ8UfSfNc
 #EXTINF:-1 tvg-id="famelack-j4guaLVmU1qeBF" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="" tvg-status="live" group-title="News",Телеканал Прямий
 https://www.youtube-nocookie.com/embed/-9FO57Sk_oY
+#EXTINF:-1 tvg-id="famelack-SMG6eHvZY0KKF6" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="" tvg-status="live" group-title="News",Телеканал Рада
+https://www.youtube-nocookie.com/embed/VJj4mUzNfTQ
 #EXTINF:-1 tvg-id="famelack-lgFlddJ7s9T4qn" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="" tvg-status="live" group-title="News",ТСН: Єдині новини: 1+1
 https://www.youtube-nocookie.com/embed/WY8sDvZdWEA
 #EXTINF:-1 tvg-id="famelack-QszSDgUaTbnqKu" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="" tvg-status="live" group-title="News",ТСН: Марафон новин
 https://www.youtube-nocookie.com/embed/z68Kx0qRCiY
-#EXTINF:-1 tvg-id="famelack-I6nxwpbCBqRLYc" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="" tvg-status="live" group-title="News",ЦЕНТР
-https://www.youtube-nocookie.com/embed/JgmvjvKniS4
