@@ -28,7 +28,6 @@ http://89.104.114.24:8080/art/index.m3u8
 #FTALT:http://185.23.80.23:8080/ART/index.m3u8
 #EXTINF:-1 tvg-id="Arte1.br" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/Ivnk7A6.png" tvg-status="live" group-title="Culture",Arte 1
 http://170.83.16.50/ARTE_1/index.m3u8
-#FTALT:http://45.177.114.115/ARTE1/index.m3u8
 #EXTINF:-1 tvg-id="famelack-d4L8PBtWXj8rtD" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/7bGVFBa.png" tvg-status="live" group-title="Culture",AsiriTV
 https://video2.lhdserver.es/asiritv/live.m3u8
 #EXTINF:-1 tvg-id="ATR.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/lRJAXC7.png" tvg-status="down" group-title="Culture",ATR
@@ -225,8 +224,6 @@ https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 http://193.225.32.62:8890/live.m3u8
 #EXTINF:-1 tvg-id="Live7TV.bg" tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://i.imgur.com/1VIWMNy.png" tvg-status="live" group-title="Culture",Live 7 TV
 https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8
-#EXTINF:-1 tvg-id="LRTPlius.lt" tvg-country="LT" tvg-language="Lithuanian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/LRT_Plius_Logo_2022.svg/960px-LRT_Plius_Logo_2022.svg.png" tvg-status="down" group-title="Culture",LRT Plius
-https://stream-live.lrt.lt/plius/master.m3u8
 #EXTINF:-1 tvg-id="famelack-VOTDSHArm72ENB" tvg-country="TR" tvg-language="Armenian" tvg-logo="https://i.imgur.com/9EruWIQ.png" tvg-status="live" group-title="Culture",Luys TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-bSmlFWa7bzRjuT" tvg-country="KG" tvg-language="Kirghiz" tvg-logo="https://i.imgur.com/nMbzmos.png" tvg-status="live" group-title="Culture",Madaniyat
@@ -269,8 +266,8 @@ https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8
 #EXTINF:-1 tvg-id="famelack-5kYv876l5SB1BL" tvg-country="CN" tvg-language="Mongolian" tvg-logo="https://i.imgur.com/kpsjahG.png" tvg-status="live" group-title="Culture",Nei Monggol TV 2 Mongolian Culture Channel
 https://play1-qk.nmtv.cn/live/1769652109096027.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-country="JP" tvg-language="Japanese" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBOS3oZsG3YZoxF4qvBSiwVII1KbfdMrMHMg&s" tvg-status="live" group-title="News",NHK World-Japan
-http://170.83.16.50/NHK_WORLD/index.m3u8
-#FTALT:https://nhk.lls.pbs.org/index.m3u8
+https://nhk.lls.pbs.org/index.m3u8
+#FTALT:http://170.83.16.50/NHK_WORLD/index.m3u8
 #FTALT:https://cdn.pishow.tv/ott/live/455/master.m3u8
 #FTALT:https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #FTALT:https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
@@ -398,8 +395,6 @@ https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 https://video2.getstreamhosting.com:19360/8110/8110.m3u8
 #EXTINF:-1 tvg-id="TVCuatro42.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Of044Jx.png" tvg-status="live" group-title="Culture",TV Cuatro 4.2
 https://5f2c1b0d880e5.streamlock.net/tv42/tv42.smil/.m3u8
-#EXTINF:-1 tvg-id="TVdasArtes.br" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/fSWaiKt.png" tvg-status="down" group-title="Culture",TV das Artes
-http://tv02.logicahost.com.br:1935/tvdasartes/tvdasartes/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-J4eb8pMfTeVAGZ" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/HZI0ilU.png" tvg-status="live" group-title="Culture",TV Life America
 https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
 #EXTINF:-1 tvg-id="famelack-HhUtzRJjCR6lUu" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png" tvg-status="live" group-title="Culture",TV UFOP

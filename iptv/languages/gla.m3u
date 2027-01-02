@@ -1,3 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="BBCAlba.uk" tvg-country="UK" tvg-language="Gaelic" tvg-logo="https://i.imgur.com/36KDxLg.png" tvg-status="down" group-title="General",BBC Alba
-https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd
+#EXTINF:-1 tvg-id="BBCAlba.uk" tvg-country="UK" tvg-language="Gaelic" tvg-logo="https://i.imgur.com/36KDxLg.png" tvg-status="live" group-title="General",BBC Alba
+http://85.237.89.70:9590/uk-s/BBC-ALBA-HD/index.m3u8
+#FTALT:https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd
