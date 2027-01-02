@@ -144,8 +144,8 @@ https://ncdn.telewebion.ir/abadan/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AbazaTV.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/7Jo7UAf.png" tvg-status="live" group-title="General",Abaza TV
 https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8
 #EXTINF:-1 tvg-id="ABC.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/SkHxsJG.png" tvg-status="live" group-title="General",ABC
-http://23.237.104.27:8080/USA_ABC/index.m3u8
-#FTALT:https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8
+https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8
+#FTALT:http://23.237.104.27:8080/USA_ABC/index.m3u8
 #FTALT:https://amg01438-amg01438c4-vizio-us-10920.playouts.now.amagi.tv/playlist.m3u8
 #FTALT:https://content.uplynk.com/channel/ff809e6d9ec34109abfb333f0d4444b5.m3u8
 #FTALT:https://amg01438-amg01438c13-vizio-us-10921.playouts.now.amagi.tv/playlist.m3u8
@@ -1024,7 +1024,7 @@ https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
 https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-ge7j4UGzAwsFva" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/EEirvyx.png" tvg-status="live" group-title="General",Belgorod 24
 https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
-#EXTINF:-1 tvg-id="BelleAmie.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/tOlN5Rz.png" tvg-status="live" group-title="General",Belle Amie
+#EXTINF:-1 tvg-id="BelleAmie.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/tOlN5Rz.png" tvg-status="down" group-title="General",Belle Amie
 http://93.86.254.37:52935/live/web/playlist.m3u8
 #EXTINF:-1 tvg-id="BelsatTV.pl" tvg-country="PL" tvg-language="Belarusian" tvg-logo="https://i.imgur.com/qJyjSR6.png" tvg-status="live" group-title="General",Belsat TV
 http://138.201.201.47/playlist.php?id=belsattv
@@ -1112,7 +1112,7 @@ https://d3s08lnvd4zcd7.cloudfront.net/webvtt/v1/18584c3f3a2a4df8/88886061/master
 http://livestream.biznetvideo.net/biznet_adventure/smil:adventure.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-DvzfS3eqtrXmMK" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Black Enterprise Streaming Television
 https://a-cdn.klowdtv.com/live3/blackenterprise_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="BlackSeaTV.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/D8YJzHV.png" tvg-status="live" group-title="General",Black Sea TV
+#EXTINF:-1 tvg-id="BlackSeaTV.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/D8YJzHV.png" tvg-status="down" group-title="General",Black Sea TV
 https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
 #EXTINF:-1 tvg-id="famelack-2Lo4wpZ0q9kuts" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Blippi
 https://d2p70ev1g5q1aj.cloudfront.net/Blippi_SONO46.m3u8
@@ -1985,7 +1985,7 @@ https://live-us1.thaimomo.com/live-as/cheight-3/playlist.m3u8
 #FTALT:https://lb1-live-mv.v2h-cdn.com/hls/ffbe/jvcxf/jvcxf.m3u8
 #FTALT:http://usa.login.in.th:1935/ch8/ch8/playlist.m3u8
 #FTALT:https://prsmedia-mykojh.cdn.byteark.com/fleetstream/live/720p/index.m3u8
-#EXTINF:-1 tvg-id="Channel8.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/6Sr5vJD.png" tvg-status="live" group-title="General",Channel 8
+#EXTINF:-1 tvg-id="Channel8.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/6Sr5vJD.png" tvg-status="down" group-title="General",Channel 8
 https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
 #EXTINF:-1 tvg-id="Channel8International.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/I8OU9oa.png" tvg-status="live" group-title="General",Channel 8 International
 http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
@@ -2490,9 +2490,13 @@ https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3
 https://streaming.cloud.innovasur.es/mmj2/index.m3u8
 #EXTINF:-1 tvg-id="famelack-fdCqBOy89zJCPX" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/o2a7s4W.png" tvg-status="live" group-title="General",Diez TV Ubeda
 https://streaming.cloud.innovasur.es/mmj/index.m3u8
+#EXTINF:-1 tvg-id="DigiLife.ro" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/YhKpUkd.png" tvg-status="live" group-title="General",Digi Life
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444180
+#EXTINF:-1 tvg-id="DigiWorld.ro" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/pGICS9K.png" tvg-status="live" group-title="General",Digi World
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444179
 #EXTINF:-1 tvg-id="Digital15.do" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/v3mkmZa.png" tvg-status="live" group-title="General",Digital 15
-https://live2.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8
-#FTALT:https://live2.telemicro.com.do/abr/live/ref-a-live-digital15cast-1080p/playlist_dvr.m3u8
+https://live2.telemicro.com.do/abr/live/ref-a-live-digital15cast-1080p/playlist_dvr.m3u8
+#FTALT:https://live2.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8
 #FTALT:https://live4.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-4QTLUHu3b93nSr" tvg-country="BJ" tvg-language="French" tvg-logo="https://digitalchannel.bj/wp-content/uploads/2025/03/cropped-logo-192x192.png" tvg-status="live" group-title="General",Digital Channel
 https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8
@@ -2863,7 +2867,7 @@ https://5cbd3bc28341f.streamlock.net:444/fanotv_live/_definst_/43DA-3923-9C72-4E
 https://edge.enhdtv.com/faptv/index.m3u8
 #EXTINF:-1 tvg-id="FarajaTelevision.ug" tvg-country="UG" tvg-language="English" tvg-logo="https://i.imgur.com/NmnOGHI.jpg" tvg-status="down" group-title="General",Faraja Television
 https://panel.freedomflixtv.org:3868/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="FarosTV2.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/7xtz1Jo.png" tvg-status="live" group-title="General",Faros TV2
+#EXTINF:-1 tvg-id="FarosTV2.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/7xtz1Jo.png" tvg-status="down" group-title="General",Faros TV2
 https://s1.cystream.net/live/faros2/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-BIezpWOUIa6DOk" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/YtdOXWb.png" tvg-status="live" group-title="General",Farovision
 https://5790d294af2dc.streamlock.net/femeninatv/femeninatv/playlist.m3u8
@@ -2929,8 +2933,8 @@ https://stream.fortistv.com/hls/fortis-news/index.m3u8
 #EXTINF:-1 tvg-id="famelack-xOGaQ1I1G52kN6" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Four In A Bed
 https://wurlall3media.global.transmit.live/hls/684330e0efdff2f214fb95ba/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/2ZjwRof.png" tvg-status="live" group-title="General",Fox
-http://23.237.104.27:8080/USA_FOX/index.m3u8
-#FTALT:https://live.field59.com/kbsi/kbsi1/playlist.m3u8
+https://live.field59.com/kbsi/kbsi1/playlist.m3u8
+#FTALT:http://23.237.104.27:8080/USA_FOX/index.m3u8
 #FTALT:https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8
 #FTALT:https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8
 #FTALT:https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8
@@ -3135,9 +3139,9 @@ http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
 #FTALT:http://190.121.140.222:8081/GOLDEN/index.m3u8
 #FTALT:http://138.121.15.230:9002/GOLDEN/index.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.mx" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/SlSbcp3.png" tvg-status="live" group-title="General",Golden Edge
-http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8
-#FTALT:http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8
+http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8
 #FTALT:http://38.19.41.46:8081/GOLDENEDGE/index.m3u8
+#FTALT:http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8
 #FTALT:http://181.224.200.5:2277/play/a0bd/index.m3u8
 #EXTINF:-1 tvg-id="GoldenJade.hk" tvg-country="HK" tvg-language="Yue Chinese" tvg-logo="https://i.imgur.com/lPYxsUr.png" tvg-status="down" group-title="General",Golden Jade
 http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
@@ -3387,6 +3391,7 @@ https://amg00654-itv-amg00654c4-rakuten-uk-5263.playouts.now.amagi.tv/playlist.m
 http://70.39.201.210/gatt?id=gat%3A%3Ahoy77
 #EXTINF:-1 tvg-id="hrfernsehen.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png" tvg-status="live" group-title="General",hr-fernsehen
 https://hr-live.ard-mcdn.de/hr/live/hls/de/master540p1600.m3u8
+#FTALT:https://hr-live.ard-mcdn.de/hr/live/hls/de/master.m3u8
 #FTALT:https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
 #FTALT:https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8
 #EXTINF:-1 tvg-id="HRT1.hr" tvg-country="HR" tvg-language="Croatian" tvg-logo="https://i.imgur.com/lDSctzX.png" tvg-status="live" group-title="General",HRT 1
@@ -3739,11 +3744,13 @@ https://streamer01.xploretv.si/__cl/cg:prod/__c/A1_SI_AKANALHD_ott/__op/dash-def
 #EXTINF:-1 tvg-id="famelack-HqIl2YxOsapx3V" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/bIGk6RN.png" tvg-status="live" group-title="General",Kanal Avrupa
 https://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v2a1/playlist.m3u8
 #EXTINF:-1 tvg-id="KanalD.ro" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/15ILp0P.png" tvg-status="down" group-title="General",Kanal D
-https://stream1.kanald.ro/iphone/knd-live.m3u8
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444006
+#FTALT:https://stream1.kanald.ro/iphone/knd-live.m3u8
 #EXTINF:-1 tvg-id="KanalD.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/9o1atM6.png" tvg-status="live" group-title="General",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 tvg-id="KanalD2.ro" tvg-country="RO" tvg-language="Romany" tvg-logo="https://i.imgur.com/0SMSIm9.png" tvg-status="down" group-title="General",Kanal D2
-https://stream2.kanald.ro/iphone/knd2-live.m3u8
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444011
+#FTALT:https://stream2.kanald.ro/iphone/knd2-live.m3u8
 #EXTINF:-1 tvg-id="famelack-LoETX183ZYEwUc" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/3o8Rokp.png" tvg-status="live" group-title="General",Kanal Firat
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
 #EXTINF:-1 tvg-id="KanalHovedstaden.dk" tvg-country="DK" tvg-language="Danish" tvg-logo="https://i.imgur.com/afujBQs.jpeg" tvg-status="down" group-title="General",Kanal Hovedstaden
@@ -4270,7 +4277,7 @@ https://live-evg5.tv360.bitel.com.pe/bitel/mastertvSRT/playlist.m3u8
 #FTALT:https://live.obslivestream.com/mastertv/index.m3u8
 #EXTINF:-1 tvg-id="famelack-cikgs9Ad4zULYg" tvg-country="UK" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Masterchef UK
 https://d1nn4ic5ci0eid.cloudfront.net/MasterchefUKPoweredbyBanijay_GB.m3u8
-#EXTINF:-1 tvg-id="MataroTelevisio.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/FTGbu8A.png" tvg-status="down" group-title="General",Mataro Televisio
+#EXTINF:-1 tvg-id="MataroTelevisio.es" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://i.imgur.com/FTGbu8A.png" tvg-status="live" group-title="General",Mataro Televisio
 https://liveingesta318.cdnmedia.tv/m1tvlive/smil:live.smil/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="famelack-8NTileZb0uFTPL" tvg-country="BE" tvg-language="French" tvg-logo="https://i.imgur.com/rw72POr.png" tvg-status="live" group-title="General",Matele
 https://live.matele.be/hls/live.m3u8
@@ -4440,8 +4447,8 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #FTALT:http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv3_2500/playlist.m3u8
 #FTALT:http://31.148.48.15/Mir/index.m3u8
 #EXTINF:-1 tvg-id="MirBelogorya.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://mirbelogorya.ru/images/logo/Logo_Mir_Belogorya_purple_gradient.png" tvg-status="live" group-title="General",Mir Belogorya
-http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
-#FTALT:http://stream.tvbelgorod.ru:8080/mirbelogorya/index.m3u8
+http://stream.tvbelgorod.ru:8080/mirbelogorya/index.m3u8
+#FTALT:http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
 #EXTINF:-1 tvg-id="MireasaExtra.ro" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/4NHO9BM.png" tvg-status="down" group-title="General",Mireasa Extra
 rtmp://stream1.antenaplay.ro/live/MireasaExtra
 #EXTINF:-1 tvg-id="famelack-jhtVZGk1rHoaP8" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/HXRpRlK.png" tvg-status="live" group-title="General",Misiones Cuatro
@@ -4512,8 +4519,8 @@ https://rakutenaa-fastmedia-motuslachaine-rakuten-547u3.amagi.tv/playlist/rakute
 https://d1uoaa28av70en.cloudfront.net/playlist.m3u8
 #FTALT:https://linear-647.frequency.stream/mt/vizio/647/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="MRTV.mm" tvg-country="MM" tvg-language="Burmese" tvg-logo="https://i.imgur.com/uyv7oJH.png" tvg-status="live" group-title="General",MRTV
-https://asia.sipradius.net/cache/SEAGames4/master.m3u8
-#FTALT:https://mrtvott.com/cache/MRTV-HD/master.m3u8
+https://mrtvott.com/cache/MRTV-HD/master.m3u8
+#FTALT:https://asia.sipradius.net/cache/SEAGames4/master.m3u8
 #EXTINF:-1 tvg-id="famelack-aDHBreqhCjAc3h" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/QZcENP2.png" tvg-status="live" group-title="General",MRVTV Channel 44
 https://livestream.telvue.com/madrivervalleytv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-1PP0lSSKfc8ZP2" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/QZcENP2.png" tvg-status="live" group-title="General",MRVTV Channel 45
@@ -4606,7 +4613,7 @@ http://203.81.84.130/hls/mwd/index.m3u8
 https://d3bqd6nz14unwy.cloudfront.net/scheduler/scheduleMaster/468.m3u8
 #EXTINF:-1 tvg-id="MyTV.bd" tvg-country="BD" tvg-language="Bengali" tvg-logo="https://i.imgur.com/475qK5T.png" tvg-status="down" group-title="General",My TV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="MyTVChannel.cm" tvg-country="CM" tvg-language="French" tvg-logo="https://i.imgur.com/vh2373L.png" tvg-status="down" group-title="General",My TV Channel
+#EXTINF:-1 tvg-id="MyTVChannel.cm" tvg-country="CM" tvg-language="French" tvg-logo="https://i.imgur.com/vh2373L.png" tvg-status="live" group-title="General",My TV Channel
 http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8
 #EXTINF:-1 tvg-id="MyUkrainaPlus.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/%D0%9C%D0%B8-%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%2B_%282024%29.svg/250px-%D0%9C%D0%B8-%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%2B_%282024%29.svg.png" tvg-status="live" group-title="General",My Ukraina+
 https://api-tv.ipnet.ua/api/v1/manifest/2118742680.m3u8
@@ -5464,7 +5471,7 @@ https://livetv.tarangplus.in/prarthana-origin/live/playlist.m3u8
 https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="PravdaTUT.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/gvgFoFB.png" tvg-status="down" group-title="General",PravdaTUT
 https://pravdatytkievshina.cdn-02.cosmonova.net.ua/hls/pravdatytkievshina_ua.m3u8
-#EXTINF:-1 tvg-id="PravdaTUTLviv.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/IloW37o.png" tvg-status="down" group-title="General",PravdaTUT Lviv
+#EXTINF:-1 tvg-id="PravdaTUTLviv.ua" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/IloW37o.png" tvg-status="live" group-title="General",PravdaTUT Lviv
 http://138.201.201.47/playlist.php?id=pravda_lviv
 #EXTINF:-1 tvg-id="Prima.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Prima_2013.png/960px-Prima_2013.png" tvg-status="live" group-title="General",Prima
 http://88.212.15.50/live/prima_avc_25p/playlist.m3u8
@@ -5495,6 +5502,8 @@ http://88.212.15.50/live/test_prima_plus_25p/playlist.m3u8
 http://88.212.15.50/live/test_prima_star_hevc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimaTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/HE9c8Sk.png" tvg-status="down" group-title="General",Prima TV
 https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8
+#EXTINF:-1 tvg-id="PrimaTV.ro" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/p2umWAT.png" tvg-status="live" group-title="General",Prima TV
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444016
 #EXTINF:-1 tvg-id="PrimaZoom.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://i.imgur.com/uNJqZ6p.png" tvg-status="live" group-title="General",Prima Zoom
 http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimAntennaTV.it" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/4Bx2321.png" tvg-status="down" group-title="General",PrimAntenna TV
@@ -6571,7 +6580,7 @@ https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8
 https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="famelack-PhXDu5yXp9uaMZ" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/7uQoIXi.png" tvg-status="live" group-title="General",Samarra TV
 https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SamiakiTV.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/9Pf1we6.png" tvg-status="live" group-title="General",Samiaki TV
+#EXTINF:-1 tvg-id="SamiakiTV.gr" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/9Pf1we6.png" tvg-status="down" group-title="General",Samiaki TV
 http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
 #EXTINF:-1 tvg-id="SampitTV.id" tvg-country="ID" tvg-language="Indonesian" tvg-logo="https://i.imgur.com/8cFJa8G.png" tvg-status="down" group-title="General",Sampit TV
 https://sampit-tv.siar.us/live/sampit-tv.m3u8
@@ -6959,7 +6968,7 @@ https://ap02.iqplay.tv:8082/iqb8002/s2tve/playlist.m3u8
 http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Sochi24.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/iwWxkl6.png" tvg-status="live" group-title="General",Sochi24
 http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SohailTV.ca" tvg-country="CA" tvg-language="Dari (Parsi)" tvg-logo="https://i.ibb.co/dtzjKfT/Sohail-TV.png" tvg-status="down" group-title="General",Sohail TV
+#EXTINF:-1 tvg-id="SohailTV.ca" tvg-country="CA" tvg-language="Dari (Parsi)" tvg-logo="https://i.ibb.co/dtzjKfT/Sohail-TV.png" tvg-status="live" group-title="General",Sohail TV
 https://iptv.sohailtv.com/sohail/playlist/index.m3u8
 #EXTINF:-1 tvg-id="SolTV.bo" tvg-country="BO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/2m8PVpA.png" tvg-status="down" group-title="General",Sol TV
 http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8
@@ -8185,10 +8194,10 @@ http://194.143.148.28:8080/Mir24/index.m3u8
 #EXTINF:-1 tvg-id="famelack-4yVEpOIahVnXFP" tvg-country="UG" tvg-language="English" tvg-logo="https://i.imgur.com/2bwPHgZ.png" tvg-status="live" group-title="General",Tooro TV
 https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8
 #EXTINF:-1 tvg-id="TOPBarca.pl" tvg-country="PL" tvg-language="English" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/7c59e962-086b-4d64-afb3-7f83ca8c3377-width200-quality90.jpeg" tvg-status="live" group-title="General",TOP Barca
-https://amg17560-fcb-amg17560c2-samsung-es-9803.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaspanish-samsunges/playlist.m3u8
-#FTALT:https://jmp2.uk/plu-6888ee858f4a4aa11feb9430.m3u8
+https://jmp2.uk/plu-6888ee858f4a4aa11feb9430.m3u8
 #FTALT:https://jmp2.uk/plu-6793ac47f5c74bff95d18a99.m3u8
 #FTALT:https://jmp2.uk/plu-67a52c8397782f00081879aa.m3u8
+#FTALT:https://amg17560-fcb-amg17560c2-samsung-es-9803.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaspanish-samsunges/playlist.m3u8
 #FTALT:https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-QsRWuP3lWImATu" tvg-country="ES" tvg-language="Spanish" tvg-logo="" tvg-status="live" group-title="General",TOP Barça Spain
 https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist.m3u8
@@ -9074,7 +9083,7 @@ https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-otbytoTxWQ2OOt" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/w28wcHs.png" tvg-status="live" group-title="General",TVR International
 https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8
 #FTALT:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tvr_international/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="TVRLaRioja.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png" tvg-status="live" group-title="General",TVR La Rioja
+#EXTINF:-1 tvg-id="TVRLaRioja.es" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png" tvg-status="down" group-title="General",TVR La Rioja
 https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-osje3aOO3BhNwb" tvg-country="MD" tvg-language="Romanian" tvg-logo="https://i.imgur.com/wDe9gL2.png" tvg-status="live" group-title="General",TVR Moldova
 https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8
@@ -9283,9 +9292,9 @@ https://master.tucableip.com/univalletv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-3OOeiozk8ilduN" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/r3u0mxr.png" tvg-status="live" group-title="General",Univer TV
 https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
 #FTALT:https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-mOlhVYz1g0oVSV" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Universal Action
+#EXTINF:-1 tvg-id="famelack-mOlhVYz1g0oVSV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/ofGAJRv.png" tvg-status="live" group-title="General",Universal Action
 https://xumo-xumoent-ch828-w6val.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 tvg-id="famelack-MaSkEfPWj9DmCk" tvg-country="US" tvg-language="English" tvg-logo="" tvg-status="live" group-title="General",Universal Monsters
+#EXTINF:-1 tvg-id="famelack-MaSkEfPWj9DmCk" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/QpN92hX.png" tvg-status="live" group-title="General",Universal Monsters
 https://xumo-xumoent-ch824-d4q5c.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" tvg-status="live" group-title="General",Universal TV Latin America
 http://38.134.250.110:8000/play/a006/index.m3u8
@@ -9362,6 +9371,7 @@ https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
 https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8
 #EXTINF:-1 tvg-id="UTV.ro" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/aBdz9IT.png" tvg-status="live" group-title="General",UTV
 http://85.122.151.4:2323
+#FTALT:https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444202
 #FTALT:https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8
 #EXTINF:-1 tvg-id="UTVAfrica.ng" tvg-country="NG" tvg-language="English" tvg-logo="https://www.utvafrica.com/images/utv-logo.png" tvg-status="down" group-title="General",UTV Africa
 https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestreamUTV/8f263182c36c7e5c56a986bf770091e3.sdp/playlist.m3u8

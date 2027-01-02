@@ -87,7 +87,7 @@ https://jmp2.uk/plu-60afbad343e3840007164348.m3u8
 https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-mW0XW8knvFv3Gu" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" tvg-status="live" group-title="Comedy",Comedy Central
 https://ma.anixa.tv/clips/stream/comedy_central/playlist.php
-#EXTINF:-1 tvg-id="CuriosityChannel.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Curiosity_Channel_Logo_2023.svg/960px-Curiosity_Channel_Logo_2023.svg.png" tvg-status="live" group-title="Education",Curiosity Channel
+#EXTINF:-1 tvg-id="CuriosityChannel.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Curiosity_Channel_Logo_2023.svg/960px-Curiosity_Channel_Logo_2023.svg.png" tvg-status="down" group-title="Education",Curiosity Channel
 https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
 #EXTINF:-1 tvg-id="CuriosityNOW.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/gJ9eMaG.png" tvg-status="live" group-title="Documentary",Curiosity NOW
 https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8
@@ -180,6 +180,7 @@ https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/master.m3u8
 https://customer-x8zydurm357k8j9p.cloudflarestream.com/5b46490d20cdd87fcac238b0027813e0/manifest/video.m3u8
 #EXTINF:-1 tvg-id="hrfernsehen.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png" tvg-status="live" group-title="General",hr-fernsehen
 https://hr-live.ard-mcdn.de/hr/live/hls/de/master540p1600.m3u8
+#FTALT:https://hr-live.ard-mcdn.de/hr/live/hls/de/master.m3u8
 #FTALT:https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
 #FTALT:https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8
 #EXTINF:-1 tvg-id="famelack-00SFFti9BYGccf" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/IecRNCk.png" tvg-status="live" group-title="Shop",HSE
@@ -219,6 +220,7 @@ https://ms02.w24.at/R9Partner/kanal3.smil/playlist.m3u8
 https://elephant.t62a.com/hls/8103/index.m3u8
 #EXTINF:-1 tvg-id="KiKA.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/vZdNp5S.png" tvg-status="live" group-title="Kids",KiKA
 https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8
+#FTALT:https://kika-live.ard-mcdn.de/kika/live/hls/de/master.m3u8
 #FTALT:https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 #FTALT:https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
 #FTALT:https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
@@ -291,7 +293,7 @@ https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
 #EXTINF:-1 tvg-id="famelack-pAkeooQ64YDbIU" tvg-country="DE" tvg-language="German" tvg-logo="" tvg-status="live" group-title="General",NDR Schleswig-Holstein
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
-#EXTINF:-1 tvg-id="NickJrClub.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/colorLogoSVG_1748329103439.svg" tvg-status="live" group-title="Kids",Nick Jr. Club
+#EXTINF:-1 tvg-id="NickJrClub.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/colorLogoSVG_1748329103439.svg" tvg-status="down" group-title="Kids",Nick Jr. Club
 https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8
 #EXTINF:-1 tvg-id="NickSchweiz.ch" tvg-country="CH" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/NickSchweiz.png/960px-NickSchweiz.png" tvg-status="down" group-title="Kids",Nick Schweiz
 https://hostemea1236.s.gy/hostemea/nickschweiz/28/25/65/74/gg/locos.m3u8
@@ -369,6 +371,8 @@ https://s.ok54.de/abr_ok4/live/playlist.m3u8
 https://s.ok54.de/ott/webstream/tv/webstream_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-MdeoF65PEO9tKW" tvg-country="AT" tvg-language="German" tvg-logo="https://i.imgur.com/9XfhgbS.png" tvg-status="live" group-title="General",Okto
 https://cdn3.wowza.com/1/MHFtazJReW5rOFhP/N2NWNDZ2/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-id="One.de" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/960px-One_2022.svg.png" tvg-status="live" group-title="Entertainment",One
+https://mcdn-one.ard.de/ardone/hls/master.m3u8
 #EXTINF:-1 tvg-id="OneAdria.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/NYkMamU.png" tvg-status="down" group-title="Music",One Adria
 https://oneadriaapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="OneMusicTelevision.de" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/dLgoKJ0.png" tvg-status="live" group-title="Music",One Music Television
@@ -432,17 +436,17 @@ https://jmp2.uk/plu-5c5c3b948002db3c3e0b262e.m3u8
 #FTALT:https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMystery.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/617aad99b68ef100072608cd/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV Mystery
 https://jmp2.uk/plu-617aad99b68ef100072608cd.m3u8
-#EXTINF:-1 tvg-id="PlutoTVNature.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5be1c3f9851dd5632e2c91b2/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV Nature
+#EXTINF:-1 tvg-id="PlutoTVNature.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5be1c3f9851dd5632e2c91b2/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Nature
 https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8
 #EXTINF:-1 tvg-id="PlutoTVPolizeiserien.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoSVG_1753350668128.svg" tvg-status="down" group-title="Series",Pluto TV Polizeiserien
 https://jmp2.uk/plu-64be64445dc166000899ce75.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSerie.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5dc190f7bfed110009d934c3/colorLogoSVG.svg" tvg-status="down" group-title="Series",Pluto TV Serie
-https://jmp2.uk/plu-5dc190f7bfed110009d934c3.m3u8
-#FTALT:https://jmp2.uk/plu-60b9ff2722bfa400072676ef.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSitcoms.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/62f53dc6ee9a0400071dc22b/colorLogoPNG.png" tvg-status="down" group-title="Series",Pluto TV Sitcoms
+#EXTINF:-1 tvg-id="PlutoTVSerie.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5dc190f7bfed110009d934c3/colorLogoSVG.svg" tvg-status="live" group-title="Series",Pluto TV Serie
+https://jmp2.uk/plu-60b9ff2722bfa400072676ef.m3u8
+#FTALT:https://jmp2.uk/plu-5dc190f7bfed110009d934c3.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSitcoms.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/62f53dc6ee9a0400071dc22b/colorLogoPNG.png" tvg-status="live" group-title="Series",Pluto TV Sitcoms
 https://jmp2.uk/plu-5d767ab2b456c8cf265ce921.m3u8
 #FTALT:https://jmp2.uk/plu-62f53dc6ee9a0400071dc22b.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSpace.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/61409f8d6feb30000766b675/colorLogoSVG.svg" tvg-status="down" group-title="Documentary",Pluto TV Space
+#EXTINF:-1 tvg-id="PlutoTVSpace.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/61409f8d6feb30000766b675/colorLogoSVG.svg" tvg-status="live" group-title="Documentary",Pluto TV Space
 https://jmp2.uk/plu-61409f8d6feb30000766b675.m3u8
 #FTALT:https://jmp2.uk/plu-5dbc2f98777f2e0009934ae7.m3u8
 #EXTINF:-1 tvg-id="PlutoTVStarTrek.de" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoSVG.svg" tvg-status="down" group-title="Movies",Pluto TV Star Trek

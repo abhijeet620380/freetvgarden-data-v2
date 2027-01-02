@@ -301,8 +301,8 @@ https://cityeden.catcast.tv/content/46209/index.m3u8
 #EXTINF:-1 tvg-id="famelack-JIOxlnAu1GPh23" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/X9kACKi.png" tvg-status="live" group-title="General",City Eden TV
 https://cityeden.catcast.tv/content/34246/index.m3u8
 #EXTINF:-1 tvg-id="Crimea24.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/k4C0uvp.png" tvg-status="live" group-title="News",Crimea 24
-https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
-#FTALT:https://streaming.televizor-24-tochka.ru/live/28.m3u8
+https://streaming.televizor-24-tochka.ru/live/28.m3u8
+#FTALT:https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
 #EXTINF:-1 tvg-id="famelack-xJJFmZUDr1K6Uk" tvg-country="US" tvg-language="Russian" tvg-logo="" tvg-status="live" group-title="News",Current Time
 https://www.youtube-nocookie.com/embed/t9Ilev-uk4w
 #EXTINF:-1 tvg-id="famelack-2Gi4riOGPwTn6u" tvg-country="CZ" tvg-language="Russian" tvg-logo="https://i.imgur.com/hKo8ApU.png" tvg-status="live" group-title="News",Current Time TV
@@ -539,8 +539,8 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #FTALT:http://31.148.48.15/Mir_24/index.m3u8
 #EXTINF:-1 tvg-id="MirBelogorya.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://mirbelogorya.ru/images/logo/Logo_Mir_Belogorya_purple_gradient.png" tvg-status="live" group-title="General",Mir Belogorya
-http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
-#FTALT:http://stream.tvbelgorod.ru:8080/mirbelogorya/index.m3u8
+http://stream.tvbelgorod.ru:8080/mirbelogorya/index.m3u8
+#FTALT:http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
 #EXTINF:-1 tvg-id="MirSeriala.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/uzj7wVp.png" tvg-status="down" group-title="Series",Mir Seriala
 http://176.118.197.101/MirSeriala/index.m3u8
 #FTALT:http://31.148.48.15/Mir_Seriala/index.m3u8
@@ -993,9 +993,9 @@ https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0k_v5.m3
 #FTALT:https://streaming.televizor-24-tochka.ru/live/23.m3u8
 #FTALT:https://streaming.televizor-24-tochka.ru/live/38.m3u8
 #EXTINF:-1 tvg-id="TNT4.ru" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/gBokU5i.png" tvg-status="live" group-title="Entertainment",TNT4
-http://176.118.197.101/TNT4/index.m3u8
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
+#FTALT:http://176.118.197.101/TNT4/index.m3u8
 #FTALT:http://31.148.48.15/TNT4/index.m3u8
-#FTALT:https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
 #EXTINF:-1 tvg-id="famelack-6yBLRoSzypIDNJ" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/ijA1zDw.png" tvg-status="live" group-title="General",TNV-Planet
 https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-Ds3HryXQoDHbVI" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/58u9TQT.png" tvg-status="live" group-title="General",TNV-Tatarstan
@@ -1093,6 +1093,7 @@ http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
 #EXTINF:-1 tvg-id="ViasatKino.ua" tvg-country="UA" tvg-language="Russian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg" tvg-status="live" group-title="Movies",Viasat Kino
 http://176.61.157.250/TV1000/index.m3u8
 #FTALT:http://85.14.32.26:8800/udp/239.100.10.100:5000
+#FTALT:https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444189
 #FTALT:http://138.201.201.47/playlist.php?id=viasat_kino
 #EXTINF:-1 tvg-id="ViasatKinoAction.ua" tvg-country="UA" tvg-language="Russian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526" tvg-status="live" group-title="Movies",Viasat Kino Action
 http://138.201.201.47/playlist.php?id=viasat_action
